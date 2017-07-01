@@ -62,7 +62,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 56250467,
-          "download_count": 3332,
+          "download_count": 3333,
           "created_at": "2017-05-26T16:27:57Z",
           "updated_at": "2017-05-26T16:39:41Z",
           "browser_download_url": "https://github.com/dawnlabs/alchemy/releases/download/0.2.0/Alchemy-darwin-x64.zip"
@@ -1869,7 +1869,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 27082169,
-          "download_count": 43,
+          "download_count": 44,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:34:55Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-1.19.0-beta2-delta.nupkg"
@@ -1901,7 +1901,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 169999983,
-          "download_count": 37,
+          "download_count": 38,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:35:21Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-1.19.0-beta2-full.nupkg"
@@ -1933,7 +1933,7 @@
           "content_type": "application/x-debian-package",
           "state": "uploaded",
           "size": 92273378,
-          "download_count": 431,
+          "download_count": 432,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:35:09Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-amd64.deb"
@@ -1965,7 +1965,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 156344301,
-          "download_count": 110,
+          "download_count": 111,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:35:18Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-amd64.tar.gz"
@@ -1997,7 +1997,7 @@
           "content_type": "application/json",
           "state": "uploaded",
           "size": 964128,
-          "download_count": 31,
+          "download_count": 32,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:34:47Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-api.json"
@@ -2029,7 +2029,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 10086,
-          "download_count": 27,
+          "download_count": 28,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:34:47Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-mac-symbols.zip"
@@ -2061,7 +2061,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 155276065,
-          "download_count": 178,
+          "download_count": 179,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:35:18Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-mac.zip"
@@ -2093,7 +2093,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 168083706,
-          "download_count": 198,
+          "download_count": 199,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:35:21Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-windows.zip"
@@ -2125,7 +2125,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 29109948,
-          "download_count": 29,
+          "download_count": 30,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:34:57Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-x64-1.19.0-beta2-delta.nupkg"
@@ -2157,7 +2157,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 181402535,
-          "download_count": 35,
+          "download_count": 36,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:35:21Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-x64-1.19.0-beta2-full.nupkg"
@@ -2189,7 +2189,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 179804330,
-          "download_count": 194,
+          "download_count": 195,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:35:23Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-x64-windows.zip"
@@ -2221,7 +2221,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 131722241,
-          "download_count": 70,
+          "download_count": 71,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:35:18Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom.x86_64.rpm"
@@ -2253,7 +2253,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 170322976,
-          "download_count": 314,
+          "download_count": 315,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:35:23Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/AtomSetup-x64.exe"
@@ -2285,7 +2285,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 158984224,
-          "download_count": 122,
+          "download_count": 123,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:35:21Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/AtomSetup.exe"
@@ -2317,7 +2317,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 23243,
-          "download_count": 36,
+          "download_count": 37,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:34:47Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/RELEASES"
@@ -2349,7 +2349,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 3522,
-          "download_count": 33,
+          "download_count": 34,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:34:47Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/RELEASES-x64"
@@ -2419,7 +2419,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 27372795,
-          "download_count": 95,
+          "download_count": 96,
           "created_at": "2017-06-19T20:03:23Z",
           "updated_at": "2017-06-19T20:03:31Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-1.19.0-beta1-delta.nupkg"
@@ -2451,7 +2451,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 170210782,
-          "download_count": 93,
+          "download_count": 94,
           "created_at": "2017-06-19T20:03:23Z",
           "updated_at": "2017-06-19T20:04:00Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-1.19.0-beta1-full.nupkg"
@@ -2483,7 +2483,7 @@
           "content_type": "application/x-debian-package",
           "state": "uploaded",
           "size": 94176596,
-          "download_count": 767,
+          "download_count": 768,
           "created_at": "2017-06-19T20:03:23Z",
           "updated_at": "2017-06-19T20:03:46Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-amd64.deb"
@@ -2515,7 +2515,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 158002825,
-          "download_count": 121,
+          "download_count": 122,
           "created_at": "2017-06-19T20:03:23Z",
           "updated_at": "2017-06-19T20:03:58Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-amd64.tar.gz"
@@ -2547,7 +2547,7 @@
           "content_type": "application/json",
           "state": "uploaded",
           "size": 964128,
-          "download_count": 70,
+          "download_count": 71,
           "created_at": "2017-06-19T20:03:23Z",
           "updated_at": "2017-06-19T20:03:23Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-api.json"
@@ -2579,7 +2579,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 10086,
-          "download_count": 62,
+          "download_count": 63,
           "created_at": "2017-06-19T20:03:23Z",
           "updated_at": "2017-06-19T20:03:23Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-mac-symbols.zip"
@@ -2611,7 +2611,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 155281542,
-          "download_count": 693,
+          "download_count": 694,
           "created_at": "2017-06-19T20:03:23Z",
           "updated_at": "2017-06-19T20:03:57Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-mac.zip"
@@ -2643,7 +2643,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 168288647,
-          "download_count": 342,
+          "download_count": 343,
           "created_at": "2017-06-19T20:03:23Z",
           "updated_at": "2017-06-19T20:03:56Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-windows.zip"
@@ -2675,7 +2675,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 28755185,
-          "download_count": 66,
+          "download_count": 67,
           "created_at": "2017-06-19T20:03:23Z",
           "updated_at": "2017-06-19T20:03:32Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-x64-1.19.0-beta1-delta.nupkg"
@@ -2707,7 +2707,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 181513343,
-          "download_count": 68,
+          "download_count": 69,
           "created_at": "2017-06-19T20:03:23Z",
           "updated_at": "2017-06-19T20:04:01Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-x64-1.19.0-beta1-full.nupkg"
@@ -2739,7 +2739,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 179915339,
-          "download_count": 881,
+          "download_count": 882,
           "created_at": "2017-06-19T20:03:23Z",
           "updated_at": "2017-06-19T20:03:58Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-x64-windows.zip"
@@ -2771,7 +2771,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 133386070,
-          "download_count": 183,
+          "download_count": 184,
           "created_at": "2017-06-19T20:03:23Z",
           "updated_at": "2017-06-19T20:03:55Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom.x86_64.rpm"
@@ -2803,7 +2803,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 170406944,
-          "download_count": 359,
+          "download_count": 360,
           "created_at": "2017-06-19T20:03:23Z",
           "updated_at": "2017-06-19T20:04:00Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/AtomSetup-x64.exe"
@@ -2835,7 +2835,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 159165472,
-          "download_count": 138,
+          "download_count": 139,
           "created_at": "2017-06-19T20:03:23Z",
           "updated_at": "2017-06-19T20:03:58Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/AtomSetup.exe"
@@ -2867,7 +2867,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 23083,
-          "download_count": 84,
+          "download_count": 85,
           "created_at": "2017-06-19T20:03:23Z",
           "updated_at": "2017-06-19T20:03:23Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/RELEASES"
@@ -2899,7 +2899,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 3362,
-          "download_count": 85,
+          "download_count": 86,
           "created_at": "2017-06-19T20:03:23Z",
           "updated_at": "2017-06-19T20:03:23Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/RELEASES-x64"
@@ -2969,7 +2969,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 60291692,
-          "download_count": 109,
+          "download_count": 110,
           "created_at": "2017-06-15T15:21:54Z",
           "updated_at": "2017-06-15T15:22:22Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-1.19.0-beta0-delta.nupkg"
@@ -3001,7 +3001,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 170020219,
-          "download_count": 111,
+          "download_count": 112,
           "created_at": "2017-06-15T15:21:54Z",
           "updated_at": "2017-06-15T15:22:46Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-1.19.0-beta0-full.nupkg"
@@ -3033,7 +3033,7 @@
           "content_type": "application/x-debian-package",
           "state": "uploaded",
           "size": 94188584,
-          "download_count": 366,
+          "download_count": 367,
           "created_at": "2017-06-15T15:21:54Z",
           "updated_at": "2017-06-15T15:22:26Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-amd64.deb"
@@ -3065,7 +3065,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 158009247,
-          "download_count": 145,
+          "download_count": 146,
           "created_at": "2017-06-15T15:21:54Z",
           "updated_at": "2017-06-15T15:22:45Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-amd64.tar.gz"
@@ -3097,7 +3097,7 @@
           "content_type": "application/json",
           "state": "uploaded",
           "size": 964128,
-          "download_count": 100,
+          "download_count": 101,
           "created_at": "2017-06-15T15:21:54Z",
           "updated_at": "2017-06-15T15:21:55Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-api.json"
@@ -3129,7 +3129,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 10086,
-          "download_count": 84,
+          "download_count": 85,
           "created_at": "2017-06-15T15:21:54Z",
           "updated_at": "2017-06-15T15:21:55Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-mac-symbols.zip"
@@ -3161,7 +3161,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 155281329,
-          "download_count": 335,
+          "download_count": 336,
           "created_at": "2017-06-15T15:21:54Z",
           "updated_at": "2017-06-15T15:22:45Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-mac.zip"
@@ -3193,7 +3193,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 168103584,
-          "download_count": 145,
+          "download_count": 146,
           "created_at": "2017-06-15T15:21:54Z",
           "updated_at": "2017-06-15T15:22:52Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-windows.zip"
@@ -3225,7 +3225,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 70399691,
-          "download_count": 104,
+          "download_count": 105,
           "created_at": "2017-06-15T15:21:54Z",
           "updated_at": "2017-06-15T15:22:23Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-x64-1.19.0-beta0-delta.nupkg"
@@ -3257,7 +3257,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 181425556,
-          "download_count": 100,
+          "download_count": 101,
           "created_at": "2017-06-15T15:21:55Z",
           "updated_at": "2017-06-15T15:22:46Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-x64-1.19.0-beta0-full.nupkg"
@@ -3289,7 +3289,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 179826800,
-          "download_count": 702,
+          "download_count": 703,
           "created_at": "2017-06-15T15:21:54Z",
           "updated_at": "2017-06-15T15:22:50Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-x64-windows.zip"
@@ -3321,7 +3321,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 133386971,
-          "download_count": 127,
+          "download_count": 128,
           "created_at": "2017-06-15T15:21:54Z",
           "updated_at": "2017-06-15T15:22:39Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom.x86_64.rpm"
@@ -3353,7 +3353,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 170330656,
-          "download_count": 248,
+          "download_count": 249,
           "created_at": "2017-06-15T15:21:54Z",
           "updated_at": "2017-06-15T15:22:58Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/AtomSetup-x64.exe"
@@ -3385,7 +3385,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 159000608,
-          "download_count": 111,
+          "download_count": 112,
           "created_at": "2017-06-15T15:21:54Z",
           "updated_at": "2017-06-15T15:22:49Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/AtomSetup.exe"
@@ -3417,7 +3417,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 22923,
-          "download_count": 137,
+          "download_count": 138,
           "created_at": "2017-06-15T15:21:54Z",
           "updated_at": "2017-06-15T15:21:55Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/RELEASES"
@@ -3449,7 +3449,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 3202,
-          "download_count": 133,
+          "download_count": 134,
           "created_at": "2017-06-15T15:21:54Z",
           "updated_at": "2017-06-15T15:21:55Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/RELEASES-x64"
@@ -3519,7 +3519,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 66352961,
-          "download_count": 334,
+          "download_count": 335,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:41:45Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-1.18.0-delta.nupkg"
@@ -3551,7 +3551,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 175622949,
-          "download_count": 483,
+          "download_count": 484,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:42:15Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-1.18.0-full.nupkg"
@@ -3583,7 +3583,7 @@
           "content_type": "application/x-debian-package",
           "state": "uploaded",
           "size": 89848768,
-          "download_count": 8078,
+          "download_count": 8080,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:41:59Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-amd64.deb"
@@ -3615,7 +3615,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 152989997,
-          "download_count": 2035,
+          "download_count": 2036,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:42:08Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-amd64.tar.gz"
@@ -3647,7 +3647,7 @@
           "content_type": "application/json",
           "state": "uploaded",
           "size": 964695,
-          "download_count": 215,
+          "download_count": 216,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:41:24Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-api.json"
@@ -3679,7 +3679,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 9545,
-          "download_count": 199,
+          "download_count": 200,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:41:23Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-mac-symbols.zip"
@@ -3711,7 +3711,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 149912943,
-          "download_count": 9793,
+          "download_count": 9797,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:42:09Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-mac.zip"
@@ -3743,7 +3743,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 167362445,
-          "download_count": 4580,
+          "download_count": 4581,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:42:08Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-windows.zip"
@@ -3775,7 +3775,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 66471956,
-          "download_count": 154,
+          "download_count": 155,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:41:41Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-x64-1.18.0-delta.nupkg"
@@ -3807,7 +3807,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 188355156,
-          "download_count": 248,
+          "download_count": 249,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:42:12Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-x64-1.18.0-full.nupkg"
@@ -3839,7 +3839,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 179931750,
-          "download_count": 5768,
+          "download_count": 5769,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:42:07Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-x64-windows.zip"
@@ -3871,7 +3871,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 128551353,
-          "download_count": 2488,
+          "download_count": 2489,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:42:11Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom.x86_64.rpm"
@@ -3903,7 +3903,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 181252128,
-          "download_count": 5727,
+          "download_count": 5731,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:42:12Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/AtomSetup-x64.exe"
@@ -3935,7 +3935,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 177012736,
-          "download_count": 1951,
+          "download_count": 1952,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:42:11Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/AtomSetup-x64.msi"
@@ -3967,7 +3967,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 168600096,
-          "download_count": 3697,
+          "download_count": 3699,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:42:10Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/AtomSetup.exe"
@@ -3999,7 +3999,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 164184064,
-          "download_count": 1281,
+          "download_count": 1282,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:42:08Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/AtomSetup.msi"
@@ -4031,7 +4031,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 17642,
-          "download_count": 410,
+          "download_count": 411,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:41:23Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/RELEASES"
@@ -4063,7 +4063,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 1555,
-          "download_count": 390,
+          "download_count": 391,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:41:23Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/RELEASES-x64"
@@ -4133,7 +4133,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 21654863,
-          "download_count": 153,
+          "download_count": 154,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:50:49Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-1.18.0-beta3-delta.nupkg"
@@ -4165,7 +4165,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 175555928,
-          "download_count": 151,
+          "download_count": 152,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:51:22Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-1.18.0-beta3-full.nupkg"
@@ -4197,7 +4197,7 @@
           "content_type": "application/x-debian-package",
           "state": "uploaded",
           "size": 89894252,
-          "download_count": 526,
+          "download_count": 527,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:51:09Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-amd64.deb"
@@ -4229,7 +4229,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 153178252,
-          "download_count": 205,
+          "download_count": 206,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:51:21Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-amd64.tar.gz"
@@ -4261,7 +4261,7 @@
           "content_type": "application/json",
           "state": "uploaded",
           "size": 969141,
-          "download_count": 142,
+          "download_count": 143,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:50:44Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-api.json"
@@ -4293,7 +4293,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 9545,
-          "download_count": 119,
+          "download_count": 120,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:50:44Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-mac-symbols.zip"
@@ -4325,7 +4325,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 150305490,
-          "download_count": 385,
+          "download_count": 386,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:51:20Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-mac.zip"
@@ -4357,7 +4357,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 167698183,
-          "download_count": 698,
+          "download_count": 699,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:51:19Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-windows.zip"
@@ -4389,7 +4389,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 21718867,
-          "download_count": 136,
+          "download_count": 137,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:50:50Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-x64-1.18.0-beta3-delta.nupkg"
@@ -4421,7 +4421,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 188289356,
-          "download_count": 169,
+          "download_count": 170,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:51:26Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-x64-1.18.0-beta3-full.nupkg"
@@ -4453,7 +4453,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 180267087,
-          "download_count": 401,
+          "download_count": 402,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:51:23Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-x64-windows.zip"
@@ -4485,7 +4485,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 128567987,
-          "download_count": 191,
+          "download_count": 192,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:51:17Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom.x86_64.rpm"
@@ -4517,7 +4517,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 181075488,
-          "download_count": 344,
+          "download_count": 345,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:51:23Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/AtomSetup-x64.exe"
@@ -4549,7 +4549,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 176984064,
-          "download_count": 228,
+          "download_count": 229,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:51:20Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/AtomSetup-x64.msi"
@@ -4581,7 +4581,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 168419872,
-          "download_count": 161,
+          "download_count": 162,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:51:20Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/AtomSetup.exe"
@@ -4613,7 +4613,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 164651008,
-          "download_count": 149,
+          "download_count": 150,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:51:20Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/AtomSetup.msi"
@@ -4645,7 +4645,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 22763,
-          "download_count": 182,
+          "download_count": 183,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:50:44Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/RELEASES"
@@ -4677,7 +4677,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 3042,
-          "download_count": 177,
+          "download_count": 178,
           "created_at": "2017-06-08T13:50:44Z",
           "updated_at": "2017-06-08T13:50:44Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/RELEASES-x64"
@@ -4747,7 +4747,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 12780288,
-          "download_count": 596,
+          "download_count": 597,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:35:46Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-1.17.2-delta.nupkg"
@@ -4779,7 +4779,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 123047559,
-          "download_count": 686,
+          "download_count": 687,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:36:11Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-1.17.2-full.nupkg"
@@ -4811,7 +4811,7 @@
           "content_type": "application/x-debian-package",
           "state": "uploaded",
           "size": 97563322,
-          "download_count": 9937,
+          "download_count": 9938,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:36:08Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-amd64.deb"
@@ -4843,7 +4843,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 98097307,
-          "download_count": 2220,
+          "download_count": 2221,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:36:01Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-amd64.tar.gz"
@@ -4875,7 +4875,7 @@
           "content_type": "application/json",
           "state": "uploaded",
           "size": 963648,
-          "download_count": 338,
+          "download_count": 339,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:35:44Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-api.json"
@@ -4907,7 +4907,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 8203,
-          "download_count": 288,
+          "download_count": 289,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:35:44Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-mac-symbols.zip"
@@ -4939,7 +4939,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 110803975,
-          "download_count": 15464,
+          "download_count": 15465,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:36:02Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-mac.zip"
@@ -4971,7 +4971,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 122390662,
-          "download_count": 6701,
+          "download_count": 6702,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:36:10Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-windows.zip"
@@ -5003,7 +5003,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 12744247,
-          "download_count": 240,
+          "download_count": 241,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:35:46Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-x64-1.17.2-delta.nupkg"
@@ -5035,7 +5035,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 135688990,
-          "download_count": 311,
+          "download_count": 312,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:36:12Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-x64-1.17.2-full.nupkg"
@@ -5067,7 +5067,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 134758225,
-          "download_count": 8114,
+          "download_count": 8115,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:36:12Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-x64-windows.zip"
@@ -5099,7 +5099,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 99606115,
-          "download_count": 2898,
+          "download_count": 2899,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:36:09Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom.x86_64.rpm"
@@ -5131,7 +5131,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 131971616,
-          "download_count": 7379,
+          "download_count": 7380,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:36:12Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/AtomSetup-x64.exe"
@@ -5163,7 +5163,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 131674112,
-          "download_count": 2267,
+          "download_count": 2268,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:36:06Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/AtomSetup-x64.msi"
@@ -5195,7 +5195,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 119404064,
-          "download_count": 5634,
+          "download_count": 5635,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:36:08Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/AtomSetup.exe"
@@ -5227,7 +5227,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 119119872,
-          "download_count": 991,
+          "download_count": 992,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:36:10Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/AtomSetup.msi"
@@ -5259,7 +5259,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 17494,
-          "download_count": 767,
+          "download_count": 768,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:35:44Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/RELEASES"
@@ -5291,7 +5291,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 1407,
-          "download_count": 714,
+          "download_count": 715,
           "created_at": "2017-05-25T20:35:44Z",
           "updated_at": "2017-05-25T20:35:44Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/RELEASES-x64"
@@ -5361,7 +5361,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 20467602,
-          "download_count": 227,
+          "download_count": 228,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:10Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-1.18.0-beta2-delta.nupkg"
@@ -5393,7 +5393,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 175239857,
-          "download_count": 212,
+          "download_count": 213,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:39Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-1.18.0-beta2-full.nupkg"
@@ -5425,7 +5425,7 @@
           "content_type": "application/x-debian-package",
           "state": "uploaded",
           "size": 89497370,
-          "download_count": 800,
+          "download_count": 801,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:26Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-amd64.deb"
@@ -5457,7 +5457,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 152136230,
-          "download_count": 296,
+          "download_count": 297,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:35Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-amd64.tar.gz"
@@ -5489,7 +5489,7 @@
           "content_type": "application/json",
           "state": "uploaded",
           "size": 968816,
-          "download_count": 210,
+          "download_count": 211,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:04Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-api.json"
@@ -5521,7 +5521,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 9545,
-          "download_count": 161,
+          "download_count": 162,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:04Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-mac-symbols.zip"
@@ -5553,7 +5553,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 149866183,
-          "download_count": 1357,
+          "download_count": 1358,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:35Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-mac.zip"
@@ -5585,7 +5585,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 167391006,
-          "download_count": 383,
+          "download_count": 384,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:38Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-windows.zip"
@@ -5617,7 +5617,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 20472015,
-          "download_count": 188,
+          "download_count": 189,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:11Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-x64-1.18.0-beta2-delta.nupkg"
@@ -5649,7 +5649,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 187971749,
-          "download_count": 203,
+          "download_count": 204,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:39Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-x64-1.18.0-beta2-full.nupkg"
@@ -5681,7 +5681,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 179959958,
-          "download_count": 1089,
+          "download_count": 1090,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:41Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-x64-windows.zip"
@@ -5713,7 +5713,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 128180269,
-          "download_count": 340,
+          "download_count": 341,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:29Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom.x86_64.rpm"
@@ -5745,7 +5745,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 180765216,
-          "download_count": 597,
+          "download_count": 598,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:39Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/AtomSetup-x64.exe"
@@ -5777,7 +5777,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 176619520,
-          "download_count": 344,
+          "download_count": 345,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:40Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/AtomSetup-x64.msi"
@@ -5809,7 +5809,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 168105504,
-          "download_count": 214,
+          "download_count": 215,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:40Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/AtomSetup.exe"
@@ -5841,7 +5841,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 163794944,
-          "download_count": 210,
+          "download_count": 211,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:35Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/AtomSetup.msi"
@@ -5873,7 +5873,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 22603,
-          "download_count": 257,
+          "download_count": 258,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:05Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/RELEASES"
@@ -5905,7 +5905,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 2882,
-          "download_count": 248,
+          "download_count": 249,
           "created_at": "2017-05-25T20:00:04Z",
           "updated_at": "2017-05-25T20:00:04Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/RELEASES-x64"
@@ -5975,7 +5975,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 21622569,
-          "download_count": 192,
+          "download_count": 193,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:28:58Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-1.18.0-beta1-delta.nupkg"
@@ -6007,7 +6007,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 174021426,
-          "download_count": 184,
+          "download_count": 185,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:29:25Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-1.18.0-beta1-full.nupkg"
@@ -6039,7 +6039,7 @@
           "content_type": "application/x-debian-package",
           "state": "uploaded",
           "size": 89501170,
-          "download_count": 300,
+          "download_count": 301,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:29:10Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-amd64.deb"
@@ -6071,7 +6071,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 152135749,
-          "download_count": 187,
+          "download_count": 188,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:29:28Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-amd64.tar.gz"
@@ -6103,7 +6103,7 @@
           "content_type": "application/json",
           "state": "uploaded",
           "size": 968816,
-          "download_count": 184,
+          "download_count": 185,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:28:52Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-api.json"
@@ -6135,7 +6135,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 9545,
-          "download_count": 161,
+          "download_count": 162,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:28:52Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-mac-symbols.zip"
@@ -6167,7 +6167,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 149863029,
-          "download_count": 247,
+          "download_count": 248,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:29:28Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-mac.zip"
@@ -6199,7 +6199,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 166180885,
-          "download_count": 204,
+          "download_count": 205,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:29:26Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-windows.zip"
@@ -6231,7 +6231,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 21244851,
-          "download_count": 195,
+          "download_count": 196,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:28:56Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-x64-1.18.0-beta1-delta.nupkg"
@@ -6263,7 +6263,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 186682082,
-          "download_count": 198,
+          "download_count": 199,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:29:33Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-x64-1.18.0-beta1-full.nupkg"
@@ -6295,7 +6295,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 178669390,
-          "download_count": 311,
+          "download_count": 312,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:29:31Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-x64-windows.zip"
@@ -6327,7 +6327,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 128177814,
-          "download_count": 183,
+          "download_count": 184,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:29:20Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom.x86_64.rpm"
@@ -6359,7 +6359,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 179484704,
-          "download_count": 359,
+          "download_count": 360,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:29:21Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/AtomSetup-x64.exe"
@@ -6391,7 +6391,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 175583232,
-          "download_count": 261,
+          "download_count": 262,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:29:28Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/AtomSetup-x64.msi"
@@ -6423,7 +6423,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 166889504,
-          "download_count": 221,
+          "download_count": 222,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:29:29Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/AtomSetup.exe"
@@ -6455,7 +6455,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 162942976,
-          "download_count": 193,
+          "download_count": 194,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:29:21Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/AtomSetup.msi"
@@ -6487,7 +6487,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 22443,
-          "download_count": 223,
+          "download_count": 224,
           "created_at": "2017-05-24T21:28:52Z",
           "updated_at": "2017-05-24T21:28:52Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/RELEASES"
@@ -56016,7 +56016,7 @@
           "content_type": "application/json",
           "state": "uploaded",
           "size": 169,
-          "download_count": 15817,
+          "download_count": 15826,
           "created_at": "2017-06-15T14:51:36Z",
           "updated_at": "2017-06-15T14:51:37Z",
           "browser_download_url": "https://github.com/sindresorhus/caprine/releases/download/v2.4.0/latest-mac.json"
@@ -60544,7 +60544,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 52882511,
-          "download_count": 1583,
+          "download_count": 1584,
           "created_at": "2017-06-12T12:31:00Z",
           "updated_at": "2017-06-12T12:50:21Z",
           "browser_download_url": "https://github.com/gielcobben/Caption/releases/download/v1.3.0/Caption-v1.3.0-darwin_x64.zip"
@@ -61120,7 +61120,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 65910637,
-          "download_count": 4177,
+          "download_count": 4178,
           "created_at": "2017-06-09T20:30:32Z",
           "updated_at": "2017-06-09T20:43:31Z",
           "browser_download_url": "https://github.com/KELiON/cerebro/releases/download/v0.3.0/cerebro-setup-0.3.0.exe"
@@ -61184,7 +61184,7 @@
           "content_type": "application/json",
           "state": "uploaded",
           "size": 162,
-          "download_count": 2297,
+          "download_count": 2299,
           "created_at": "2017-06-09T20:30:06Z",
           "updated_at": "2017-06-09T20:30:07Z",
           "browser_download_url": "https://github.com/KELiON/cerebro/releases/download/v0.3.0/latest-mac.json"
@@ -61216,7 +61216,7 @@
           "content_type": "text/yaml",
           "state": "uploaded",
           "size": 116,
-          "download_count": 2746,
+          "download_count": 2747,
           "created_at": "2017-06-09T20:30:36Z",
           "updated_at": "2017-06-09T20:30:36Z",
           "browser_download_url": "https://github.com/KELiON/cerebro/releases/download/v0.3.0/latest.yml"
@@ -77421,7 +77421,7 @@
           "content_type": "application/x-gzip",
           "state": "uploaded",
           "size": 48624982,
-          "download_count": 1613,
+          "download_count": 1614,
           "created_at": "2016-10-07T10:22:33Z",
           "updated_at": "2016-10-07T10:22:51Z",
           "browser_download_url": "https://github.com/web-pal/DBGlass/releases/download/v0.1.0-beta.1/linux-x64.tar.gz"
@@ -93280,7 +93280,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 48584661,
-          "download_count": 49,
+          "download_count": 50,
           "created_at": "2017-06-27T16:44:20Z",
           "updated_at": "2017-06-27T16:53:11Z",
           "browser_download_url": "https://github.com/FlorianFe/Elements/releases/download/v1.1.1/Elements.dmg"
@@ -120220,7 +120220,7 @@
           "content_type": "application/x-apple-diskimage",
           "state": "uploaded",
           "size": 39323780,
-          "download_count": 12553,
+          "download_count": 12554,
           "created_at": "2017-05-12T21:59:08Z",
           "updated_at": "2017-05-12T21:59:12Z",
           "browser_download_url": "https://github.com/zeit/hyper/releases/download/1.3.3/hyper-1.3.3.dmg"
@@ -120348,7 +120348,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 75,
-          "download_count": 2218769,
+          "download_count": 2218985,
           "created_at": "2017-05-12T21:54:26Z",
           "updated_at": "2017-05-12T21:54:26Z",
           "browser_download_url": "https://github.com/zeit/hyper/releases/download/1.3.3/RELEASES"
@@ -125454,7 +125454,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 65537807,
-          "download_count": 12190,
+          "download_count": 12191,
           "created_at": "2017-05-06T22:36:50Z",
           "updated_at": "2017-05-06T22:36:52Z",
           "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.4.1/itch-mac.zip"
@@ -125486,7 +125486,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 69102696,
-          "download_count": 38165,
+          "download_count": 38175,
           "created_at": "2017-05-06T22:36:53Z",
           "updated_at": "2017-05-06T22:36:56Z",
           "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.4.1/itchSetup.exe"
@@ -125582,7 +125582,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 5801,
-          "download_count": 270187,
+          "download_count": 270195,
           "created_at": "2017-05-06T22:36:26Z",
           "updated_at": "2017-05-06T22:36:26Z",
           "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.4.1/RELEASES"
@@ -159972,7 +159972,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 70510117,
-          "download_count": 693,
+          "download_count": 694,
           "created_at": "2017-05-26T10:37:56Z",
           "updated_at": "2017-05-26T10:39:06Z",
           "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/Kaku-Setup-1.9.0.exe"
@@ -160004,7 +160004,7 @@
           "content_type": "application/json",
           "state": "uploaded",
           "size": 157,
-          "download_count": 294,
+          "download_count": 295,
           "created_at": "2017-05-26T10:31:46Z",
           "updated_at": "2017-05-26T10:31:46Z",
           "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/latest-mac.json"
@@ -160036,7 +160036,7 @@
           "content_type": "text/yaml",
           "state": "uploaded",
           "size": 194,
-          "download_count": 794,
+          "download_count": 795,
           "created_at": "2017-05-26T10:37:56Z",
           "updated_at": "2017-05-26T10:37:57Z",
           "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/latest.yml"
@@ -161730,7 +161730,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 60948691,
-          "download_count": 5134,
+          "download_count": 5137,
           "created_at": "2017-02-28T22:42:57Z",
           "updated_at": "2017-02-28T22:46:46Z",
           "browser_download_url": "https://github.com/wulkano/kap/releases/download/v1.0.1/Kap-1.0.1-mac.zip"
@@ -168951,7 +168951,7 @@
           "content_type": "application/x-deb",
           "state": "uploaded",
           "size": 42659358,
-          "download_count": 42,
+          "download_count": 43,
           "created_at": "2017-07-01T01:01:44Z",
           "updated_at": "2017-07-01T01:06:13Z",
           "browser_download_url": "https://github.com/minbrowser/min/releases/download/v1.6.0/min_1.6.0_amd64.deb"
@@ -168983,7 +168983,7 @@
           "content_type": "application/x-deb",
           "state": "uploaded",
           "size": 43563678,
-          "download_count": 31,
+          "download_count": 33,
           "created_at": "2017-07-01T01:01:44Z",
           "updated_at": "2017-07-01T01:07:14Z",
           "browser_download_url": "https://github.com/minbrowser/min/releases/download/v1.6.0/min_1.6.0_i386.deb"
@@ -188789,7 +188789,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 81,
-          "download_count": 1218646,
+          "download_count": 1218894,
           "created_at": "2017-05-22T16:27:14Z",
           "updated_at": "2017-05-22T16:27:14Z",
           "browser_download_url": "https://github.com/zeit/now-desktop/releases/download/1.3.3/RELEASES"
@@ -200631,7 +200631,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 38501874,
-          "download_count": 67950,
+          "download_count": 67956,
           "created_at": "2017-05-01T19:01:54Z",
           "updated_at": "2017-05-01T19:02:07Z",
           "browser_download_url": "https://github.com/phonegap/phonegap-app-desktop/releases/download/0.4.4/PhoneGapSetup-win32.exe"
@@ -206205,7 +206205,7 @@
           "content_type": "application/x-7z-compressed",
           "state": "uploaded",
           "size": 42231589,
-          "download_count": 456,
+          "download_count": 457,
           "created_at": "2017-06-13T05:14:51Z",
           "updated_at": "2017-06-13T05:14:54Z",
           "browser_download_url": "https://github.com/poooi/poi/releases/download/v7.9.0-beta.1/poi-7.9.0-beta.1-ia32-win.7z"
@@ -206269,7 +206269,7 @@
           "content_type": "application/x-7z-compressed",
           "state": "uploaded",
           "size": 49982083,
-          "download_count": 1209,
+          "download_count": 1211,
           "created_at": "2017-06-13T05:12:32Z",
           "updated_at": "2017-06-13T05:12:36Z",
           "browser_download_url": "https://github.com/poooi/poi/releases/download/v7.9.0-beta.1/poi-7.9.0-beta.1-win.7z"
@@ -206365,7 +206365,7 @@
           "content_type": "application/x-apple-diskimage",
           "state": "uploaded",
           "size": 72898639,
-          "download_count": 48,
+          "download_count": 50,
           "created_at": "2017-06-13T05:13:39Z",
           "updated_at": "2017-06-13T05:13:48Z",
           "browser_download_url": "https://github.com/poooi/poi/releases/download/v7.9.0-beta.1/poi-7.9.0-beta.1.dmg"
@@ -231825,7 +231825,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 62320158,
-          "download_count": 1354,
+          "download_count": 1356,
           "created_at": "2017-05-29T19:37:13Z",
           "updated_at": "2017-05-29T19:37:22Z",
           "browser_download_url": "https://github.com/saenzramiro/rambox/releases/download/0.5.9/Rambox-0.5.9-full.nupkg"
@@ -232369,7 +232369,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 76,
-          "download_count": 16326,
+          "download_count": 16328,
           "created_at": "2017-05-29T19:37:22Z",
           "updated_at": "2017-05-29T19:37:22Z",
           "browser_download_url": "https://github.com/saenzramiro/rambox/releases/download/0.5.9/RELEASES"
@@ -238573,7 +238573,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 62834114,
-          "download_count": 3267,
+          "download_count": 3268,
           "created_at": "2017-05-27T18:57:37Z",
           "updated_at": "2017-05-27T18:57:40Z",
           "browser_download_url": "https://github.com/terkelg/ramme/releases/download/v3.2.2/Ramme-Setup-3.2.2.exe"
@@ -260142,7 +260142,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 53902584,
-          "download_count": 120550,
+          "download_count": 120553,
           "created_at": "2017-01-31T18:59:26Z",
           "updated_at": "2017-01-31T19:00:03Z",
           "browser_download_url": "https://github.com/Automattic/simplenote-electron/releases/download/v1.0.8/Simplenote-1.0.8-Setup.exe"
@@ -260174,7 +260174,7 @@
           "content_type": "application/x-deb",
           "state": "uploaded",
           "size": 52290092,
-          "download_count": 47332,
+          "download_count": 47334,
           "created_at": "2017-01-31T18:59:26Z",
           "updated_at": "2017-01-31T19:00:16Z",
           "browser_download_url": "https://github.com/Automattic/simplenote-electron/releases/download/v1.0.8/simplenote-1.0.8.deb"
@@ -280746,7 +280746,7 @@
           "content_type": "application/json",
           "state": "uploaded",
           "size": 177,
-          "download_count": 9521,
+          "download_count": 9524,
           "created_at": "2017-06-20T16:18:16Z",
           "updated_at": "2017-06-20T16:18:16Z",
           "browser_download_url": "https://github.com/standardnotes/desktop/releases/download/v1.1.1/latest-mac.json"
@@ -280842,7 +280842,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 45165110,
-          "download_count": 3051,
+          "download_count": 3052,
           "created_at": "2017-06-20T16:18:16Z",
           "updated_at": "2017-06-20T16:20:13Z",
           "browser_download_url": "https://github.com/standardnotes/desktop/releases/download/v1.1.1/standard-notes-1.1.1-mac.zip"
