@@ -2093,7 +2093,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 155276065,
-          "download_count": 197,
+          "download_count": 198,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:35:18Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-mac.zip"
@@ -2221,7 +2221,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 179804330,
-          "download_count": 209,
+          "download_count": 212,
           "created_at": "2017-06-27T16:34:47Z",
           "updated_at": "2017-06-27T16:35:23Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-x64-windows.zip"
@@ -3615,7 +3615,7 @@
           "content_type": "application/x-debian-package",
           "state": "uploaded",
           "size": 89848768,
-          "download_count": 8253,
+          "download_count": 8254,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:41:59Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-amd64.deb"
@@ -3871,7 +3871,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 152989997,
-          "download_count": 2085,
+          "download_count": 2086,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:42:08Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-amd64.tar.gz"
@@ -3935,7 +3935,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 149912943,
-          "download_count": 9990,
+          "download_count": 9994,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:42:09Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-mac.zip"
@@ -3967,7 +3967,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 175622949,
-          "download_count": 496,
+          "download_count": 497,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:42:15Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-1.18.0-full.nupkg"
@@ -3999,7 +3999,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 179931750,
-          "download_count": 5871,
+          "download_count": 5873,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:42:07Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-x64-windows.zip"
@@ -4063,7 +4063,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 128551353,
-          "download_count": 2589,
+          "download_count": 2590,
           "created_at": "2017-06-14T23:41:23Z",
           "updated_at": "2017-06-14T23:42:11Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom.x86_64.rpm"
@@ -11501,7 +11501,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 90249819,
-          "download_count": 6947,
+          "download_count": 6948,
           "created_at": "2017-04-12T21:03:28Z",
           "updated_at": "2017-04-12T21:03:52Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.16.0/atom.x86_64.rpm"
@@ -13177,7 +13177,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 118951968,
-          "download_count": 1286,
+          "download_count": 1287,
           "created_at": "2017-03-10T00:14:57Z",
           "updated_at": "2017-03-10T00:17:42Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.16.0-beta0/AtomSetup-x64.exe"
@@ -47125,7 +47125,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 89678366,
-          "download_count": 891,
+          "download_count": 892,
           "created_at": "2016-08-02T19:21:54Z",
           "updated_at": "2016-08-02T19:22:14Z",
           "browser_download_url": "https://github.com/atom/atom/releases/download/v1.9.1/atom-windows.zip"
@@ -53855,7 +53855,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 133668858,
-          "download_count": 664,
+          "download_count": 666,
           "created_at": "2016-05-27T11:04:19Z",
           "updated_at": "2016-05-27T11:05:08Z",
           "browser_download_url": "https://github.com/bq/bitbloq-offline/releases/download/latest/linux32.zip"
@@ -56048,7 +56048,7 @@
           "content_type": "text/yaml",
           "state": "uploaded",
           "size": 116,
-          "download_count": 2916,
+          "download_count": 2918,
           "created_at": "2017-06-15T14:35:53Z",
           "updated_at": "2017-06-15T14:35:54Z",
           "browser_download_url": "https://github.com/sindresorhus/caprine/releases/download/v2.4.0/latest.yml"
@@ -61056,7 +61056,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 57540608,
-          "download_count": 896,
+          "download_count": 898,
           "created_at": "2017-06-09T20:28:53Z",
           "updated_at": "2017-06-09T20:39:19Z",
           "browser_download_url": "https://github.com/KELiON/cerebro/releases/download/v0.3.0/cerebro-0.3.0-x86_64.AppImage"
@@ -61184,7 +61184,7 @@
           "content_type": "application/json",
           "state": "uploaded",
           "size": 162,
-          "download_count": 2337,
+          "download_count": 2339,
           "created_at": "2017-06-09T20:30:06Z",
           "updated_at": "2017-06-09T20:30:07Z",
           "browser_download_url": "https://github.com/KELiON/cerebro/releases/download/v0.3.0/latest-mac.json"
@@ -61810,7 +61810,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 51081000,
-          "download_count": 1635,
+          "download_count": 1636,
           "created_at": "2017-04-09T11:32:27Z",
           "updated_at": "2017-04-09T11:40:05Z",
           "browser_download_url": "https://github.com/KELiON/cerebro/releases/download/v0.2.8/cerebro-0.2.8-mac.zip"
@@ -78402,7 +78402,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 34208042,
-          "download_count": 189,
+          "download_count": 190,
           "created_at": "2017-06-24T04:41:24Z",
           "updated_at": "2017-06-24T04:41:26Z",
           "browser_download_url": "https://github.com/egoist/devdocs-desktop/releases/download/v0.6.4/DevDocs-Setup-0.6.4.exe"
@@ -78530,7 +78530,7 @@
           "content_type": "text/yaml",
           "state": "uploaded",
           "size": 302,
-          "download_count": 129,
+          "download_count": 130,
           "created_at": "2017-06-24T04:41:24Z",
           "updated_at": "2017-06-24T04:41:24Z",
           "browser_download_url": "https://github.com/egoist/devdocs-desktop/releases/download/v0.6.4/latest.yml"
@@ -120220,7 +120220,7 @@
           "content_type": "application/x-apple-diskimage",
           "state": "uploaded",
           "size": 39323780,
-          "download_count": 12640,
+          "download_count": 12642,
           "created_at": "2017-05-12T21:59:08Z",
           "updated_at": "2017-05-12T21:59:12Z",
           "browser_download_url": "https://github.com/zeit/hyper/releases/download/1.3.3/hyper-1.3.3.dmg"
@@ -120252,7 +120252,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 66954240,
-          "download_count": 34113,
+          "download_count": 34114,
           "created_at": "2017-05-12T21:54:26Z",
           "updated_at": "2017-05-12T21:54:30Z",
           "browser_download_url": "https://github.com/zeit/hyper/releases/download/1.3.3/hyper-Setup-1.3.3.exe"
@@ -120348,7 +120348,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 75,
-          "download_count": 2246473,
+          "download_count": 2246701,
           "created_at": "2017-05-12T21:54:26Z",
           "updated_at": "2017-05-12T21:54:26Z",
           "browser_download_url": "https://github.com/zeit/hyper/releases/download/1.3.3/RELEASES"
@@ -125454,7 +125454,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 65537807,
-          "download_count": 12418,
+          "download_count": 12419,
           "created_at": "2017-05-06T22:36:50Z",
           "updated_at": "2017-05-06T22:36:52Z",
           "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.4.1/itch-mac.zip"
@@ -125486,7 +125486,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 69102696,
-          "download_count": 38743,
+          "download_count": 38748,
           "created_at": "2017-05-06T22:36:53Z",
           "updated_at": "2017-05-06T22:36:56Z",
           "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.4.1/itchSetup.exe"
@@ -125582,7 +125582,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 5801,
-          "download_count": 272048,
+          "download_count": 272058,
           "created_at": "2017-05-06T22:36:26Z",
           "updated_at": "2017-05-06T22:36:26Z",
           "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.4.1/RELEASES"
@@ -159972,7 +159972,7 @@
           "content_type": "text/yaml",
           "state": "uploaded",
           "size": 194,
-          "download_count": 832,
+          "download_count": 833,
           "created_at": "2017-05-26T10:37:56Z",
           "updated_at": "2017-05-26T10:37:57Z",
           "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/latest.yml"
@@ -161730,7 +161730,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 60948691,
-          "download_count": 5458,
+          "download_count": 5461,
           "created_at": "2017-02-28T22:42:57Z",
           "updated_at": "2017-02-28T22:46:46Z",
           "browser_download_url": "https://github.com/wulkano/kap/releases/download/v1.0.1/Kap-1.0.1-mac.zip"
@@ -168855,7 +168855,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 57912831,
-          "download_count": 54,
+          "download_count": 55,
           "created_at": "2017-07-01T01:01:06Z",
           "updated_at": "2017-07-01T01:02:28Z",
           "browser_download_url": "https://github.com/minbrowser/min/releases/download/v1.6.0/Min-v1.6.0-darwin-x64.zip"
@@ -168951,7 +168951,7 @@
           "content_type": "application/x-deb",
           "state": "uploaded",
           "size": 42659358,
-          "download_count": 73,
+          "download_count": 74,
           "created_at": "2017-07-01T01:01:44Z",
           "updated_at": "2017-07-01T01:06:13Z",
           "browser_download_url": "https://github.com/minbrowser/min/releases/download/v1.6.0/min_1.6.0_amd64.deb"
@@ -170337,7 +170337,7 @@
           "content_type": "application/x-deb",
           "state": "uploaded",
           "size": 39186758,
-          "download_count": 3737,
+          "download_count": 3738,
           "created_at": "2016-05-08T20:58:22Z",
           "updated_at": "2016-05-08T21:10:22Z",
           "browser_download_url": "https://github.com/minbrowser/min/releases/download/v1.2.2/min_1.2.2_amd64.deb"
@@ -180872,7 +180872,7 @@
           "content_type": "application/x-zip-compressed",
           "state": "uploaded",
           "size": 131894209,
-          "download_count": 3400,
+          "download_count": 3401,
           "created_at": "2017-05-13T07:38:29Z",
           "updated_at": "2017-05-13T07:48:19Z",
           "browser_download_url": "https://github.com/nosqlclient/nosqlclient/releases/download/2.1.0/windows-portable-x64.zip"
@@ -188693,7 +188693,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 61444786,
-          "download_count": 3255,
+          "download_count": 3257,
           "created_at": "2017-05-22T16:31:47Z",
           "updated_at": "2017-05-22T16:31:52Z",
           "browser_download_url": "https://github.com/zeit/now-desktop/releases/download/1.3.3/now-desktop-1.3.3-mac.zip"
@@ -188789,7 +188789,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 81,
-          "download_count": 1248378,
+          "download_count": 1248635,
           "created_at": "2017-05-22T16:27:14Z",
           "updated_at": "2017-05-22T16:27:14Z",
           "browser_download_url": "https://github.com/zeit/now-desktop/releases/download/1.3.3/RELEASES"
@@ -200567,7 +200567,7 @@
           "content_type": "application/x-zip-compressed",
           "state": "uploaded",
           "size": 56043562,
-          "download_count": 6852,
+          "download_count": 6853,
           "created_at": "2017-05-01T19:01:16Z",
           "updated_at": "2017-05-01T19:02:09Z",
           "browser_download_url": "https://github.com/phonegap/phonegap-app-desktop/releases/download/0.4.4/PhoneGap-Desktop-Beta-0.4.4-win.zip"
@@ -200599,7 +200599,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 89385636,
-          "download_count": 17200,
+          "download_count": 17208,
           "created_at": "2017-04-27T23:16:28Z",
           "updated_at": "2017-04-27T23:18:30Z",
           "browser_download_url": "https://github.com/phonegap/phonegap-app-desktop/releases/download/0.4.4/PhoneGapDesktop.dmg"
@@ -200631,7 +200631,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 38501874,
-          "download_count": 68647,
+          "download_count": 68652,
           "created_at": "2017-05-01T19:01:54Z",
           "updated_at": "2017-05-01T19:02:07Z",
           "browser_download_url": "https://github.com/phonegap/phonegap-app-desktop/releases/download/0.4.4/PhoneGapSetup-win32.exe"
@@ -206269,7 +206269,7 @@
           "content_type": "application/x-7z-compressed",
           "state": "uploaded",
           "size": 49982083,
-          "download_count": 1264,
+          "download_count": 1265,
           "created_at": "2017-06-13T05:12:32Z",
           "updated_at": "2017-06-13T05:12:36Z",
           "browser_download_url": "https://github.com/poooi/poi/releases/download/v7.9.0-beta.1/poi-7.9.0-beta.1-win.7z"
@@ -206461,7 +206461,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 93317867,
-          "download_count": 507,
+          "download_count": 510,
           "created_at": "2017-06-13T05:15:42Z",
           "updated_at": "2017-06-13T05:15:50Z",
           "browser_download_url": "https://github.com/poooi/poi/releases/download/v7.9.0-beta.1/poi-setup-7.9.0-beta.1.exe"
@@ -231889,7 +231889,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 61079552,
-          "download_count": 146,
+          "download_count": 147,
           "created_at": "2017-05-29T19:07:16Z",
           "updated_at": "2017-05-29T19:07:18Z",
           "browser_download_url": "https://github.com/saenzramiro/rambox/releases/download/0.5.9/Rambox-0.5.9-ia32.AppImage"
@@ -232337,7 +232337,7 @@
           "content_type": "application/x-debian-package",
           "state": "uploaded",
           "size": 42273888,
-          "download_count": 1368,
+          "download_count": 1369,
           "created_at": "2017-05-29T19:15:07Z",
           "updated_at": "2017-05-29T19:32:10Z",
           "browser_download_url": "https://github.com/saenzramiro/rambox/releases/download/0.5.9/Rambox_0.5.9-x64.deb"
@@ -238509,7 +238509,7 @@
           "content_type": "application/x-redhat-package-manager",
           "state": "uploaded",
           "size": 52778834,
-          "download_count": 403,
+          "download_count": 404,
           "created_at": "2017-05-27T18:47:52Z",
           "updated_at": "2017-05-27T18:47:53Z",
           "browser_download_url": "https://github.com/terkelg/ramme/releases/download/v3.2.2/Ramme-3.2.2.rpm"
@@ -238573,7 +238573,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 62834114,
-          "download_count": 3293,
+          "download_count": 3294,
           "created_at": "2017-05-27T18:57:37Z",
           "updated_at": "2017-05-27T18:57:40Z",
           "browser_download_url": "https://github.com/terkelg/ramme/releases/download/v3.2.2/Ramme-Setup-3.2.2.exe"
@@ -260142,7 +260142,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 53902584,
-          "download_count": 120930,
+          "download_count": 120932,
           "created_at": "2017-01-31T18:59:26Z",
           "updated_at": "2017-01-31T19:00:03Z",
           "browser_download_url": "https://github.com/Automattic/simplenote-electron/releases/download/v1.0.8/Simplenote-1.0.8-Setup.exe"
@@ -260238,7 +260238,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 55783266,
-          "download_count": 4382,
+          "download_count": 4383,
           "created_at": "2017-02-10T23:19:29Z",
           "updated_at": "2017-02-10T23:19:44Z",
           "browser_download_url": "https://github.com/Automattic/simplenote-electron/releases/download/v1.0.8/Simplenote-macOS-1.0.8.zip"
@@ -261112,7 +261112,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 41596960,
-          "download_count": 36114,
+          "download_count": 36115,
           "created_at": "2016-04-29T22:39:38Z",
           "updated_at": "2016-04-29T22:40:43Z",
           "browser_download_url": "https://github.com/Automattic/simplenote-electron/releases/download/v1.0.1/Simplenote-1.0.1-Setup.exe"
@@ -267068,7 +267068,7 @@
           "content_type": "application/x-msdownload",
           "state": "uploaded",
           "size": 48005156,
-          "download_count": 230,
+          "download_count": 231,
           "created_at": "2017-06-20T22:44:34Z",
           "updated_at": "2017-06-20T22:44:38Z",
           "browser_download_url": "https://github.com/sqlectron/sqlectron-gui/releases/download/v1.22.0/Sqlectron-Setup-1.22.0.exe"
@@ -280746,7 +280746,7 @@
           "content_type": "application/json",
           "state": "uploaded",
           "size": 177,
-          "download_count": 9837,
+          "download_count": 9838,
           "created_at": "2017-06-20T16:18:16Z",
           "updated_at": "2017-06-20T16:18:16Z",
           "browser_download_url": "https://github.com/standardnotes/desktop/releases/download/v1.1.1/latest-mac.json"
@@ -280778,7 +280778,7 @@
           "content_type": "text/yaml",
           "state": "uploaded",
           "size": 123,
-          "download_count": 3065,
+          "download_count": 3068,
           "created_at": "2017-06-20T16:19:07Z",
           "updated_at": "2017-06-20T16:19:07Z",
           "browser_download_url": "https://github.com/standardnotes/desktop/releases/download/v1.1.1/latest.yml"
@@ -280874,7 +280874,7 @@
           "content_type": "application/octet-stream",
           "state": "uploaded",
           "size": 52166656,
-          "download_count": 618,
+          "download_count": 621,
           "created_at": "2017-06-20T16:18:10Z",
           "updated_at": "2017-06-20T16:21:21Z",
           "browser_download_url": "https://github.com/standardnotes/desktop/releases/download/v1.1.1/standard-notes-1.1.1-x86_64.AppImage"
@@ -287606,7 +287606,7 @@
           "content_type": "application/zip",
           "state": "uploaded",
           "size": 51293151,
-          "download_count": 888,
+          "download_count": 889,
           "created_at": "2017-06-21T13:18:57Z",
           "updated_at": "2017-06-21T13:35:23Z",
           "browser_download_url": "https://github.com/oldj/SwitchHosts/releases/download/v3.3.6/SwitchHosts-macOS-x64_v3.3.6.5287.zip"
