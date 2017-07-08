@@ -1,11 +1,11 @@
 {
   "aiting": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T21:37:06.232Z"
+    "releases_fetched_at": "2017-07-08T21:47:43.605Z"
   },
   "akiee": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T21:37:06.289Z"
+    "releases_fetched_at": "2017-07-08T21:47:43.657Z"
   },
   "alchemy": {
     "releases": [
@@ -252,7 +252,7 @@
         "body": "Initial release. This product will be in beta until version 1.0.0 is released.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:06.357Z"
+    "releases_fetched_at": "2017-07-08T21:47:43.698Z"
   },
   "alduin": {
     "releases": [
@@ -1291,11 +1291,11 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:06.441Z"
+    "releases_fetched_at": "2017-07-08T21:47:43.760Z"
   },
   "anote": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T21:37:06.488Z"
+    "releases_fetched_at": "2017-07-08T21:47:43.805Z"
   },
   "ansel": {
     "releases": [
@@ -1752,7 +1752,7 @@
         "body": "This is the initial release of Ansel. So far only linux x64 is supported.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:06.543Z"
+    "releases_fetched_at": "2017-07-08T21:47:43.861Z"
   },
   "appear-in": {
     "releases": [
@@ -1827,7 +1827,7 @@
         "body": "Initial release.\n\nThank you to the appear.in team for [letting me use the name and icon](https://github.com/vitorgalvao/appear.in/pull/1).\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:06.590Z"
+    "releases_fetched_at": "2017-07-08T21:47:43.921Z"
   },
   "atom": {
     "releases": [
@@ -1891,7 +1891,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 155277590,
-            "download_count": 37,
+            "download_count": 38,
             "created_at": "2017-07-07T18:32:10Z",
             "updated_at": "2017-07-07T18:32:40Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/atom-mac.zip"
@@ -1923,7 +1923,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 179814811,
-            "download_count": 110,
+            "download_count": 111,
             "created_at": "2017-07-07T18:32:10Z",
             "updated_at": "2017-07-07T18:32:45Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/atom-x64-windows.zip"
@@ -1955,7 +1955,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 92265678,
-            "download_count": 101,
+            "download_count": 102,
             "created_at": "2017-07-07T18:32:10Z",
             "updated_at": "2017-07-07T18:32:29Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/atom-amd64.deb"
@@ -1987,7 +1987,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 168095186,
-            "download_count": 67,
+            "download_count": 68,
             "created_at": "2017-07-07T18:32:10Z",
             "updated_at": "2017-07-07T18:32:43Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/atom-windows.zip"
@@ -2019,7 +2019,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 131725281,
-            "download_count": 28,
+            "download_count": 29,
             "created_at": "2017-07-07T18:32:10Z",
             "updated_at": "2017-07-07T18:32:36Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/atom.x86_64.rpm"
@@ -2051,7 +2051,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 27429667,
-            "download_count": 9,
+            "download_count": 10,
             "created_at": "2017-07-07T18:32:10Z",
             "updated_at": "2017-07-07T18:32:17Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/atom-1.19.0-beta3-delta.nupkg"
@@ -2083,7 +2083,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 3682,
-            "download_count": 7,
+            "download_count": 8,
             "created_at": "2017-07-07T18:32:10Z",
             "updated_at": "2017-07-07T18:32:11Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/RELEASES-x64"
@@ -2115,7 +2115,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 964128,
-            "download_count": 7,
+            "download_count": 8,
             "created_at": "2017-07-07T18:32:10Z",
             "updated_at": "2017-07-07T18:32:11Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/atom-api.json"
@@ -2147,7 +2147,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 23403,
-            "download_count": 9,
+            "download_count": 10,
             "created_at": "2017-07-07T18:32:10Z",
             "updated_at": "2017-07-07T18:32:11Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/RELEASES"
@@ -2179,7 +2179,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 158992928,
-            "download_count": 35,
+            "download_count": 36,
             "created_at": "2017-07-07T18:32:10Z",
             "updated_at": "2017-07-07T18:32:41Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/AtomSetup.exe"
@@ -2211,7 +2211,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 156345634,
-            "download_count": 15,
+            "download_count": 16,
             "created_at": "2017-07-07T18:32:10Z",
             "updated_at": "2017-07-07T18:32:42Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/atom-amd64.tar.gz"
@@ -2243,7 +2243,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 170011236,
-            "download_count": 14,
+            "download_count": 15,
             "created_at": "2017-07-07T18:32:10Z",
             "updated_at": "2017-07-07T18:32:44Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/atom-1.19.0-beta3-full.nupkg"
@@ -2275,7 +2275,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 170324512,
-            "download_count": 61,
+            "download_count": 62,
             "created_at": "2017-07-07T18:32:10Z",
             "updated_at": "2017-07-07T18:32:42Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/AtomSetup-x64.exe"
@@ -2307,7 +2307,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 27523623,
-            "download_count": 8,
+            "download_count": 9,
             "created_at": "2017-07-07T18:32:11Z",
             "updated_at": "2017-07-07T18:32:17Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/atom-x64-1.19.0-beta3-delta.nupkg"
@@ -2339,7 +2339,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 10086,
-            "download_count": 8,
+            "download_count": 9,
             "created_at": "2017-07-07T18:32:11Z",
             "updated_at": "2017-07-07T18:32:11Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/atom-mac-symbols.zip"
@@ -2371,7 +2371,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 181412943,
-            "download_count": 8,
+            "download_count": 9,
             "created_at": "2017-07-07T18:32:11Z",
             "updated_at": "2017-07-07T18:32:47Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/atom-x64-1.19.0-beta3-full.nupkg"
@@ -2441,7 +2441,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 3522,
-            "download_count": 74,
+            "download_count": 76,
             "created_at": "2017-06-27T16:34:47Z",
             "updated_at": "2017-06-27T16:34:47Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/RELEASES-x64"
@@ -2473,7 +2473,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 156344301,
-            "download_count": 212,
+            "download_count": 213,
             "created_at": "2017-06-27T16:34:47Z",
             "updated_at": "2017-06-27T16:35:18Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-amd64.tar.gz"
@@ -2505,7 +2505,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 131722241,
-            "download_count": 161,
+            "download_count": 163,
             "created_at": "2017-06-27T16:34:47Z",
             "updated_at": "2017-06-27T16:35:18Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom.x86_64.rpm"
@@ -2537,7 +2537,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 29109948,
-            "download_count": 62,
+            "download_count": 64,
             "created_at": "2017-06-27T16:34:47Z",
             "updated_at": "2017-06-27T16:34:57Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-x64-1.19.0-beta2-delta.nupkg"
@@ -2569,7 +2569,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 158984224,
-            "download_count": 245,
+            "download_count": 247,
             "created_at": "2017-06-27T16:34:47Z",
             "updated_at": "2017-06-27T16:35:21Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/AtomSetup.exe"
@@ -2601,7 +2601,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 170322976,
-            "download_count": 542,
+            "download_count": 544,
             "created_at": "2017-06-27T16:34:47Z",
             "updated_at": "2017-06-27T16:35:23Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/AtomSetup-x64.exe"
@@ -2633,7 +2633,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 169999983,
-            "download_count": 82,
+            "download_count": 83,
             "created_at": "2017-06-27T16:34:47Z",
             "updated_at": "2017-06-27T16:35:21Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-1.19.0-beta2-full.nupkg"
@@ -2665,7 +2665,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 155276065,
-            "download_count": 400,
+            "download_count": 402,
             "created_at": "2017-06-27T16:34:47Z",
             "updated_at": "2017-06-27T16:35:18Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-mac.zip"
@@ -2697,7 +2697,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 964128,
-            "download_count": 68,
+            "download_count": 69,
             "created_at": "2017-06-27T16:34:47Z",
             "updated_at": "2017-06-27T16:34:47Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-api.json"
@@ -2729,7 +2729,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 27082169,
-            "download_count": 86,
+            "download_count": 87,
             "created_at": "2017-06-27T16:34:47Z",
             "updated_at": "2017-06-27T16:34:55Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-1.19.0-beta2-delta.nupkg"
@@ -2761,7 +2761,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 92273378,
-            "download_count": 719,
+            "download_count": 720,
             "created_at": "2017-06-27T16:34:47Z",
             "updated_at": "2017-06-27T16:35:09Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-amd64.deb"
@@ -2793,7 +2793,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 179804330,
-            "download_count": 511,
+            "download_count": 513,
             "created_at": "2017-06-27T16:34:47Z",
             "updated_at": "2017-06-27T16:35:23Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-x64-windows.zip"
@@ -2825,7 +2825,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 23243,
-            "download_count": 72,
+            "download_count": 74,
             "created_at": "2017-06-27T16:34:47Z",
             "updated_at": "2017-06-27T16:34:47Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/RELEASES"
@@ -2857,7 +2857,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 10086,
-            "download_count": 58,
+            "download_count": 60,
             "created_at": "2017-06-27T16:34:47Z",
             "updated_at": "2017-06-27T16:34:47Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-mac-symbols.zip"
@@ -2889,7 +2889,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 181402535,
-            "download_count": 71,
+            "download_count": 73,
             "created_at": "2017-06-27T16:34:47Z",
             "updated_at": "2017-06-27T16:35:21Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-x64-1.19.0-beta2-full.nupkg"
@@ -2921,7 +2921,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 168083706,
-            "download_count": 355,
+            "download_count": 357,
             "created_at": "2017-06-27T16:34:47Z",
             "updated_at": "2017-06-27T16:35:21Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta2/atom-windows.zip"
@@ -2991,7 +2991,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 170210782,
-            "download_count": 126,
+            "download_count": 128,
             "created_at": "2017-06-19T20:03:23Z",
             "updated_at": "2017-06-19T20:04:00Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-1.19.0-beta1-full.nupkg"
@@ -3023,7 +3023,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 10086,
-            "download_count": 85,
+            "download_count": 87,
             "created_at": "2017-06-19T20:03:23Z",
             "updated_at": "2017-06-19T20:03:23Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-mac-symbols.zip"
@@ -3055,7 +3055,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 94176596,
-            "download_count": 861,
+            "download_count": 863,
             "created_at": "2017-06-19T20:03:23Z",
             "updated_at": "2017-06-19T20:03:46Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-amd64.deb"
@@ -3087,7 +3087,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 181513343,
-            "download_count": 100,
+            "download_count": 102,
             "created_at": "2017-06-19T20:03:23Z",
             "updated_at": "2017-06-19T20:04:01Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-x64-1.19.0-beta1-full.nupkg"
@@ -3119,7 +3119,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 155281542,
-            "download_count": 720,
+            "download_count": 722,
             "created_at": "2017-06-19T20:03:23Z",
             "updated_at": "2017-06-19T20:03:57Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-mac.zip"
@@ -3151,7 +3151,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 964128,
-            "download_count": 100,
+            "download_count": 102,
             "created_at": "2017-06-19T20:03:23Z",
             "updated_at": "2017-06-19T20:03:23Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-api.json"
@@ -3183,7 +3183,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 179915339,
-            "download_count": 907,
+            "download_count": 909,
             "created_at": "2017-06-19T20:03:23Z",
             "updated_at": "2017-06-19T20:03:58Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-x64-windows.zip"
@@ -3215,7 +3215,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 158002825,
-            "download_count": 149,
+            "download_count": 151,
             "created_at": "2017-06-19T20:03:23Z",
             "updated_at": "2017-06-19T20:03:58Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-amd64.tar.gz"
@@ -3247,7 +3247,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 27372795,
-            "download_count": 127,
+            "download_count": 129,
             "created_at": "2017-06-19T20:03:23Z",
             "updated_at": "2017-06-19T20:03:31Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-1.19.0-beta1-delta.nupkg"
@@ -3279,7 +3279,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 159165472,
-            "download_count": 171,
+            "download_count": 173,
             "created_at": "2017-06-19T20:03:23Z",
             "updated_at": "2017-06-19T20:03:58Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/AtomSetup.exe"
@@ -3311,7 +3311,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 168288647,
-            "download_count": 372,
+            "download_count": 374,
             "created_at": "2017-06-19T20:03:23Z",
             "updated_at": "2017-06-19T20:03:56Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-windows.zip"
@@ -3343,7 +3343,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 23083,
-            "download_count": 113,
+            "download_count": 115,
             "created_at": "2017-06-19T20:03:23Z",
             "updated_at": "2017-06-19T20:03:23Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/RELEASES"
@@ -3375,7 +3375,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 28755185,
-            "download_count": 96,
+            "download_count": 98,
             "created_at": "2017-06-19T20:03:23Z",
             "updated_at": "2017-06-19T20:03:32Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom-x64-1.19.0-beta1-delta.nupkg"
@@ -3407,7 +3407,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 133386070,
-            "download_count": 209,
+            "download_count": 211,
             "created_at": "2017-06-19T20:03:23Z",
             "updated_at": "2017-06-19T20:03:55Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/atom.x86_64.rpm"
@@ -3439,7 +3439,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 3362,
-            "download_count": 117,
+            "download_count": 119,
             "created_at": "2017-06-19T20:03:23Z",
             "updated_at": "2017-06-19T20:03:23Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/RELEASES-x64"
@@ -3471,7 +3471,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 170406944,
-            "download_count": 391,
+            "download_count": 393,
             "created_at": "2017-06-19T20:03:23Z",
             "updated_at": "2017-06-19T20:04:00Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta1/AtomSetup-x64.exe"
@@ -3541,7 +3541,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 170330656,
-            "download_count": 278,
+            "download_count": 280,
             "created_at": "2017-06-15T15:21:54Z",
             "updated_at": "2017-06-15T15:22:58Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/AtomSetup-x64.exe"
@@ -3573,7 +3573,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 179826800,
-            "download_count": 735,
+            "download_count": 737,
             "created_at": "2017-06-15T15:21:54Z",
             "updated_at": "2017-06-15T15:22:50Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-x64-windows.zip"
@@ -3605,7 +3605,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 22923,
-            "download_count": 171,
+            "download_count": 173,
             "created_at": "2017-06-15T15:21:54Z",
             "updated_at": "2017-06-15T15:21:55Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/RELEASES"
@@ -3637,7 +3637,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 133386971,
-            "download_count": 157,
+            "download_count": 159,
             "created_at": "2017-06-15T15:21:54Z",
             "updated_at": "2017-06-15T15:22:39Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom.x86_64.rpm"
@@ -3669,7 +3669,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 170020219,
-            "download_count": 141,
+            "download_count": 143,
             "created_at": "2017-06-15T15:21:54Z",
             "updated_at": "2017-06-15T15:22:46Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-1.19.0-beta0-full.nupkg"
@@ -3701,7 +3701,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 964128,
-            "download_count": 127,
+            "download_count": 129,
             "created_at": "2017-06-15T15:21:54Z",
             "updated_at": "2017-06-15T15:21:55Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-api.json"
@@ -3733,7 +3733,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 155281329,
-            "download_count": 359,
+            "download_count": 361,
             "created_at": "2017-06-15T15:21:54Z",
             "updated_at": "2017-06-15T15:22:45Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-mac.zip"
@@ -3765,7 +3765,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 158009247,
-            "download_count": 171,
+            "download_count": 173,
             "created_at": "2017-06-15T15:21:54Z",
             "updated_at": "2017-06-15T15:22:45Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-amd64.tar.gz"
@@ -3797,7 +3797,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 3202,
-            "download_count": 167,
+            "download_count": 169,
             "created_at": "2017-06-15T15:21:54Z",
             "updated_at": "2017-06-15T15:21:55Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/RELEASES-x64"
@@ -3829,7 +3829,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 10086,
-            "download_count": 107,
+            "download_count": 109,
             "created_at": "2017-06-15T15:21:54Z",
             "updated_at": "2017-06-15T15:21:55Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-mac-symbols.zip"
@@ -3861,7 +3861,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 168103584,
-            "download_count": 170,
+            "download_count": 172,
             "created_at": "2017-06-15T15:21:54Z",
             "updated_at": "2017-06-15T15:22:52Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-windows.zip"
@@ -3893,7 +3893,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 159000608,
-            "download_count": 138,
+            "download_count": 140,
             "created_at": "2017-06-15T15:21:54Z",
             "updated_at": "2017-06-15T15:22:49Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/AtomSetup.exe"
@@ -3925,7 +3925,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 70399691,
-            "download_count": 136,
+            "download_count": 138,
             "created_at": "2017-06-15T15:21:54Z",
             "updated_at": "2017-06-15T15:22:23Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-x64-1.19.0-beta0-delta.nupkg"
@@ -3957,7 +3957,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 94188584,
-            "download_count": 399,
+            "download_count": 401,
             "created_at": "2017-06-15T15:21:54Z",
             "updated_at": "2017-06-15T15:22:26Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-amd64.deb"
@@ -3989,7 +3989,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 60291692,
-            "download_count": 144,
+            "download_count": 146,
             "created_at": "2017-06-15T15:21:54Z",
             "updated_at": "2017-06-15T15:22:22Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-1.19.0-beta0-delta.nupkg"
@@ -4021,7 +4021,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 181425556,
-            "download_count": 128,
+            "download_count": 130,
             "created_at": "2017-06-15T15:21:55Z",
             "updated_at": "2017-06-15T15:22:46Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta0/atom-x64-1.19.0-beta0-full.nupkg"
@@ -4091,7 +4091,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 66352961,
-            "download_count": 467,
+            "download_count": 470,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:41:45Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-1.18.0-delta.nupkg"
@@ -4123,7 +4123,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 1555,
-            "download_count": 553,
+            "download_count": 556,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:41:23Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/RELEASES-x64"
@@ -4155,7 +4155,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 177012736,
-            "download_count": 2645,
+            "download_count": 2647,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:11Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/AtomSetup-x64.msi"
@@ -4187,7 +4187,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 89848768,
-            "download_count": 10568,
+            "download_count": 10572,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:41:59Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-amd64.deb"
@@ -4219,7 +4219,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 181252128,
-            "download_count": 7603,
+            "download_count": 7606,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:12Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/AtomSetup-x64.exe"
@@ -4251,7 +4251,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 188355156,
-            "download_count": 329,
+            "download_count": 332,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:12Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-x64-1.18.0-full.nupkg"
@@ -4283,7 +4283,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 164184064,
-            "download_count": 1612,
+            "download_count": 1615,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:08Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/AtomSetup.msi"
@@ -4315,7 +4315,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 9545,
-            "download_count": 254,
+            "download_count": 256,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:41:23Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-mac-symbols.zip"
@@ -4347,7 +4347,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 167362445,
-            "download_count": 6160,
+            "download_count": 6164,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:08Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-windows.zip"
@@ -4379,7 +4379,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 17642,
-            "download_count": 561,
+            "download_count": 564,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:41:23Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/RELEASES"
@@ -4411,7 +4411,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 66471956,
-            "download_count": 214,
+            "download_count": 217,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:41:41Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-x64-1.18.0-delta.nupkg"
@@ -4443,7 +4443,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 152989997,
-            "download_count": 2925,
+            "download_count": 2927,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:08Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-amd64.tar.gz"
@@ -4475,7 +4475,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 168600096,
-            "download_count": 5166,
+            "download_count": 5168,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:10Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/AtomSetup.exe"
@@ -4507,7 +4507,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 149912943,
-            "download_count": 13911,
+            "download_count": 13913,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:09Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-mac.zip"
@@ -4539,7 +4539,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 175622949,
-            "download_count": 648,
+            "download_count": 651,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:15Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-1.18.0-full.nupkg"
@@ -4571,7 +4571,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 179931750,
-            "download_count": 7935,
+            "download_count": 7939,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:07Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-x64-windows.zip"
@@ -4603,7 +4603,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 964695,
-            "download_count": 273,
+            "download_count": 275,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:41:24Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-api.json"
@@ -4635,7 +4635,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 128551353,
-            "download_count": 3499,
+            "download_count": 3501,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:11Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom.x86_64.rpm"
@@ -4705,7 +4705,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 168419872,
-            "download_count": 184,
+            "download_count": 186,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:51:20Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/AtomSetup.exe"
@@ -4737,7 +4737,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 175555928,
-            "download_count": 178,
+            "download_count": 180,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:51:22Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-1.18.0-beta3-full.nupkg"
@@ -4769,7 +4769,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 167698183,
-            "download_count": 720,
+            "download_count": 722,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:51:19Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-windows.zip"
@@ -4801,7 +4801,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 22763,
-            "download_count": 211,
+            "download_count": 213,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:50:44Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/RELEASES"
@@ -4833,7 +4833,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 164651008,
-            "download_count": 174,
+            "download_count": 176,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:51:20Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/AtomSetup.msi"
@@ -4865,7 +4865,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 150305490,
-            "download_count": 410,
+            "download_count": 412,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:51:20Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-mac.zip"
@@ -4897,7 +4897,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 21718867,
-            "download_count": 164,
+            "download_count": 166,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:50:50Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-x64-1.18.0-beta3-delta.nupkg"
@@ -4929,7 +4929,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 176984064,
-            "download_count": 259,
+            "download_count": 261,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:51:20Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/AtomSetup-x64.msi"
@@ -4961,7 +4961,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 153178252,
-            "download_count": 228,
+            "download_count": 230,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:51:21Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-amd64.tar.gz"
@@ -4993,7 +4993,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 181075488,
-            "download_count": 367,
+            "download_count": 369,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:51:23Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/AtomSetup-x64.exe"
@@ -5025,7 +5025,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 3042,
-            "download_count": 204,
+            "download_count": 206,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:50:44Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/RELEASES-x64"
@@ -5057,7 +5057,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 9545,
-            "download_count": 141,
+            "download_count": 143,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:50:44Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-mac-symbols.zip"
@@ -5089,7 +5089,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 21654863,
-            "download_count": 186,
+            "download_count": 188,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:50:49Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-1.18.0-beta3-delta.nupkg"
@@ -5121,7 +5121,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 969141,
-            "download_count": 169,
+            "download_count": 171,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:50:44Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-api.json"
@@ -5153,7 +5153,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 180267087,
-            "download_count": 423,
+            "download_count": 425,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:51:23Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-x64-windows.zip"
@@ -5185,7 +5185,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 188289356,
-            "download_count": 196,
+            "download_count": 198,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:51:26Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-x64-1.18.0-beta3-full.nupkg"
@@ -5217,7 +5217,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 128567987,
-            "download_count": 215,
+            "download_count": 217,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:51:17Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom.x86_64.rpm"
@@ -5249,7 +5249,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 89894252,
-            "download_count": 554,
+            "download_count": 556,
             "created_at": "2017-06-08T13:50:44Z",
             "updated_at": "2017-06-08T13:51:09Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta3/atom-amd64.deb"
@@ -5319,7 +5319,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 110803975,
-            "download_count": 15546,
+            "download_count": 15548,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:36:02Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-mac.zip"
@@ -5351,7 +5351,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 119119872,
-            "download_count": 1018,
+            "download_count": 1020,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:36:10Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/AtomSetup.msi"
@@ -5383,7 +5383,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 8203,
-            "download_count": 310,
+            "download_count": 312,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:35:44Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-mac-symbols.zip"
@@ -5415,7 +5415,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 17494,
-            "download_count": 794,
+            "download_count": 796,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:35:44Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/RELEASES"
@@ -5447,7 +5447,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 119404064,
-            "download_count": 5730,
+            "download_count": 5732,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:36:08Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/AtomSetup.exe"
@@ -5479,7 +5479,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 99606115,
-            "download_count": 2933,
+            "download_count": 2935,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:36:09Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom.x86_64.rpm"
@@ -5511,7 +5511,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 135688990,
-            "download_count": 342,
+            "download_count": 344,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:36:12Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-x64-1.17.2-full.nupkg"
@@ -5543,7 +5543,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 98097307,
-            "download_count": 2252,
+            "download_count": 2254,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:36:01Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-amd64.tar.gz"
@@ -5575,7 +5575,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 12780288,
-            "download_count": 627,
+            "download_count": 629,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:35:46Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-1.17.2-delta.nupkg"
@@ -5607,7 +5607,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 963648,
-            "download_count": 366,
+            "download_count": 368,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:35:44Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-api.json"
@@ -5639,7 +5639,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 131971616,
-            "download_count": 7428,
+            "download_count": 7430,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:36:12Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/AtomSetup-x64.exe"
@@ -5671,7 +5671,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 12744247,
-            "download_count": 270,
+            "download_count": 272,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:35:46Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-x64-1.17.2-delta.nupkg"
@@ -5703,7 +5703,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 1407,
-            "download_count": 747,
+            "download_count": 749,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:35:44Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/RELEASES-x64"
@@ -5735,7 +5735,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 123047559,
-            "download_count": 715,
+            "download_count": 717,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:36:11Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-1.17.2-full.nupkg"
@@ -5767,7 +5767,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 134758225,
-            "download_count": 8151,
+            "download_count": 8153,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:36:12Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-x64-windows.zip"
@@ -5799,7 +5799,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 122390662,
-            "download_count": 6728,
+            "download_count": 6730,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:36:10Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-windows.zip"
@@ -5831,7 +5831,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 131674112,
-            "download_count": 2298,
+            "download_count": 2300,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:36:06Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/AtomSetup-x64.msi"
@@ -5863,7 +5863,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 97563322,
-            "download_count": 10051,
+            "download_count": 10053,
             "created_at": "2017-05-25T20:35:44Z",
             "updated_at": "2017-05-25T20:36:08Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.2/atom-amd64.deb"
@@ -5933,7 +5933,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 968816,
-            "download_count": 236,
+            "download_count": 238,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:04Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-api.json"
@@ -5965,7 +5965,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 149866183,
-            "download_count": 1380,
+            "download_count": 1382,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:35Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-mac.zip"
@@ -5997,7 +5997,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 152136230,
-            "download_count": 318,
+            "download_count": 320,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:35Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-amd64.tar.gz"
@@ -6029,7 +6029,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 163794944,
-            "download_count": 235,
+            "download_count": 237,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:35Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/AtomSetup.msi"
@@ -6061,7 +6061,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 176619520,
-            "download_count": 371,
+            "download_count": 373,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:40Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/AtomSetup-x64.msi"
@@ -6093,7 +6093,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 9545,
-            "download_count": 186,
+            "download_count": 188,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:04Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-mac-symbols.zip"
@@ -6125,7 +6125,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 180765216,
-            "download_count": 620,
+            "download_count": 622,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:39Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/AtomSetup-x64.exe"
@@ -6157,7 +6157,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 89497370,
-            "download_count": 832,
+            "download_count": 834,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:26Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-amd64.deb"
@@ -6189,7 +6189,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 128180269,
-            "download_count": 364,
+            "download_count": 366,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:29Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom.x86_64.rpm"
@@ -6221,7 +6221,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 167391006,
-            "download_count": 405,
+            "download_count": 407,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:38Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-windows.zip"
@@ -6253,7 +6253,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 175239857,
-            "download_count": 237,
+            "download_count": 239,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:39Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-1.18.0-beta2-full.nupkg"
@@ -6285,7 +6285,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 20467602,
-            "download_count": 254,
+            "download_count": 256,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:10Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-1.18.0-beta2-delta.nupkg"
@@ -6317,7 +6317,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 2882,
-            "download_count": 275,
+            "download_count": 277,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:04Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/RELEASES-x64"
@@ -6349,7 +6349,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 20472015,
-            "download_count": 214,
+            "download_count": 216,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:11Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-x64-1.18.0-beta2-delta.nupkg"
@@ -6381,7 +6381,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 187971749,
-            "download_count": 234,
+            "download_count": 236,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:39Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-x64-1.18.0-beta2-full.nupkg"
@@ -6413,7 +6413,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 22603,
-            "download_count": 283,
+            "download_count": 285,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:05Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/RELEASES"
@@ -6445,7 +6445,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 168105504,
-            "download_count": 237,
+            "download_count": 239,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:40Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/AtomSetup.exe"
@@ -6477,7 +6477,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 179959958,
-            "download_count": 1111,
+            "download_count": 1113,
             "created_at": "2017-05-25T20:00:04Z",
             "updated_at": "2017-05-25T20:00:41Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta2/atom-x64-windows.zip"
@@ -6547,7 +6547,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 89501170,
-            "download_count": 329,
+            "download_count": 331,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:29:10Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-amd64.deb"
@@ -6579,7 +6579,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 166889504,
-            "download_count": 244,
+            "download_count": 246,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:29:29Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/AtomSetup.exe"
@@ -6611,7 +6611,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 21622569,
-            "download_count": 223,
+            "download_count": 225,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:28:58Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-1.18.0-beta1-delta.nupkg"
@@ -6643,7 +6643,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 9545,
-            "download_count": 186,
+            "download_count": 188,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:28:52Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-mac-symbols.zip"
@@ -6675,7 +6675,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 968816,
-            "download_count": 210,
+            "download_count": 212,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:28:52Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-api.json"
@@ -6707,7 +6707,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 162942976,
-            "download_count": 220,
+            "download_count": 222,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:29:21Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/AtomSetup.msi"
@@ -6739,7 +6739,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 149863029,
-            "download_count": 269,
+            "download_count": 271,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:29:28Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-mac.zip"
@@ -6771,7 +6771,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 128177814,
-            "download_count": 207,
+            "download_count": 209,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:29:20Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom.x86_64.rpm"
@@ -6803,7 +6803,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 178669390,
-            "download_count": 336,
+            "download_count": 338,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:29:31Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-x64-windows.zip"
@@ -6835,7 +6835,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 2722,
-            "download_count": 245,
+            "download_count": 247,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:28:52Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/RELEASES-x64"
@@ -6867,7 +6867,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 175583232,
-            "download_count": 286,
+            "download_count": 288,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:29:28Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/AtomSetup-x64.msi"
@@ -6899,7 +6899,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 21244851,
-            "download_count": 222,
+            "download_count": 224,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:28:56Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-x64-1.18.0-beta1-delta.nupkg"
@@ -6931,7 +6931,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 174021426,
-            "download_count": 213,
+            "download_count": 215,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:29:25Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-1.18.0-beta1-full.nupkg"
@@ -6963,7 +6963,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 186682082,
-            "download_count": 228,
+            "download_count": 230,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:29:33Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-x64-1.18.0-beta1-full.nupkg"
@@ -6995,7 +6995,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 152135749,
-            "download_count": 209,
+            "download_count": 211,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:29:28Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-amd64.tar.gz"
@@ -7027,7 +7027,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 179484704,
-            "download_count": 382,
+            "download_count": 384,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:29:21Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/AtomSetup-x64.exe"
@@ -7059,7 +7059,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 22443,
-            "download_count": 248,
+            "download_count": 250,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:28:52Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/RELEASES"
@@ -7091,7 +7091,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 166180885,
-            "download_count": 226,
+            "download_count": 228,
             "created_at": "2017-05-24T21:28:52Z",
             "updated_at": "2017-05-24T21:29:26Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0-beta1/atom-windows.zip"
@@ -7161,7 +7161,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 121754649,
-            "download_count": 255,
+            "download_count": 257,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:31Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/atom-1.17.1-full.nupkg"
@@ -7193,7 +7193,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 17346,
-            "download_count": 245,
+            "download_count": 247,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:08Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/RELEASES"
@@ -7225,7 +7225,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 109477099,
-            "download_count": 921,
+            "download_count": 923,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:30Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/atom-mac.zip"
@@ -7257,7 +7257,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 1259,
-            "download_count": 245,
+            "download_count": 247,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:07Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/RELEASES-x64"
@@ -7289,7 +7289,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 130437120,
-            "download_count": 389,
+            "download_count": 391,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:31Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/AtomSetup-x64.msi"
@@ -7321,7 +7321,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 98104396,
-            "download_count": 270,
+            "download_count": 272,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:27Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/atom-amd64.tar.gz"
@@ -7353,7 +7353,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 963648,
-            "download_count": 221,
+            "download_count": 223,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:08Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/atom-api.json"
@@ -7385,7 +7385,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 97559506,
-            "download_count": 1128,
+            "download_count": 1130,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:28Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/atom-amd64.deb"
@@ -7417,7 +7417,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 133470494,
-            "download_count": 853,
+            "download_count": 855,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:32Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/atom-x64-windows.zip"
@@ -7449,7 +7449,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 130717216,
-            "download_count": 730,
+            "download_count": 732,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:34Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/AtomSetup-x64.exe"
@@ -7481,7 +7481,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 118127136,
-            "download_count": 809,
+            "download_count": 811,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:34Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/AtomSetup.exe"
@@ -7513,7 +7513,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 8203,
-            "download_count": 195,
+            "download_count": 197,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:07Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/atom-mac-symbols.zip"
@@ -7545,7 +7545,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 117862400,
-            "download_count": 264,
+            "download_count": 266,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:29Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/AtomSetup.msi"
@@ -7577,7 +7577,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 11370309,
-            "download_count": 242,
+            "download_count": 244,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:10Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/atom-1.17.1-delta.nupkg"
@@ -7609,7 +7609,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 99601361,
-            "download_count": 326,
+            "download_count": 328,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:30Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/atom.x86_64.rpm"
@@ -7641,7 +7641,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 11498055,
-            "download_count": 219,
+            "download_count": 221,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:10Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/atom-x64-1.17.1-delta.nupkg"
@@ -7673,7 +7673,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 134398096,
-            "download_count": 220,
+            "download_count": 222,
             "created_at": "2017-05-24T20:40:07Z",
             "updated_at": "2017-05-24T20:40:35Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/atom-x64-1.17.1-full.nupkg"
@@ -7705,7 +7705,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 121102756,
-            "download_count": 664,
+            "download_count": 666,
             "created_at": "2017-05-24T20:40:08Z",
             "updated_at": "2017-05-24T20:40:30Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.17.1/atom-windows.zip"
@@ -50432,7 +50432,7 @@
         "body": "### Notable Changes\n- Internal rendering redesign: Display Layers\n- Electron upgraded to v0.37.8\n- Drag and Drop layout management\n- Cygwin and Msys compatibility on Windows\n- Better file recovery mechanism\n\n### [Atom Core](https://github.com/atom/atom)\n- [atom/atom#11616 - Remove TextEditor's dependency on assert](https://github.com/atom/atom/pull/11616)\n- [atom/atom#11641 - Remove TextEditor's global project dependency](https://github.com/atom/atom/pull/11641)\n- [atom/atom#11634 - :bug: Wait for connection end to get completed data;](https://github.com/atom/atom/pull/11634)\n- [atom/atom#11618 - File Open dialog defaults to directory of active editor or project root if no active editor](https://github.com/atom/atom/pull/11618)\n- [atom/atom#11646 - Persist the entire state on reload](https://github.com/atom/atom/pull/11646)\n- [atom/atom#11348 - Update Electron to 0.36.12](https://github.com/atom/atom/pull/11348)\n- [atom/atom#11506 - Always favor more recently added inline listeners](https://github.com/atom/atom/pull/11506)\n- [atom/atom#11669 - Update package.json](https://github.com/atom/atom/pull/11669)\n- [atom/atom#11478 - Prompt user to save as if save fails](https://github.com/atom/atom/pull/11478)\n- [atom/atom#11671 - Remove TextEditor's dependency on the textEditors global](https://github.com/atom/atom/pull/11671)\n- [atom/atom#11642 - Fix some Buffered-Process specs, honor options.shell in Atom](https://github.com/atom/atom/pull/11642)\n- [atom/atom#11323 - Update Grammar In Spec Files](https://github.com/atom/atom/pull/11323)\n- [atom/atom#11414 - Use display layers facility of text-buffer; delete all the code they replace](https://github.com/atom/atom/pull/11414)\n- [atom/atom#11639 - :checkered_flag: refactor registry and PoSH out of squirrel-update](https://github.com/atom/atom/pull/11639)\n- [atom/atom#11701 - Update to v1.4 of Contributor Covenent Code of Conduct](https://github.com/atom/atom/pull/11701)\n- [atom/atom#9748 - Upgrade pathwatcher](https://github.com/atom/atom/pull/9748)\n- [atom/atom#11734 - Attach msi to release on github.com](https://github.com/atom/atom/pull/11734)\n- [atom/atom#11751 - Update link to solarized-dark-syntax](https://github.com/atom/atom/pull/11751)\n- [atom/atom#11750 - Add Devtron to the Developer Tools window](https://github.com/atom/atom/pull/11750)\n- [atom/atom#11767 - Show folded marker in the first screen row of a soft-wrapped buffer row](https://github.com/atom/atom/pull/11767)\n- [atom/atom#11765 - Don't render line-numbers corresponding to lines that need measuring](https://github.com/atom/atom/pull/11765)\n- [atom/atom#11758 - Paste text at cursor instead of beginning of line](https://github.com/atom/atom/pull/11758)\n- [atom/atom#11762 - Ensure atom command works on Cygwin + MSYS bash shells](https://github.com/atom/atom/pull/11762)\n- [atom/atom#11761 - Windows build - handle admin elevation when required for install](https://github.com/atom/atom/pull/11761)\n- [atom/atom#10782 - Shrink modals when window gets narrow](https://github.com/atom/atom/pull/10782)\n- [atom/atom#11274 - Relative position atom-workspace-axis](https://github.com/atom/atom/pull/11274)\n- [atom/atom#11552 - Content Security Policy fixes](https://github.com/atom/atom/pull/11552)\n- [atom/atom#11793 - Don't install devtron when toggling DevTools](https://github.com/atom/atom/pull/11793)\n- [atom/atom#11474 - Update Electron to 0.37](https://github.com/atom/atom/pull/11474)\n- [atom/atom#11820 - Update ohnogit@0.0.12](https://github.com/atom/atom/pull/11820)\n- [atom/atom#11791 - Sign Windows builds with Squirrel for MSI compatibility](https://github.com/atom/atom/pull/11791)\n- [atom/atom#11812 - match apms node version](https://github.com/atom/atom/pull/11812)\n- [atom/atom#11814 - Update CONTRIBUTING.md](https://github.com/atom/atom/pull/11814)\n- [atom/atom#11824 - Updated README.md: flight manual links, no ebook versions](https://github.com/atom/atom/pull/11824)\n- [atom/atom#11792 - replace _.extend in favor of Object.assign](https://github.com/atom/atom/pull/11792)\n- [atom/atom#11804 - Add a note how to hide the wrap-guide](https://github.com/atom/atom/pull/11804)\n- [atom/atom#11829 - Enforce block decorations to be 'before' by default](https://github.com/atom/atom/pull/11829)\n- [atom/atom#11826 - Add --main-process flag to run specs in the main process](https://github.com/atom/atom/pull/11826)\n- [atom/atom#11825 - Fix uncaught exception when open file dialog is cancelled](https://github.com/atom/atom/pull/11825)\n- [atom/atom#11828 - File Recovery Service](https://github.com/atom/atom/pull/11828)\n- [atom/atom#11847 - Address \"node-gyp not found\" in Windows build troubleshooting](https://github.com/atom/atom/pull/11847)\n- [atom/atom#11833 - Ensure Cygwin + Msys compatibility on Windows](https://github.com/atom/atom/pull/11833)\n- [atom/atom#11866 - Fix flexbox issues after upgrading to Electron v0.37.8](https://github.com/atom/atom/pull/11866)\n- [atom/atom#10999 - Upgrade language-javascript to 0.111.0](https://github.com/atom/atom/pull/10999)\n\n### [one-dark-ui](https://github.com/atom/one-dark-ui)\n\nv1.3.1...v1.3.2\n- [atom/one-dark-ui#135 - Clarify what Font Size: Auto does](https://github.com/atom/one-dark-ui/pull/135)\n- [atom/one-dark-ui#136 - Remove some Styleguide overrides](https://github.com/atom/one-dark-ui/pull/136)\n\n### [about](https://github.com/atom/about)\n\nv1.5.0...v1.5.2\n- [atom/about#27 - Fix specs on stable](https://github.com/atom/about/pull/27)\n- [atom/about#26 - Remove try/catches now that Electron 0.36.8 is on stable](https://github.com/atom/about/pull/26)\n- [atom/about#29 - Improve tooltip description](https://github.com/atom/about/pull/29)\n\n### [autocomplete-plus](https://github.com/atom/autocomplete-plus)\n\nv2.29.2...v2.31.0\n- [atom/autocomplete-plus#676 - Observe the TextEditorRegistry, constrained by a CSS selector.](https://github.com/atom/autocomplete-plus/pull/676)\n- [atom/autocomplete-plus#706 - Add 3.0 service endpoint which exposes `textEditorSelector`](https://github.com/atom/autocomplete-plus/pull/706)\n- [atom/autocomplete-plus#710 - Remove remaining references to pane items](https://github.com/atom/autocomplete-plus/pull/710)\n- [atom/autocomplete-plus#671 - Alternate completion keybinding behaviour](https://github.com/atom/autocomplete-plus/pull/671)\n- [atom/autocomplete-plus#711 - Override core movement listeners](https://github.com/atom/autocomplete-plus/pull/711)\n\n### [autocomplete-snippets](https://github.com/atom/autocomplete-snippets)\n\nv1.10.0...v1.11.0\n- [atom/autocomplete-snippets#71 - New optional formatting properties for snippets](https://github.com/atom/autocomplete-snippets/pull/71)\n\n### [bookmarks](https://github.com/atom/bookmarks)\n\nv0.39.0...v0.41.0\n- [atom/bookmarks#55 - Fix persistence](https://github.com/atom/bookmarks/pull/55)\n\n### [bracket-matcher](https://github.com/atom/bracket-matcher)\n\nv0.82.0...v0.82.1\n- [atom/bracket-matcher#229 - Include namespace prefixes in unclosed tags](https://github.com/atom/bracket-matcher/pull/229)\n\n### [encoding-selector](https://github.com/atom/encoding-selector)\n\nv0.21.0...v0.22.0\n- [atom/encoding-selector#32 - Add CP932 encoding (Japanese)](https://github.com/atom/encoding-selector/pull/32)\n\n### [exception-reporting](https://github.com/atom/exception-reporting)\n\nv0.38.0...v0.38.1\n- [atom/exception-reporting#18 - Update specs for Electron 0.37 compatibility](https://github.com/atom/exception-reporting/pull/18)\n\n### [fuzzy-finder](https://github.com/atom/fuzzy-finder)\n\nv1.0.5...v1.2.0\n- [atom/fuzzy-finder#207 - Don't ignore the whole project.](https://github.com/atom/fuzzy-finder/pull/207)\n- [atom/fuzzy-finder#204 - Catch ENOENT when reloading paths](https://github.com/atom/fuzzy-finder/pull/204)\n- [atom/fuzzy-finder#211 - Add logic to consume file-icons service](https://github.com/atom/fuzzy-finder/pull/211)\n\n### [go-to-line](https://github.com/atom/go-to-line)\n\nv0.30.0...v0.31.0\n- [atom/go-to-line#21 - Add coffeelint support](https://github.com/atom/go-to-line/pull/21)\n- [atom/go-to-line#31 - Fix scroll position bug](https://github.com/atom/go-to-line/pull/31)\n\n### [image-view](https://github.com/atom/image-view)\n\nv0.57.0...v0.58.0\n- [atom/image-view#54 - Actually use url's by using file:// and support Windows paths](https://github.com/atom/image-view/pull/54)\n- [atom/image-view#56 - Add .bmp support](https://github.com/atom/image-view/pull/56)\n\n### [line-ending-selector](https://github.com/atom/line-ending-selector)\n\nv0.4.1...v0.5.0\n- [atom/line-ending-selector#27 - Allow old-style EOL terminators to be modified](https://github.com/atom/line-ending-selector/pull/27)\n\n### [notifications](https://github.com/atom/notifications)\n\nv0.63.1...v0.64.1\n- [atom/notifications#117 - use package manager to get debug info instead of apm process](https://github.com/atom/notifications/pull/117)\n- [atom/notifications#121 - Replace user profile in issue titles](https://github.com/atom/notifications/pull/121)\n- [atom/notifications#124 - Shorter close animation](https://github.com/atom/notifications/pull/124)\n\n### [open-on-github](https://github.com/atom/open-on-github)\n\nv1.0.1...v1.1.0\n- [atom/open-on-github#67 - Use public release for CI](https://github.com/atom/open-on-github/pull/67)\n- [atom/open-on-github#68 - Implement support of GitHub wiki urls](https://github.com/atom/open-on-github/pull/68)\n\n### [settings-view](https://github.com/atom/settings-view)\n\nv0.235.1...v0.238.0\n- [atom/settings-view#773 - Allow to search keybindings using multi-keyword query](https://github.com/atom/settings-view/pull/773)\n- [atom/settings-view#784 - Use existential operator for existence](https://github.com/atom/settings-view/pull/784)\n- [atom/settings-view#788 - Support descriptions for enum values in config](https://github.com/atom/settings-view/pull/788)\n- [atom/settings-view#794 - Minor fix for before pseudo element](https://github.com/atom/settings-view/pull/794)\n- [atom/settings-view#796 - Disable all checkboxes within package readme. Fixes #628](https://github.com/atom/settings-view/pull/796)\n\n### [status-bar](https://github.com/atom/status-bar)\n\nv1.2.3...v1.3.1\n- [atom/status-bar#148 - Windows compatibility](https://github.com/atom/status-bar/pull/148)\n- [atom/status-bar#149 - Fix ahead/behind count not being shown](https://github.com/atom/status-bar/pull/149)\n\n### [styleguide](https://github.com/atom/styleguide)\n\nv0.45.2...v0.46.0\n- [atom/styleguide#36 - Restyling](https://github.com/atom/styleguide/pull/36)\n- [atom/styleguide#37 - Organize index](https://github.com/atom/styleguide/pull/37)\n- [atom/styleguide#38 - Add “Expand All” button](https://github.com/atom/styleguide/pull/38)\n- [atom/styleguide#39 - Sticky header](https://github.com/atom/styleguide/pull/39)\n- [atom/styleguide#40 - Some more improvements](https://github.com/atom/styleguide/pull/40)\n- [atom/styleguide#43 - Some more improvements II](https://github.com/atom/styleguide/pull/43)\n\n### [symbols-view](https://github.com/atom/symbols-view)\n\nv0.112.0...v0.113.0\n- [atom/symbols-view#107 - Make quickJumpToSymbol optional](https://github.com/atom/symbols-view/pull/107)\n- [atom/symbols-view#169 - Fix go-to-declaration for Ruby identifiers in some cases](https://github.com/atom/symbols-view/pull/169)\n- [atom/symbols-view#170 - Fix return-from-declaration when navigating to an unsaved file](https://github.com/atom/symbols-view/pull/170)\n\n### [tabs](https://github.com/atom/tabs)\n\nv0.96.0...v0.98.0\n- [atom/tabs#327 - remove needless prefixes](https://github.com/atom/tabs/pull/327)\n- [atom/tabs#252 - Drag and drop layout management](https://github.com/atom/tabs/pull/252)\n- [atom/tabs#330 - Ignore addNewTabsAtEnd config when dragging to a different pane](https://github.com/atom/tabs/pull/330)\n\n### [tree-view](https://github.com/atom/tree-view)\n\nv0.205.0...v0.208.0\n- [atom/tree-view#805 - Select first sub entry on expand directory if already expanded](https://github.com/atom/tree-view/pull/805)\n- [atom/tree-view#815 - Enclose path in quotes for explorer.exe](https://github.com/atom/tree-view/pull/815)\n- [atom/tree-view#756 - Fix #732: Tree-view API is not being called on startup](https://github.com/atom/tree-view/pull/756)\n- [atom/tree-view#821 - Update file icons when service is reset](https://github.com/atom/tree-view/pull/821)\n- [atom/tree-view#826 - rename file from tab](https://github.com/atom/tree-view/pull/826)\n- [atom/tree-view#649 - Fix copy/pasting files under certain scenarios](https://github.com/atom/tree-view/pull/649)\n- [atom/tree-view#582 - Add option to always open existing view](https://github.com/atom/tree-view/pull/582)\n\n### [language-c](https://github.com/atom/language-c)\n\nv0.51.3...v0.52.1\n- [atom/language-c#132 - Move C++11 keywords to c++.cson](https://github.com/atom/language-c/pull/132)\n- [atom/language-c#138 - Improve handling of Emacs modeline detection](https://github.com/atom/language-c/pull/138)\n- [atom/language-c#139 - Fix pattern-matching of Emacs modelines](https://github.com/atom/language-c/pull/139)\n- [atom/language-c#141 - Tokenize binary literal as 'constant.numeric.c'](https://github.com/atom/language-c/pull/141)\n- [atom/language-c#142 - Tokenize pointer access to member](https://github.com/atom/language-c/pull/142)\n- [atom/language-c#145 - Add .ino extension to c++ list](https://github.com/atom/language-c/pull/145)\n- [atom/language-c#147 - Update c.son - Added '$' as a valid macro name.](https://github.com/atom/language-c/pull/147)\n\n### [language-clojure](https://github.com/atom/language-clojure)\n\nv0.20.0...v0.21.0\n- [atom/language-clojure#40 - Add some basic specs for the grammar](https://github.com/atom/language-clojure/pull/40)\n- [atom/language-clojure#37 - new rule for Parinfer](https://github.com/atom/language-clojure/pull/37)\n\n### [language-coffee-script](https://github.com/atom/language-coffee-script)\n\nv0.46.1...v0.47.0\n- [atom/language-coffee-script#78 - Correct some incorrect scopes](https://github.com/atom/language-coffee-script/pull/78)\n- [atom/language-coffee-script#81 - Tokenize #{ as a comment](https://github.com/atom/language-coffee-script/pull/81)\n- [atom/language-coffee-script#83 - Recognize code blocks after lists](https://github.com/atom/language-coffee-script/pull/83)\n\n### [language-css](https://github.com/atom/language-css)\n\nv0.36.1...v0.36.2\n- [atom/language-css#59 - Add text-overflow property name](https://github.com/atom/language-css/pull/59)\n\n### [language-gfm](https://github.com/atom/language-gfm)\n\nv0.85.0...v0.86.0\n- [atom/language-gfm#148 - refactor: extend shell code support](https://github.com/atom/language-gfm/pull/148)\n\n### [language-git](https://github.com/atom/language-git)\n\nv0.12.1...v0.13.0\n- [atom/language-git#18 - Recognize gitconfig, gitmodules without leading dot](https://github.com/atom/language-git/pull/18)\n\n### [language-java](https://github.com/atom/language-java)\n\nv0.17.0...v0.22.0\n- [atom/language-java#22 - Tokenize punctuation (and generics)](https://github.com/atom/language-java/pull/22)\n- [atom/language-java#34 - Added snippet for serialVersionUID](https://github.com/atom/language-java/pull/34)\n- [atom/language-java#38 - Member declaration cannot end after name](https://github.com/atom/language-java/pull/38)\n- [atom/language-java#39 - Correctly differentiate between variables and methods](https://github.com/atom/language-java/pull/39)\n- [atom/language-java#41 - Just because a variable is capitalized doesn't mean it's constant](https://github.com/atom/language-java/pull/41)\n- [atom/language-java#40 - Do not set scope \"return-type\" to space after return type](https://github.com/atom/language-java/pull/40)\n- [atom/language-java#42 - Tokenize instance variables correctly](https://github.com/atom/language-java/pull/42)\n- [atom/language-java#43 - Differentiate between function and method calls](https://github.com/atom/language-java/pull/43)\n- [atom/language-java#44 - Capitalized variables are not (always) constants.](https://github.com/atom/language-java/pull/44)\n- [atom/language-java#45 - Tokenize objects and properties](https://github.com/atom/language-java/pull/45)\n\n### [language-javascript](https://github.com/atom/language-javascript)\n\nv0.110.0...v0.119.0\n- [atom/language-javascript#312 - Improve functions](https://github.com/atom/language-javascript/pull/312)\n- [atom/language-javascript#331 - Fix regex in arrow function](https://github.com/atom/language-javascript/pull/331)\n- [atom/language-javascript#332 - Add grammar to parse JSDoc variable type, variable name and description](https://github.com/atom/language-javascript/pull/332)\n- [atom/language-javascript#346 - Declare Required Modules As Const Instead Of Var](https://github.com/atom/language-javascript/pull/346)\n- [atom/language-javascript#351 - Update Math highlighting.](https://github.com/atom/language-javascript/pull/351)\n- [atom/language-javascript#352 - Added support for Unity3d WebGL native plugin types](https://github.com/atom/language-javascript/pull/352)\n- [atom/language-javascript#357 - Fixes #356](https://github.com/atom/language-javascript/pull/357)\n- [atom/language-javascript#362 - Highlight GraphQL inside Relay.QL template strings](https://github.com/atom/language-javascript/pull/362)\n- [atom/language-javascript#347 - Add performance highlighting.](https://github.com/atom/language-javascript/pull/347)\n- [atom/language-javascript#348 - Fix class name highlighting.](https://github.com/atom/language-javascript/pull/348)\n- [atom/language-javascript#339 - Improve multiline const destructuring](https://github.com/atom/language-javascript/pull/339)\n- [atom/language-javascript#341 - Fixes #338: source.css parsing conflicts with CSS template parsing](https://github.com/atom/language-javascript/pull/341)\n- [atom/language-javascript#327 - Improve objects, properties](https://github.com/atom/language-javascript/pull/327)\n- [atom/language-javascript#367 - Don't treat function calls as constant](https://github.com/atom/language-javascript/pull/367)\n- [atom/language-javascript#360 - Fix constructor body not being highlighted](https://github.com/atom/language-javascript/pull/360)\n- [atom/language-javascript#358 - Fix console, Math matching](https://github.com/atom/language-javascript/pull/358)\n- [atom/language-javascript#373 - Style `arguments` like `this`, style superclass name distinctly](https://github.com/atom/language-javascript/pull/373)\n\n### [language-make](https://github.com/atom/language-make)\n\nv0.21.1...v0.22.2\n- [atom/language-make#33 - Continue tokenizing prerequisites after an escaped linebreak](https://github.com/atom/language-make/pull/33)\n- [atom/language-make#36 - Tokenize global functions](https://github.com/atom/language-make/pull/36)\n- [atom/language-make#38 - Add BSDmakefile and KBuild as recognised Makefile names](https://github.com/atom/language-make/pull/38)\n- [atom/language-make#42 - Add support for .imk files](https://github.com/atom/language-make/pull/42)\n- [atom/language-make#43 - Add highlighting for automatic variable $|](https://github.com/atom/language-make/pull/43)\n\n### [language-perl](https://github.com/atom/language-perl)\n\nv0.34.0...v0.35.0\n- [atom/language-perl#66 - Add an \"impossible\" rule to Perl's **END** pattern](https://github.com/atom/language-perl/pull/66)\n- [atom/language-perl#70 - add `say`, `given`, `when`, and `default` to perl grammer](https://github.com/atom/language-perl/pull/70)\n\n### [language-python](https://github.com/atom/language-python)\n\nv0.43.1...v0.45.0\n- [atom/language-python#145 - Fixing the class snippet by adding period to the doc string](https://github.com/atom/language-python/pull/145)\n- [atom/language-python#146 - Add RecursionError](https://github.com/atom/language-python/pull/146)\n- [atom/language-python#147 - Add StopSyncIteration exception](https://github.com/atom/language-python/pull/147)\n- [atom/language-python#149 - Add import snippets](https://github.com/atom/language-python/pull/149)\n\n### [language-sass](https://github.com/atom/language-sass)\n\nv0.46.0...v0.52.0\n- [atom/language-sass#84 - Fix comments](https://github.com/atom/language-sass/pull/84)\n- [atom/language-sass#116 - add outline-offset property](https://github.com/atom/language-sass/pull/116)\n- [atom/language-sass#109 - Add align-items and justify-content](https://github.com/atom/language-sass/pull/109)\n- [atom/language-sass#117 - Add background properties](https://github.com/atom/language-sass/pull/117)\n- [atom/language-sass#118 - Add units](https://github.com/atom/language-sass/pull/118)\n- [atom/language-sass#105 - Tokenize closing attribute-selector bracket](https://github.com/atom/language-sass/pull/105)\n- [atom/language-sass#110 - Fix interpolation boundaries](https://github.com/atom/language-sass/pull/110)\n- [atom/language-sass#111 - Tokenize indented variables in Sass](https://github.com/atom/language-sass/pull/111)\n- [atom/language-sass#113 - Tokenize comments in variables](https://github.com/atom/language-sass/pull/113)\n- [atom/language-sass#119 - Add text propaties](https://github.com/atom/language-sass/pull/119)\n- [atom/language-sass#123 - Revert tokenization change for attribute classes](https://github.com/atom/language-sass/pull/123)\n- [atom/language-sass#122 - Add transition keyword values](https://github.com/atom/language-sass/pull/122)\n- [atom/language-sass#124 - Add display property](https://github.com/atom/language-sass/pull/124)\n\n### [language-shellscript](https://github.com/atom/language-shellscript)\n\nv0.21.1...v0.22.3\n- [atom/language-shellscript#40 - Update Atom contributing guide link](https://github.com/atom/language-shellscript/pull/40)\n- [atom/language-shellscript#42 - add function and alias snippets to language-shellscript](https://github.com/atom/language-shellscript/pull/42)\n- [atom/language-shellscript#43 - Improve firstLineMatch pattern](https://github.com/atom/language-shellscript/pull/43)\n- [atom/language-shellscript#44 - Adding install file ext](https://github.com/atom/language-shellscript/pull/44)\n- [atom/language-shellscript#45 - Adding zsh-theme ext](https://github.com/atom/language-shellscript/pull/45)\n- [atom/language-shellscript#49 - added file type](https://github.com/atom/language-shellscript/pull/49)\n\n### [language-sql](https://github.com/atom/language-sql)\n\nv0.20.0...v0.21.1\n- [atom/language-sql#31 - Add .psql to list of recognized SQL extensions](https://github.com/atom/language-sql/pull/31)\n- [atom/language-sql#33 - Extend DROP keyword; add ADD keyword](https://github.com/atom/language-sql/pull/33)\n- [atom/language-sql#34 - Tokenize words ending with integers](https://github.com/atom/language-sql/pull/34)\n\n### [language-todo](https://github.com/atom/language-todo)\n\nv0.27.0...v0.28.0\n- [atom/language-todo#45 - Added new keyword : BUG and also added python support](https://github.com/atom/language-todo/pull/45)\n\n### [language-xml](https://github.com/atom/language-xml)\n\nv0.34.4...v0.34.8\n- [atom/language-xml#46 - Add icls file type](https://github.com/atom/language-xml/pull/46)\n- [atom/language-xml#47 - Add GPX (GPS Exchange Format) as XML file-type](https://github.com/atom/language-xml/pull/47)\n- [atom/language-xml#49 - Add .dae (COLLADA) to recognised XML types](https://github.com/atom/language-xml/pull/49)\n- [atom/language-xml#50 - Add .ppj to recognized file types](https://github.com/atom/language-xml/pull/50)\n\n### [language-yaml](https://github.com/atom/language-yaml)\n\nv0.25.2...v0.26.0\n- [atom/language-yaml#45 - Tokenize true, false, and null as constants](https://github.com/atom/language-yaml/pull/45)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:07.763Z"
+    "releases_fetched_at": "2017-07-08T21:47:45.079Z"
   },
   "autoedit": {
     "releases": [
@@ -50997,7 +50997,7 @@
         "body": "Working version. Only bug is that if you upload more then one vide/audio at a time it only transcribes the last one. However if you do one at a time (it takes 5min to transcribe regardless of the length of the video) then it works fine.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:07.807Z"
+    "releases_fetched_at": "2017-07-08T21:47:45.139Z"
   },
   "bdash": {
     "releases": [
@@ -51981,7 +51981,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:07.882Z"
+    "releases_fetched_at": "2017-07-08T21:47:45.222Z"
   },
   "beaker-browser": {
     "releases": [
@@ -53589,7 +53589,7 @@
         "body": "Basic browsing behaviors, Dat and IPFS protocols, and plugins.\n\nhttp://pfrazee.github.io/2016/08/10/beaker-browser-0.1.html\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:07.984Z"
+    "releases_fetched_at": "2017-07-08T21:47:45.345Z"
   },
   "bitbloq": {
     "releases": [
@@ -54392,7 +54392,7 @@
         "body": "Binaries release\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:08.040Z"
+    "releases_fetched_at": "2017-07-08T21:47:45.431Z"
   },
   "bitcrypt": {
     "releases": [
@@ -54831,7 +54831,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:08.086Z"
+    "releases_fetched_at": "2017-07-08T21:47:45.493Z"
   },
   "blankup": {
     "releases": [
@@ -55296,7 +55296,7 @@
         "body": "First release of the clean and multi-platform Markdown editor with clarity :+1:\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:08.150Z"
+    "releases_fetched_at": "2017-07-08T21:47:45.559Z"
   },
   "boostnote": {
     "releases": [
@@ -55560,7 +55560,7 @@
         "body": "v0.8.5\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:08.199Z"
+    "releases_fetched_at": "2017-07-08T21:47:45.660Z"
   },
   "browser-dispatcher": {
     "releases": [
@@ -55705,7 +55705,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:08.247Z"
+    "releases_fetched_at": "2017-07-08T21:47:45.729Z"
   },
   "buka": {
     "releases": [
@@ -55972,7 +55972,7 @@
         "body": "[![Download Buka](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/buka/files/v1.0.0/)"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:08.307Z"
+    "releases_fetched_at": "2017-07-08T21:47:45.807Z"
   },
   "caprine": {
     "releases": [
@@ -56132,7 +56132,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 33721784,
-            "download_count": 2559,
+            "download_count": 2561,
             "created_at": "2017-06-15T14:35:53Z",
             "updated_at": "2017-06-15T14:35:56Z",
             "browser_download_url": "https://github.com/sindresorhus/caprine/releases/download/v2.4.0/caprine-setup-2.4.0.exe"
@@ -56196,7 +56196,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 169,
-            "download_count": 22271,
+            "download_count": 22276,
             "created_at": "2017-06-15T14:51:36Z",
             "updated_at": "2017-06-15T14:51:37Z",
             "browser_download_url": "https://github.com/sindresorhus/caprine/releases/download/v2.4.0/latest-mac.json"
@@ -56228,7 +56228,7 @@
             "content_type": "text/yaml",
             "state": "uploaded",
             "size": 116,
-            "download_count": 4233,
+            "download_count": 4236,
             "created_at": "2017-06-15T14:35:53Z",
             "updated_at": "2017-06-15T14:35:54Z",
             "browser_download_url": "https://github.com/sindresorhus/caprine/releases/download/v2.4.0/latest.yml"
@@ -60631,7 +60631,7 @@
         "body": "# [Download](https://github.com/sindresorhus/caprine/releases/download/0.1.0/Caprine-0.1.0.zip)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:08.480Z"
+    "releases_fetched_at": "2017-07-08T21:47:45.950Z"
   },
   "caption": {
     "releases": [
@@ -60727,7 +60727,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 52882511,
-            "download_count": 2602,
+            "download_count": 2604,
             "created_at": "2017-06-12T12:31:00Z",
             "updated_at": "2017-06-12T12:50:21Z",
             "browser_download_url": "https://github.com/gielcobben/Caption/releases/download/v1.3.0/Caption-v1.3.0-darwin_x64.zip"
@@ -61146,7 +61146,7 @@
         "body": "Find the right subtitles. Easy. 🍾 🎉\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:08.535Z"
+    "releases_fetched_at": "2017-07-08T21:47:45.996Z"
   },
   "cerebro": {
     "releases": [
@@ -64351,11 +64351,11 @@
         "body": "#### First beta release!\n\n## Features:\n- Google search with suggestions;\n- Keyboard navigation in results and preview;\n- Search and launch applications;\n- Files navigation with previews for main file formats (pdf, images, text, code) by `/` or `~`;\n- Calculator;\n- Smart converter for currency, distance, mass and temperature;\n- Translate with yandex translate API;\n- OSx contacts search with keyboard navigation in fields and ability to copy field to clipboard;\n- Define in built-in dictionary;\n- Search for gifs on giphy.com, i.e. `gif funny`, `how i met your mother gif`;\n- System commands: `Logout`, `Sleep`, `Lock`, `Restart`, `Shut Down`, `Screen Saver`;\n- Open system directory: `Airdrop`, `Icloud drive`, `Trash`;\n- Search on google maps (i.e. `Barcelona map`);\n- Open URL + show summary of webpage based on meta-tags;\n\nMore geeky:\n- Kill process by name so you can always kill Cerebro from Cerebro;\n- Show your internal and external IP;\n\n### Demo\n\n![](https://cloud.githubusercontent.com/assets/594298/20180624/858a483a-a75b-11e6-94a1-ef1edc4d95c3.gif)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:08.644Z"
+    "releases_fetched_at": "2017-07-08T21:47:46.097Z"
   },
   "cliptext": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T21:37:08.687Z"
+    "releases_fetched_at": "2017-07-08T21:47:46.153Z"
   },
   "cloudcmd": {
     "releases": [
@@ -73023,11 +73023,11 @@
         "body": "## feature\n- (package) edward v2.6.0\n- (package) dword v2.6.0\n- (package) gulp-jshint v2.0.0\n- (package) nupdate v2.1.0\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:08.876Z"
+    "releases_fetched_at": "2017-07-08T21:47:46.405Z"
   },
   "cocos-creator": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T21:37:08.908Z"
+    "releases_fetched_at": "2017-07-08T21:47:46.452Z"
   },
   "correo": {
     "releases": [
@@ -73166,7 +73166,7 @@
         "body": "## Features\n- Run Gmail right from the Taskbar(in Windows) or from the Menubar(in macOS).\n- App will keep alive in tray for quick usage.\n- Uses Gmail's UI for mobile so it's best to use within menubar/taskbar.\n- Cross platform\n  - Windows, macOS and Linux ready.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:08.966Z"
+    "releases_fetched_at": "2017-07-08T21:47:46.512Z"
   },
   "cozy-desktop": {
     "releases": [
@@ -75344,7 +75344,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:09.065Z"
+    "releases_fetched_at": "2017-07-08T21:47:46.615Z"
   },
   "cumulus": {
     "releases": [
@@ -76469,11 +76469,11 @@
         "body": "Added pagintation to Cumulus, complete with media key support — of course.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:09.137Z"
+    "releases_fetched_at": "2017-07-08T21:47:46.697Z"
   },
   "cypress": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T21:37:09.181Z"
+    "releases_fetched_at": "2017-07-08T21:47:46.750Z"
   },
   "data-pixels-playground": {
     "releases": [
@@ -76548,7 +76548,7 @@
         "body": "**Create Pixel Art Programmatically**\r\nWindows 64-bit"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:09.232Z"
+    "releases_fetched_at": "2017-07-08T21:47:46.806Z"
   },
   "dbglass": {
     "releases": [
@@ -77939,7 +77939,7 @@
         "body": "**First Initial pre-release**\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:09.317Z"
+    "releases_fetched_at": "2017-07-08T21:47:46.876Z"
   },
   "deco-ide": {
     "releases": [
@@ -78148,7 +78148,7 @@
         "body": "### Release Notes 0.7.0\n\nThe Deco team and contributors are proud to bring you the all new Deco 0.7.0! Thanks to your feedback, we prioritized improving Android support and working with existing React Native projects.\n\n**Highlights**\n- Deco now supports building and running React Native apps for Android! Choose between running with AVD manager or Genymotion.\n- Deco works better with existing projects - paths used to specify build targets and dependencies can now be tweaked in settings. Deco uses the `watchman` in the current path if it exists, instead of terminating it.\n- An all new, highly-configurable `deco.config.js` for integrating Deco into a custom workflow.\n- Many bugfixes and smaller improvements, outlined below.\n\n**Details**\n- fix ruby gem dependency issue - https://github.com/decosoftware/deco-ide/pull/9\n- fixed help menu crash - https://github.com/decosoftware/deco-ide/pull/21\n- improve default fonts on linux - https://github.com/decosoftware/deco-ide/pull/37\n- file tree -> show in finder - https://github.com/decosoftware/deco-ide/pull/49\n- add setting to choose npm registry - https://github.com/decosoftware/deco-ide/pull/50\n- use user's watchman if it exists - https://github.com/decosoftware/deco-ide/pull/64\n- add uninstall script - https://github.com/decosoftware/deco-ide/pull/68\n- update default project to RN 0.27.2 - https://github.com/decosoftware/deco-ide/pull/73\n- fix issue where file tree is empty - https://github.com/decosoftware/deco-ide/pull/77\n- remove unused imports - https://github.com/decosoftware/deco-ide/pull/80\n- cmd+w closes tab, not window - https://github.com/decosoftware/deco-ide/pull/83\n- many improvements to build/run - https://github.com/decosoftware/deco-ide/pull/90\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:09.370Z"
+    "releases_fetched_at": "2017-07-08T21:47:46.963Z"
   },
   "destroyer": {
     "releases": [
@@ -78400,7 +78400,7 @@
         "body": "### Minor Changes\n- Add metadata editor with metadata and artwork analysis 🍭: 04e5f96ec821033024031e226ca21420535bd004\n- Track and album sorting: ccb718244fcb562e526a4e2d1b5344da9f509482\n- Add close button to search: a987154a0d389c91d9f947d17255dbede8e0fb8c\n- Functional components 🤖: a1c60fbbc47b1ba487b4c4ad933ce8311a7739e6\n- Add new default cover image: 70cf7d248c3b12fec513d8b2cf3d890d0d3b9c03\n- New app icon: 35d9b53fc7fbce1914dc57c26b4811d60b849f4f\n- Add ffmpeg binaries 🐺: f4e3fc089be6b7c487f928e3006e6366f9b6125a\n- Svg close button: f9ed8c7ffa26c7ded7e36153b236057217b445c6\n\n### Patches\n- Code cleanup: 622bd447d0c3855f71035ee6a29ead1d210507ec\n- Search and keyboard optimisation: 627172a0b0465aa574cbb1d5b6710767c5f200c7\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:09.414Z"
+    "releases_fetched_at": "2017-07-08T21:47:47.026Z"
   },
   "devdocs-app": {
     "releases": [
@@ -82347,7 +82347,7 @@
         "body": "- Load devdocs.io in mainWindow\n- Add a temp menu\n- Add a temp icon\n  ![2016-08-11 10 55 18](https://cloud.githubusercontent.com/assets/8784712/17592907/b7715f96-6016-11e6-97a4-8f04976460ed.png)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:09.563Z"
+    "releases_fetched_at": "2017-07-08T21:47:47.221Z"
   },
   "devrant-io-unofficial": {
     "releases": [
@@ -82850,7 +82850,7 @@
         "body": "<h1 align=\"center\">\n  <a href=\"https://devrant.io\"><img alt='devRant' width='256' height='256'  src=\"https://raw.githubusercontent.com/Meadowcottage/devRant/master/build/icon-512.png\"></a>\n    <br>\n    devRant Desktop | v1.0.1\n</h1>\n\n> This is the first initial release for the unofficial devRant.io desktop app. Built using the Electron framework, it uses the current devRant.io live site and ports it to a desktop client. Along with some minor additions and alterations to make the user experience much smoother.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:09.663Z"
+    "releases_fetched_at": "2017-07-08T21:47:47.326Z"
   },
   "domterm": {
     "releases": [
@@ -82929,7 +82929,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:09.702Z"
+    "releases_fetched_at": "2017-07-08T21:47:47.402Z"
   },
   "donut": {
     "releases": [
@@ -86744,7 +86744,7 @@
         "body": "## Initial release\n\n[![One Dance](http://img.youtube.com/vi/eyGm-dpJWn0/0.jpg)](http://www.youtube.com/watch?v=eyGm-dpJWn0)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:09.833Z"
+    "releases_fetched_at": "2017-07-08T21:47:47.545Z"
   },
   "easytongue": {
     "releases": [
@@ -87157,7 +87157,7 @@
         "body": "- three new languages (Portuguese 🇧🇷, Japanese 🇯🇵 and Italian 🇮🇹)"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:09.876Z"
+    "releases_fetched_at": "2017-07-08T21:47:47.615Z"
   },
   "electorrent": {
     "releases": [
@@ -93750,7 +93750,7 @@
         "body": "- First release for windows & macOS\n- Magnet links for windows/mac\n- WebUI API integration\n- Electron 1.2.6 framework\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:10.051Z"
+    "releases_fetched_at": "2017-07-08T21:47:47.826Z"
   },
   "elements": {
     "releases": [
@@ -94061,7 +94061,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:10.123Z"
+    "releases_fetched_at": "2017-07-08T21:47:47.899Z"
   },
   "elite-journal": {
     "releases": [
@@ -104726,7 +104726,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:10.356Z"
+    "releases_fetched_at": "2017-07-08T21:47:48.273Z"
   },
   "englishextra-app": {
     "releases": [
@@ -105377,11 +105377,11 @@
         "body": "English Grammar for Russian-Speakers—an App for Windows / Android / Linux\r\n\r\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:10.421Z"
+    "releases_fetched_at": "2017-07-08T21:47:48.359Z"
   },
   "epictask": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T21:37:10.456Z"
+    "releases_fetched_at": "2017-07-08T21:47:48.419Z"
   },
   "etcher": {
     "releases": [
@@ -106348,11 +106348,11 @@
         "body": "- [Etcher-1.0.0-beta.17-darwin-x64.dmg](https://resin-production-downloads.s3.amazonaws.com/etcher/1.0.0-beta.17/Etcher-1.0.0-beta.17-darwin-x64.dmg)\n- [Etcher-1.0.0-beta.17-darwin-x64.zip](https://resin-production-downloads.s3.amazonaws.com/etcher/1.0.0-beta.17/Etcher-1.0.0-beta.17-darwin-x64.zip)\n- [Etcher-1.0.0-beta.17-linux-x64.zip](https://resin-production-downloads.s3.amazonaws.com/etcher/1.0.0-beta.17/Etcher-1.0.0-beta.17-linux-x64.zip)\n- [Etcher-1.0.0-beta.17-linux-x86.zip](https://resin-production-downloads.s3.amazonaws.com/etcher/1.0.0-beta.17/Etcher-1.0.0-beta.17-linux-x86.zip)\n- [Etcher-1.0.0-beta.17-win32-x64.exe](https://resin-production-downloads.s3.amazonaws.com/etcher/1.0.0-beta.17/Etcher-1.0.0-beta.17-win32-x64.exe)\n- [Etcher-1.0.0-beta.17-win32-x86.exe](https://resin-production-downloads.s3.amazonaws.com/etcher/1.0.0-beta.17/Etcher-1.0.0-beta.17-win32-x86.exe)\n- [Etcher-1.0.0-beta.17-win32-x64.zip](https://resin-production-downloads.s3.amazonaws.com/etcher/1.0.0-beta.17/Etcher-1.0.0-beta.17-win32-x64.zip)\n- [Etcher-1.0.0-beta.17-win32-x86.zip](https://resin-production-downloads.s3.amazonaws.com/etcher/1.0.0-beta.17/Etcher-1.0.0-beta.17-win32-x86.zip)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:10.504Z"
+    "releases_fetched_at": "2017-07-08T21:47:48.505Z"
   },
   "ffftp": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T21:37:10.551Z"
+    "releases_fetched_at": "2017-07-08T21:47:48.563Z"
   },
   "firebase-admin": {
     "releases": [
@@ -106394,7 +106394,7 @@
         "body": "Notable Changes\n- Windows, Mac Installer\n- Update checker\n- Configuration validator\n- Connection test button\n\nhttps://firebaseadmin.com/releases#release101\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:10.601Z"
+    "releases_fetched_at": "2017-07-08T21:47:48.627Z"
   },
   "foco": {
     "releases": [
@@ -106973,7 +106973,7 @@
         "body": "- Electron version updated to 1.3.3\n- Keyboard shortcuts added \n  - Quit - <kbd>command/ctrl + Q </kbd>\n  - Reload - <kbd> command/ctrl + R </kbd>\n- Small bug fixes \n- Added close button to quit app\n- Window position on linux fixed\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:10.662Z"
+    "releases_fetched_at": "2017-07-08T21:47:48.692Z"
   },
   "fog": {
     "releases": [
@@ -107538,7 +107538,7 @@
         "body": "Initial release.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:10.716Z"
+    "releases_fetched_at": "2017-07-08T21:47:48.754Z"
   },
   "fromscratch": {
     "releases": [
@@ -108533,7 +108533,7 @@
         "body": "Initial release of FromScratch, a simple but smart note taking application. \n- small and simple, the only UI is the text you type\n- automatically saves everything you type, no need to manually save\n- handy shotcuts to move lines around to quickly order your content\n- automatic indenting\n- replaces common syntax into better looking symbols, such as arrows\n\nVisit http://fromscratch.rocks for more information\n\nFor Arch users, [FromScratch is available on AUR](https://aur.archlinux.org/packages/fromscratch-bin/)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:10.797Z"
+    "releases_fetched_at": "2017-07-08T21:47:48.855Z"
   },
   "gaucho": {
     "releases": [
@@ -109476,7 +109476,7 @@
         "body": "> The node graphical task runner. Powered by Yerbamate.\n\nWith Gaucho, you can easily run/stop tasks (any script or program) so you can start servers, execute builds or whatever you need with a single click\n\n![1-0](https://cloud.githubusercontent.com/assets/5960567/21082536/5f0b04d2-bfd5-11e6-9553-0f5856bcaace.png)\n_Gaucho 0.1.0 screenshot_\n\n## Changelog\n- Electron packager\n- Yerbamate integration\n- Basic UI\n- Materializecss integration\n- Vue.js framework integration\n- User configuration handler\n- Edit tasks controls\n- Run/Stop tasks controls\n- Multiple suits support\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:10.851Z"
+    "releases_fetched_at": "2017-07-08T21:47:48.934Z"
   },
   "gifbar": {
     "releases": [
@@ -109901,11 +109901,11 @@
         "body": "- Create basic [BrowserWindow](http://electron.atom.io/docs/api/browser-window/) that is shown/hidden when the user toggles the added [Tray](http://electron.atom.io/docs/api/tray/) item\n- Uses the [GIPHY API](https://api.giphy.com/) for viewing/searching GIFs\n- Added [MIT License](https://github.com/dcrousso/GIFBar/blob/master/license)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:10.907Z"
+    "releases_fetched_at": "2017-07-08T21:47:49.039Z"
   },
   "github-desktop": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T21:37:10.957Z"
+    "releases_fetched_at": "2017-07-08T21:47:49.088Z"
   },
   "glyphr-studio": {
     "releases": [
@@ -111692,7 +111692,7 @@
         "body": "First testing release\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:11.038Z"
+    "releases_fetched_at": "2017-07-08T21:47:49.182Z"
   },
   "groupme": {
     "releases": [
@@ -112315,7 +112315,7 @@
         "body": "- Create basic [BrowserWindow](http://electron.atom.io/docs/api/browser-window/) that loads the [GroupMe login page](https://web.groupme.com/signin) (automatically redirects logged in users)\n- Allows only one window to be created at a time\n- Added [MIT License](https://github.com/dcrousso/GroupMe/blob/master/license)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:11.102Z"
+    "releases_fetched_at": "2017-07-08T21:47:49.295Z"
   },
   "hardinfo": {
     "releases": [
@@ -112390,7 +112390,7 @@
         "body": "only support mac os/osx\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:11.156Z"
+    "releases_fetched_at": "2017-07-08T21:47:49.355Z"
   },
   "harmony": {
     "releases": [
@@ -119057,7 +119057,7 @@
         "body": "First beta version\n\nMostly stable\nCoverflow disabled by default (checkbox in the settings) due to some bugs\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:11.369Z"
+    "releases_fetched_at": "2017-07-08T21:47:49.578Z"
   },
   "hawkeye": {
     "releases": [
@@ -119650,7 +119650,7 @@
         "body": "Never fear, Hawk Eye is here!\n\nThis is the initial release of Hawk Eye. You can find more information on the [Hark website](https://harksys.com/labs/introducing-hawk-eye-a-useful-app-for-github-notifications).\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:11.428Z"
+    "releases_fetched_at": "2017-07-08T21:47:49.654Z"
   },
   "healthi": {
     "releases": [
@@ -120425,7 +120425,7 @@
         "body": "_Enjoy the first version of the app!_\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:11.499Z"
+    "releases_fetched_at": "2017-07-08T21:47:49.727Z"
   },
   "hostsdock": {
     "releases": [
@@ -120794,7 +120794,7 @@
         "body": "Please download zip according to your platform. 请根据你的操作系统下载对应压缩包。\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:11.559Z"
+    "releases_fetched_at": "2017-07-08T21:47:49.800Z"
   },
   "hyper": {
     "releases": [
@@ -120922,7 +120922,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 42907998,
-            "download_count": 20485,
+            "download_count": 20486,
             "created_at": "2017-05-12T21:58:31Z",
             "updated_at": "2017-05-12T21:58:34Z",
             "browser_download_url": "https://github.com/zeit/hyper/releases/download/1.3.3/hyper-1.3.3-mac.zip"
@@ -120986,7 +120986,7 @@
             "content_type": "application/x-apple-diskimage",
             "state": "uploaded",
             "size": 39323780,
-            "download_count": 14001,
+            "download_count": 14002,
             "created_at": "2017-05-12T21:59:08Z",
             "updated_at": "2017-05-12T21:59:12Z",
             "browser_download_url": "https://github.com/zeit/hyper/releases/download/1.3.3/hyper-1.3.3.dmg"
@@ -121018,7 +121018,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 66954240,
-            "download_count": 38408,
+            "download_count": 38409,
             "created_at": "2017-05-12T21:54:26Z",
             "updated_at": "2017-05-12T21:54:30Z",
             "browser_download_url": "https://github.com/zeit/hyper/releases/download/1.3.3/hyper-Setup-1.3.3.exe"
@@ -121050,7 +121050,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 32209522,
-            "download_count": 5854,
+            "download_count": 5856,
             "created_at": "2017-05-12T21:58:54Z",
             "updated_at": "2017-05-12T22:01:40Z",
             "browser_download_url": "https://github.com/zeit/hyper/releases/download/1.3.3/hyper_1.3.3.deb"
@@ -121114,7 +121114,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 75,
-            "download_count": 2564310,
+            "download_count": 2564623,
             "created_at": "2017-05-12T21:54:26Z",
             "updated_at": "2017-05-12T21:54:26Z",
             "browser_download_url": "https://github.com/zeit/hyper/releases/download/1.3.3/RELEASES"
@@ -124141,7 +124141,7 @@
         "body": "Lots of bugfixes!\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:11.686Z"
+    "releases_fetched_at": "2017-07-08T21:47:50.023Z"
   },
   "i5sing": {
     "releases": [
@@ -124216,7 +124216,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:11.732Z"
+    "releases_fetched_at": "2017-07-08T21:47:50.085Z"
   },
   "inpad": {
     "releases": [
@@ -124291,7 +124291,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:11.827Z"
+    "releases_fetched_at": "2017-07-08T21:47:50.245Z"
   },
   "ionic-creator": {
     "releases": [
@@ -124462,7 +124462,7 @@
         "body": "<h1 align=\"center\">\n  <a href=\"https://creator.ionic.io\"><img alt='Ionic Creator' width='256' height='256'  src=\"https://raw.githubusercontent.com/Meadowcottage/Ionic-Creator/master/build/icon.png\"></a>\n    <br>\n    Ionic Creator | v1.0.1\n</h1>\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:11.881Z"
+    "releases_fetched_at": "2017-07-08T21:47:50.315Z"
   },
   "ironnode": {
     "releases": [
@@ -125947,7 +125947,7 @@
         "body": "Fixed a problem on Linux as described in #7 \n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:12.051Z"
+    "releases_fetched_at": "2017-07-08T21:47:50.399Z"
   },
   "itch": {
     "releases": [
@@ -126267,7 +126267,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 69102696,
-            "download_count": 44237,
+            "download_count": 44252,
             "created_at": "2017-05-06T22:36:53Z",
             "updated_at": "2017-05-06T22:36:56Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.4.1/itchSetup.exe"
@@ -126363,7 +126363,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 5801,
-            "download_count": 286943,
+            "download_count": 286957,
             "created_at": "2017-05-06T22:36:26Z",
             "updated_at": "2017-05-06T22:36:26Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.4.1/RELEASES"
@@ -157938,7 +157938,7 @@
         "body": "- :arrow_up: v0.7.2\n- fix shortcut creation on windows\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:12.884Z"
+    "releases_fetched_at": "2017-07-08T21:47:51.482Z"
   },
   "jasper": {
     "releases": [
@@ -160291,7 +160291,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:12.986Z"
+    "releases_fetched_at": "2017-07-08T21:47:51.673Z"
   },
   "jukeboks": {
     "releases": [
@@ -160506,7 +160506,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:13.053Z"
+    "releases_fetched_at": "2017-07-08T21:47:51.779Z"
   },
   "kaku": {
     "releases": [
@@ -162459,7 +162459,7 @@
         "body": "This is the beta release for all users. If there is anything critical, we will release 1.0.0 soon :)\nIf there is any bug, please help to report to our issue tracker on GitHub, thanks !!\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:13.158Z"
+    "releases_fetched_at": "2017-07-08T21:47:51.928Z"
   },
   "kap": {
     "releases": [
@@ -162523,7 +162523,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 60948691,
-            "download_count": 6328,
+            "download_count": 6330,
             "created_at": "2017-02-28T22:42:57Z",
             "updated_at": "2017-02-28T22:46:46Z",
             "browser_download_url": "https://github.com/wulkano/kap/releases/download/v1.0.1/Kap-1.0.1-mac.zip"
@@ -162974,7 +162974,7 @@
         "body": "🔥 🚀 \n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:13.238Z"
+    "releases_fetched_at": "2017-07-08T21:47:52.011Z"
   },
   "katana": {
     "releases": [
@@ -163189,7 +163189,7 @@
         "body": "Initial stable release, now using GitHub releases for updates & application distribution."
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:13.310Z"
+    "releases_fetched_at": "2017-07-08T21:47:52.110Z"
   },
   "kongdash": {
     "releases": [
@@ -163686,7 +163686,7 @@
         "body": "### Initial release\n\nKong Admin API reference: [v0.8.x](https://getkong.org/docs/0.8.x/admin-api/)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:13.355Z"
+    "releases_fetched_at": "2017-07-08T21:47:52.238Z"
   },
   "lepton": {
     "releases": [
@@ -166195,7 +166195,7 @@
         "body": "Note: This is a beta release. Please file new issues for any bugs you find in it.\n\n# Feature\n- Create/Edit gists from desktop\n- Group gists by languages\n- Formatted gist description section\n- Instant search for local gists\n- GitHub OAuth integration\n- Cross-platform support (macOS, Windows, Linux)\n- GitHub Page: http://hackjutsu.com/Lepton/\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:13.475Z"
+    "releases_fetched_at": "2017-07-08T21:47:52.372Z"
   },
   "lightgallery": {
     "releases": [
@@ -166468,11 +166468,11 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:13.538Z"
+    "releases_fetched_at": "2017-07-08T21:47:52.492Z"
   },
   "ling": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T21:37:13.589Z"
+    "releases_fetched_at": "2017-07-08T21:47:52.543Z"
   },
   "lionshare": {
     "releases": [
@@ -166687,7 +166687,7 @@
         "body": "## 🦁 Beta 2 is here for your testing\n\n![dassit](https://cloud.githubusercontent.com/assets/31465/22194029/8bb00ac4-e0f4-11e6-9f64-cccdee23a307.gif)\n- Track your favorite crypto currencies from the list of ~20\n- Build your dream portfolio from the coins you own, or wish you would own\n- Track gains and losses by day, week or month\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:13.668Z"
+    "releases_fetched_at": "2017-07-08T21:47:52.612Z"
   },
   "markdownify": {
     "releases": [
@@ -167420,7 +167420,7 @@
         "body": "- Preview Markdown syntax\n- Generate HTML counterpart of Markdown\n- Spelling checker on context menu\n\nAnd some bug fixes.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:13.765Z"
+    "releases_fetched_at": "2017-07-08T21:47:52.703Z"
   },
   "marksearch": {
     "releases": [
@@ -167763,7 +167763,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:13.830Z"
+    "releases_fetched_at": "2017-07-08T21:47:52.807Z"
   },
   "marp": {
     "releases": [
@@ -168188,7 +168188,7 @@
         "body": "![](https://raw.githubusercontent.com/yhatt/marp/master/images/marp.png)\r\n\r\n**Marp** has been renamed from [_mdSlide_](https://github.com/yhatt/mdslide)!\r\n\r\n### Updates\r\n- Apply brand new icon & loading throbber.\r\n- Supports image's relative path from `.md` file path (yhatt/mdslide#3)\r\n- Store window size & maximized states. (yhatt/mdslide#13)\r\n- Improve link opening behavior from slides.\r\n- Improve emoji rendering.\r\n\r\n###### For developers\r\n- Update to Electron 1.1.3.\r\n- Improve Slide CSS ( CSS variables / Splited MD preview style / Prepare page number )\r\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:13.900Z"
+    "releases_fetched_at": "2017-07-08T21:47:52.935Z"
   },
   "media-mate": {
     "releases": [
@@ -169617,7 +169617,7 @@
         "body": "Should probably work."
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:13.975Z"
+    "releases_fetched_at": "2017-07-08T21:47:53.012Z"
   },
   "min": {
     "releases": [
@@ -172571,7 +172571,7 @@
         "body": "New in this release:\n- Fullscreen support\n- Drag and drop tabs in expanded mode\n- Focus mode: Go to view > focus mode to hide all other tabs, and prevent opening new ones.\n- Display a warning for sites that don't use HTTPS\n- Tab improvements:\n  - Tabs open to the right of the current tab\n  - Closing tabs moves to the left\n  - Keyboard shortcuts (cmd 1-9) are relative to the current tab. Command+1 moves one tab to the right; Shift+command+1 moves one tab to the left\n- Reader mode improvements:\n  - Articles opened in reader mode are saved offline for the next 30 days\n  - Find in Page now works correctly in reader view\n  - Added a reading list to see all articles opened in reader view\n- Performance improvements\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:14.133Z"
+    "releases_fetched_at": "2017-07-08T21:47:53.138Z"
   },
   "minetime": {
     "releases": [
@@ -175950,7 +175950,7 @@
         "body": "_Feb 2017_\n\nHere we go! First internal release. \n- Complete offline sync with Microsoft Exchange and Google Calendar.\n- Account creation.\n- Credentials stores in local keychain.\n- Support for recurring events.\n- NLP interface for event scheduling (with summary and attendees matching, basic time suggestions).\n- Simple notification (reminder) system.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:14.284Z"
+    "releases_fetched_at": "2017-07-08T21:47:53.263Z"
   },
   "minta": {
     "releases": [
@@ -176095,7 +176095,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:14.358Z"
+    "releases_fetched_at": "2017-07-08T21:47:53.307Z"
   },
   "mjml-app": {
     "releases": [
@@ -179769,7 +179769,7 @@
         "body": "#### 1.0.0\n- Templates manager on the Home Page 🖼\n- Mobile/Desktop preview 📲\n- Live reloading 🏃\n- Auto save 😄\n- Theme manager 🖼\n- Test email 💬\n- Export as Gist 🍊\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:14.527Z"
+    "releases_fetched_at": "2017-07-08T21:47:53.473Z"
   },
   "moeditor": {
     "releases": [
@@ -180534,7 +180534,7 @@
         "body": "Let's go!\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:14.598Z"
+    "releases_fetched_at": "2017-07-08T21:47:53.562Z"
   },
   "mojibar": {
     "releases": [
@@ -181620,7 +181620,7 @@
         "body": "💕💕💕\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:14.678Z"
+    "releases_fetched_at": "2017-07-08T21:47:53.637Z"
   },
   "mongoclient": {
     "releases": [
@@ -183285,7 +183285,7 @@
         "body": "Enhanced, featured mongoDB management tool. For more info please see [wiki](https://github.com/rsercano/mongoclient/wiki) pages. \n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:14.797Z"
+    "releases_fetched_at": "2017-07-08T21:47:53.781Z"
   },
   "mstream": {
     "releases": [
@@ -184202,7 +184202,7 @@
         "body": "v3 makes a lot of DB improvements.  Beets DB support was dropped in order make all these changes.  It will be re-added at later date"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:14.857Z"
+    "releases_fetched_at": "2017-07-08T21:47:53.859Z"
   },
   "museeks": {
     "releases": [
@@ -187375,7 +187375,7 @@
         "body": "- Initial release\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:14.972Z"
+    "releases_fetched_at": "2017-07-08T21:47:54.005Z"
   },
   "ndm": {
     "releases": [
@@ -189453,7 +189453,7 @@
         "body": "CHANGELOG:\n- Bug fixing\n- Desktop notifications on update, uninstall, install and more.\n- Add projects by Drag&Drop them\n- Project Editor and Linter: right click on a project to edit the package.json\n- Alert when npm is not installed on the machine\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:15.087Z"
+    "releases_fetched_at": "2017-07-08T21:47:54.108Z"
   },
   "now": {
     "releases": [
@@ -189613,7 +189613,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 56646112,
-            "download_count": 1256,
+            "download_count": 1258,
             "created_at": "2017-07-06T14:48:37Z",
             "updated_at": "2017-07-06T14:48:41Z",
             "browser_download_url": "https://github.com/zeit/now-desktop/releases/download/2.0.2/now-desktop-2.0.2-mac.zip"
@@ -189645,7 +189645,7 @@
             "content_type": "application/x-apple-diskimage",
             "state": "uploaded",
             "size": 57361754,
-            "download_count": 276,
+            "download_count": 277,
             "created_at": "2017-07-06T14:47:43Z",
             "updated_at": "2017-07-06T14:47:48Z",
             "browser_download_url": "https://github.com/zeit/now-desktop/releases/download/2.0.2/now-desktop-2.0.2.dmg"
@@ -189709,7 +189709,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 81,
-            "download_count": 61003,
+            "download_count": 61201,
             "created_at": "2017-07-06T14:51:50Z",
             "updated_at": "2017-07-06T14:51:50Z",
             "browser_download_url": "https://github.com/zeit/now-desktop/releases/download/2.0.2/RELEASES"
@@ -195986,7 +195986,7 @@
         "body": "Hello, world! 🎉 \n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:15.309Z"
+    "releases_fetched_at": "2017-07-08T21:47:54.369Z"
   },
   "nteract": {
     "releases": [
@@ -197777,7 +197777,7 @@
         "body": "Practicing releases. Nothing to see here just yet.\n\n:wink:\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:15.406Z"
+    "releases_fetched_at": "2017-07-08T21:47:54.470Z"
   },
   "nuclear": {
     "releases": [
@@ -197937,7 +197937,7 @@
             "content_type": "application/x-msdos-program",
             "state": "uploaded",
             "size": 35680519,
-            "download_count": 1442,
+            "download_count": 1443,
             "created_at": "2017-04-01T15:11:45Z",
             "updated_at": "2017-04-01T15:15:33Z",
             "browser_download_url": "https://github.com/nukeop/nuclear/releases/download/george/nuclear-george-win-setup.exe"
@@ -198682,15 +198682,15 @@
         "body": "bob chiefly\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:15.474Z"
+    "releases_fetched_at": "2017-07-08T21:47:54.561Z"
   },
   "odrive": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T21:37:15.517Z"
+    "releases_fetched_at": "2017-07-08T21:47:54.620Z"
   },
   "opale-messenger": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T21:37:15.566Z"
+    "releases_fetched_at": "2017-07-08T21:47:54.673Z"
   },
   "openbazaar": {
     "releases": [
@@ -198818,7 +198818,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 137733552,
-            "download_count": 86,
+            "download_count": 87,
             "created_at": "2017-05-06T16:25:54Z",
             "updated_at": "2017-05-06T16:26:03Z",
             "browser_download_url": "https://github.com/OpenBazaar/openbazaar-desktop/releases/download/v2.0.4/OpenBazaar2-2.0.4-Setup-64.exe"
@@ -200005,7 +200005,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:15.648Z"
+    "releases_fetched_at": "2017-07-08T21:47:54.748Z"
   },
   "p3x-onenote": {
     "releases": [
@@ -200150,7 +200150,7 @@
         "body": "P3X OneNote Electron Linux Application"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:15.708Z"
+    "releases_fetched_at": "2017-07-08T21:47:54.812Z"
   },
   "papyrus": {
     "releases": [
@@ -200423,7 +200423,7 @@
         "body": "The initial release of Papyrus.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:15.791Z"
+    "releases_fetched_at": "2017-07-08T21:47:54.893Z"
   },
   "pencil": {
     "releases": [
@@ -201789,7 +201789,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:15.889Z"
+    "releases_fetched_at": "2017-07-08T21:47:54.979Z"
   },
   "perlotto": {
     "releases": [
@@ -202245,7 +202245,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:15.943Z"
+    "releases_fetched_at": "2017-07-08T21:47:55.040Z"
   },
   "phonegap": {
     "releases": [
@@ -202309,7 +202309,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 99735318,
-            "download_count": 3580,
+            "download_count": 3581,
             "created_at": "2017-04-27T23:16:58Z",
             "updated_at": "2017-04-27T23:20:45Z",
             "browser_download_url": "https://github.com/phonegap/phonegap-app-desktop/releases/download/0.4.4/PhoneGap-Desktop-Beta-0.4.4-mac.zip"
@@ -202373,7 +202373,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 89385636,
-            "download_count": 18501,
+            "download_count": 18503,
             "created_at": "2017-04-27T23:16:28Z",
             "updated_at": "2017-04-27T23:18:30Z",
             "browser_download_url": "https://github.com/phonegap/phonegap-app-desktop/releases/download/0.4.4/PhoneGapDesktop.dmg"
@@ -202405,7 +202405,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 38501874,
-            "download_count": 75927,
+            "download_count": 75932,
             "created_at": "2017-05-01T19:01:54Z",
             "updated_at": "2017-05-01T19:02:07Z",
             "browser_download_url": "https://github.com/phonegap/phonegap-app-desktop/releases/download/0.4.4/PhoneGapSetup-win32.exe"
@@ -207778,7 +207778,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:16.134Z"
+    "releases_fetched_at": "2017-07-08T21:47:55.249Z"
   },
   "pilemd": {
     "releases": [
@@ -207857,7 +207857,7 @@
         "body": "- Initial for Free Software version\n- Fixed bug on Copy Link\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:16.186Z"
+    "releases_fetched_at": "2017-07-08T21:47:55.306Z"
   },
   "poi": {
     "releases": [
@@ -232492,7 +232492,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:16.919Z"
+    "releases_fetched_at": "2017-07-08T21:47:55.964Z"
   },
   "pomolectron": {
     "releases": [
@@ -232861,7 +232861,7 @@
         "body": "- Pomodoro, Short break and Long break timers\r\n- Notifies via system notification when time gets up\r\n- Lives in a tray/menubar\r\n- Cross platform\r\n  - Windows, Mac and Linux ready."
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:16.998Z"
+    "releases_fetched_at": "2017-07-08T21:47:56.028Z"
   },
   "qmui-web": {
     "releases": [
@@ -233376,7 +233376,7 @@
         "body": "## 重大更新\n- 全新界面与交互方式，包括欢迎页，主界面与设置界面的重新设计，更加简洁明快的风格，更简便的交互\n- 新的日志高亮，更清晰，更精确\n- 增加了一些优化项（界面宽高保护，删除多余文件）\n\n## 近期更新\n- 增加调试功能（菜单-帮助-开启/关闭调试工具，菜单-帮助-重置储存数据）\n- 界面支持大量项目显示\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:17.087Z"
+    "releases_fetched_at": "2017-07-08T21:47:56.101Z"
   },
   "quickcalc": {
     "releases": [
@@ -233553,7 +233553,7 @@
         "body": "First Release!!!\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:17.150Z"
+    "releases_fetched_at": "2017-07-08T21:47:56.158Z"
   },
   "rambox": {
     "releases": [
@@ -233617,7 +233617,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 62277015,
-            "download_count": 178,
+            "download_count": 179,
             "created_at": "2017-07-05T00:19:09Z",
             "updated_at": "2017-07-05T00:19:13Z",
             "browser_download_url": "https://github.com/saenzramiro/rambox/releases/download/0.5.10/Rambox-0.5.10-full.nupkg"
@@ -233937,7 +233937,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 59080530,
-            "download_count": 812,
+            "download_count": 813,
             "created_at": "2017-07-04T23:22:46Z",
             "updated_at": "2017-07-05T00:23:26Z",
             "browser_download_url": "https://github.com/saenzramiro/rambox/releases/download/0.5.10/Rambox-0.5.10-x64.tar.gz"
@@ -234129,7 +234129,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 42375190,
-            "download_count": 1861,
+            "download_count": 1862,
             "created_at": "2017-07-04T23:26:08Z",
             "updated_at": "2017-07-05T00:23:26Z",
             "browser_download_url": "https://github.com/saenzramiro/rambox/releases/download/0.5.10/Rambox_0.5.10-x64.deb"
@@ -234161,7 +234161,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 77,
-            "download_count": 741,
+            "download_count": 742,
             "created_at": "2017-07-05T00:19:13Z",
             "updated_at": "2017-07-05T00:19:13Z",
             "browser_download_url": "https://github.com/saenzramiro/rambox/releases/download/0.5.10/RELEASES"
@@ -240662,7 +240662,7 @@
         "body": "First release for this awesome app.\n\n> Electron v0.37.8\n> Windows\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:17.437Z"
+    "releases_fetched_at": "2017-07-08T21:47:56.429Z"
   },
   "ramme": {
     "releases": [
@@ -240822,7 +240822,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 54067200,
-            "download_count": 749,
+            "download_count": 750,
             "created_at": "2017-05-27T18:46:09Z",
             "updated_at": "2017-05-27T18:46:11Z",
             "browser_download_url": "https://github.com/terkelg/ramme/releases/download/v3.2.2/Ramme-3.2.2-x86_64.AppImage"
@@ -243753,7 +243753,7 @@
         "body": "First version of Ramme - The unofficial Instagram desktop client, build with Electron.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:17.560Z"
+    "releases_fetched_at": "2017-07-08T21:47:56.575Z"
   },
   "rebaslight": {
     "releases": [
@@ -244640,7 +244640,7 @@
         "body": "- Custom laser colors\n- all effects are free to try\n- Source code available! https://github.com/rebaslight/rebaslight\n- Better installers for Windows, Mac, Linux\n- Bug fixes\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:17.633Z"
+    "releases_fetched_at": "2017-07-08T21:47:56.652Z"
   },
   "riot": {
     "releases": [
@@ -249012,7 +249012,7 @@
         "body": "[Full Changelog](https://github.com/vector-im/vector-web/compare/v0.7.2...v0.7.3)\n- Update to react-sdk 0.6.3\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:17.801Z"
+    "releases_fetched_at": "2017-07-08T21:47:56.829Z"
   },
   "sandman": {
     "releases": [
@@ -252081,7 +252081,7 @@
         "body": "First release! \r\n\r\nDebian Linux 64 Bit: https://goo.gl/v8VV1V\r\n\r\nMac OS 64 Bit: https://goo.gl/F9IlXl\r\n\r\nWindows 32 & 64 Bit: https://goo.gl/za4zHJ"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:17.920Z"
+    "releases_fetched_at": "2017-07-08T21:47:56.934Z"
   },
   "sciencefair": {
     "releases": [
@@ -258015,11 +258015,11 @@
         "body": "A simple demo of Science Fair using the eLife corpus distributed entirely using the dat stack, made for the Decentralized Web Summit demo by @karissa.\n\nOSX only for now.\n\nThere are two files:\n- ScienceFair-dws1.0a.dmg which uses a dataset of 1000 eLife papers, around 12GB in total including all hi-res figures\n- ScienceFair-dws1.0b.dmg which uses a smaller dataset of just 43 papers\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:18.096Z"
+    "releases_fetched_at": "2017-07-08T21:47:57.164Z"
   },
   "sealtalk": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T21:37:18.184Z"
+    "releases_fetched_at": "2017-07-08T21:47:57.219Z"
   },
   "seapig": {
     "releases": [
@@ -259722,7 +259722,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:18.268Z"
+    "releases_fetched_at": "2017-07-08T21:47:57.309Z"
   },
   "shiba": {
     "releases": [
@@ -260915,7 +260915,7 @@
         "body": "First experimental alpha release of Shiba.\n- Linux   : Use `shiba` executable in the directory.\n- OS X    : Use `Shiba.app` in the directory (e.g. `$ open -a ./Shiba.app`).\n- Windows : Use `shiba.exe` in the directory.  No need to install.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:18.346Z"
+    "releases_fetched_at": "2017-07-08T21:47:57.392Z"
   },
   "shots": {
     "releases": [
@@ -262808,7 +262808,7 @@
         "body": "# What's new?\n\n## Cursor's capture\n\nNow you have the option of capturing the cursor in the screenshot, which can be enabled in the settings.\n\n![Cursor capturing](http://shots.binjo.ru/saved/202086313580281d9a234e9.87367656.png)\n\n## Personal account\n\nManage your screenshots from your personal account\nJust sign up [here](http://theshots.ru/registration/) and log into the app (\"More\" -> \"Sign In\") .\n[There](https://theshots.ru/admin/) you can view, copy the link and delete your screenshots.\n\n![Admin panel](http://shots.binjo.ru/saved/15837765095802832fbf05f5.76392268.png)\n\n## Emoji\n\nAdd emotions to the screenshots! Use hotkeys or open `Tools->Emoji` :tada: :\n\n## Version for MacOS\n\nNow version for MacOS is available.\n\n## Version for Windows\n\nNow the application can be install in the operating system. And icon was added.\n\n## Secure connection\n\nNow working with --shots has become safer, due to the transition to `https`.\n\n## Additionally\n\nInterface's improvements.\n\n_Download the app for your OS and start sharing screenshots!_\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:18.429Z"
+    "releases_fetched_at": "2017-07-08T21:47:57.489Z"
   },
   "simplenote": {
     "releases": [
@@ -262872,7 +262872,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 53902584,
-            "download_count": 124517,
+            "download_count": 124519,
             "created_at": "2017-01-31T18:59:26Z",
             "updated_at": "2017-01-31T19:00:03Z",
             "browser_download_url": "https://github.com/Automattic/simplenote-electron/releases/download/v1.0.8/Simplenote-1.0.8-Setup.exe"
@@ -262904,7 +262904,7 @@
             "content_type": "application/x-deb",
             "state": "uploaded",
             "size": 52290092,
-            "download_count": 48741,
+            "download_count": 48742,
             "created_at": "2017-01-31T18:59:26Z",
             "updated_at": "2017-01-31T19:00:16Z",
             "browser_download_url": "https://github.com/Automattic/simplenote-electron/releases/download/v1.0.8/simplenote-1.0.8.deb"
@@ -264453,7 +264453,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:18.526Z"
+    "releases_fetched_at": "2017-07-08T21:47:57.580Z"
   },
   "skrifa": {
     "releases": [
@@ -265934,7 +265934,7 @@
         "body": "This is the first release of the new 0.2 cycle for Skrifa.\n\n## MD5 Sums\n\n### macOS\n\nMac Zip: eef687dc17711cfb71558e95787c03f9\n\n### Linux\n\nDeb File: aa279111334206659d9425fdbfc11b49\nRPM File: 9a6a58d9e6b6ad4f0f8f72623e5473ed\nAppImage File: 629ccfc9d73f3d51bb36c5c01248a8ef\nSnap File: 59d34094dda4a8166a50c4d3b9fbcc55\n\n### Windows\n\nExe File: d0684cf1e3583acb58ecdd29687128fe\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:18.613Z"
+    "releases_fetched_at": "2017-07-08T21:47:57.647Z"
   },
   "socket-io-tester": {
     "releases": [
@@ -266666,7 +266666,7 @@
         "body": "Initial release of electron app.\nsocket.io tester in electron\nv1.0.0\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:18.684Z"
+    "releases_fetched_at": "2017-07-08T21:47:57.711Z"
   },
   "soube": {
     "releases": [
@@ -266858,7 +266858,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 27761132,
-            "download_count": 235,
+            "download_count": 236,
             "created_at": "2017-03-26T20:35:07Z",
             "updated_at": "2017-03-26T20:59:22Z",
             "browser_download_url": "https://github.com/DracotMolver/Soube/releases/download/1.4.2/soube.Setup.1.4.2.exe"
@@ -267591,7 +267591,7 @@
         "body": "- Added Windows and Mac support\n- Added some cool features and fixed ones\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:18.744Z"
+    "releases_fetched_at": "2017-07-08T21:47:57.780Z"
   },
   "soundkeys": {
     "releases": [
@@ -267884,7 +267884,7 @@
         "body": "Only shortcuts that work when the app is in focus.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:18.794Z"
+    "releases_fetched_at": "2017-07-08T21:47:57.834Z"
   },
   "soundnode": {
     "releases": [
@@ -268666,7 +268666,7 @@
         "body": "This is a developer release where the tag are going to be used to check for updates on the App\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:18.843Z"
+    "releases_fetched_at": "2017-07-08T21:47:57.912Z"
   },
   "spotspot": {
     "releases": [
@@ -269371,7 +269371,7 @@
         "body": "This is the first binary release. A lot yet to tackle. Features and issues welcome."
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:18.903Z"
+    "releases_fetched_at": "2017-07-08T21:47:57.984Z"
   },
   "sqlectron": {
     "releases": [
@@ -283436,7 +283436,7 @@
         "body": "**Features**\n- List servers\n- Add server\n- Edit server\n- Remove server\n- Connect to server (with ssh support)\n- Change connected database\n- Execute SQL queries\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:19.225Z"
+    "releases_fetched_at": "2017-07-08T21:47:58.353Z"
   },
   "standard-notes": {
     "releases": [
@@ -283500,7 +283500,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 177,
-            "download_count": 13734,
+            "download_count": 13743,
             "created_at": "2017-06-20T16:18:16Z",
             "updated_at": "2017-06-20T16:18:16Z",
             "browser_download_url": "https://github.com/standardnotes/desktop/releases/download/v1.1.1/latest-mac.json"
@@ -283532,7 +283532,7 @@
             "content_type": "text/yaml",
             "state": "uploaded",
             "size": 123,
-            "download_count": 4977,
+            "download_count": 4980,
             "created_at": "2017-06-20T16:19:07Z",
             "updated_at": "2017-06-20T16:19:07Z",
             "browser_download_url": "https://github.com/standardnotes/desktop/releases/download/v1.1.1/latest.yml"
@@ -283596,7 +283596,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 45165110,
-            "download_count": 3863,
+            "download_count": 3866,
             "created_at": "2017-06-20T16:18:16Z",
             "updated_at": "2017-06-20T16:20:13Z",
             "browser_download_url": "https://github.com/standardnotes/desktop/releases/download/v1.1.1/standard-notes-1.1.1-mac.zip"
@@ -283692,7 +283692,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 61241416,
-            "download_count": 2217,
+            "download_count": 2219,
             "created_at": "2017-06-20T16:21:42Z",
             "updated_at": "2017-06-20T16:22:26Z",
             "browser_download_url": "https://github.com/standardnotes/desktop/releases/download/v1.1.1/standard-notes-Setup-1.1.1.exe"
@@ -289479,7 +289479,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:19.405Z"
+    "releases_fetched_at": "2017-07-08T21:47:58.541Z"
   },
   "subordination": {
     "releases": [
@@ -290270,7 +290270,7 @@
         "body": "Emergency fix bae99e197b7411df970569e78f5e2441a49c8fca\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:19.470Z"
+    "releases_fetched_at": "2017-07-08T21:47:58.633Z"
   },
   "switchhosts": {
     "releases": [
@@ -292529,7 +292529,7 @@
         "body": "这是一个测试版本，代码见 [develop 分支](https://github.com/oldj/SwitchHosts/tree/develop)。\n\n目前只在 Mac OS X 10.11.1 上测试过，**暂时只提供 Mac 版下载**，Windows 可自行打包。\n\n打包说明请参考 Electron [官方文档](https://github.com/atom/electron/blob/master/docs/tutorial/application-packaging.md) 。\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:19.582Z"
+    "releases_fetched_at": "2017-07-08T21:47:58.774Z"
   },
   "system-designer": {
     "releases": [
@@ -295272,7 +295272,7 @@
         "body": "First public release of System Designer.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:19.705Z"
+    "releases_fetched_at": "2017-07-08T21:47:58.928Z"
   },
   "temps": {
     "releases": [
@@ -295496,7 +295496,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 54566900,
-            "download_count": 3296,
+            "download_count": 3297,
             "created_at": "2016-12-19T14:37:28Z",
             "updated_at": "2016-12-19T14:37:41Z",
             "browser_download_url": "https://github.com/jackd248/temps/releases/download/v0.7.0/Temps-win32-x64.zip"
@@ -297347,7 +297347,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:19.795Z"
+    "releases_fetched_at": "2017-07-08T21:47:59.027Z"
   },
   "teseve": {
     "releases": [
@@ -298512,7 +298512,7 @@
         "body": "First pre-release, only for Mac. \n\nMany changes to come, and Windows support.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:19.899Z"
+    "releases_fetched_at": "2017-07-08T21:47:59.143Z"
   },
   "themer": {
     "releases": [
@@ -299181,7 +299181,7 @@
         "body": "Basic functionality for:\r\n\r\n* Creating, editing, saving, and opening saved color sets\r\n* Exporting color sets using `themer`"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:19.980Z"
+    "releases_fetched_at": "2017-07-08T21:47:59.213Z"
   },
   "timestamp": {
     "releases": [
@@ -299326,7 +299326,7 @@
         "body": "Yaaaay, party! First release! 🎉\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:20.040Z"
+    "releases_fetched_at": "2017-07-08T21:47:59.266Z"
   },
   "timetable": {
     "releases": [
@@ -306459,7 +306459,7 @@
         "body": null
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:20.275Z"
+    "releases_fetched_at": "2017-07-08T21:47:59.504Z"
   },
   "todometer": {
     "releases": [
@@ -306534,7 +306534,7 @@
         "body": "In this latest release we've launched todometer for Windows!  There will be some OS-specific bugs, so issues are welcome. :)"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:20.323Z"
+    "releases_fetched_at": "2017-07-08T21:47:59.556Z"
   },
   "tournamenter-manager": {
     "releases": [
@@ -313165,7 +313165,7 @@
         "body": "This is a initial release of TournamenterApp Manager. It should install on Mac and Windows\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:20.498Z"
+    "releases_fetched_at": "2017-07-08T21:47:59.773Z"
   },
   "ubauth": {
     "releases": [
@@ -313240,7 +313240,7 @@
         "body": "## Notable Changes\n- Initial release\n\n## New Features\n- None\n\n## Fixes\n- None\n\n## Deprecated\n- None\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:20.550Z"
+    "releases_fetched_at": "2017-07-08T21:47:59.831Z"
   },
   "un-colored": {
     "releases": [
@@ -314727,7 +314727,7 @@
         "body": "### :package: Features\n- **Multiple document tabs** management\n- Standard word processor **inline tools** (bold, italic, underline, strikethrough, add link to selection, superscript, subscript, clear format)\n- 6 levels **title tools**\n- **Block tools** (paragraph, quote, unordered & ordered list, image insertion via URL, **YouTube / Vimeo / Dailymotion / Twitch video** insertion via URL)\n- Real-time **emojis** _(from http://www.emoji-cheat-sheet.com/ for now)_\n- Export to **HTML documents** with 2 **themes** : GitHub Style & White Room _(more to come)_\n- Export to **Markdown documents**\n- **Interface themes** system _(1 interface theme for now, but more to come)_\n- 41 **mouse & keyboard shortcuts**\n- Basic **search / replace** system _(need improvements)_\n- Document information display (number of paragraphs, words, etc.)\n- Minimalist interface that let you focus on what matters : **the content**\n- Update auto-check system (enable / disable in settings)\n- Built-in english **quick guide** _(more languages to come)_\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:20.627Z"
+    "releases_fetched_at": "2017-07-08T21:47:59.917Z"
   },
   "vagrant-manager": {
     "releases": [
@@ -314872,7 +314872,7 @@
         "body": "Version 1.0 of Vagrant Manager for Linux. \n\n> Vagrant Manager is an electron, status bar menu app that lets you manage all of your vagrant machines from one central location.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:20.688Z"
+    "releases_fetched_at": "2017-07-08T21:47:59.975Z"
   },
   "visual-comic-reader": {
     "releases": [
@@ -315043,11 +315043,11 @@
         "body": "0.1.0 / 11-06-2017\r\n==================\r\n\r\n  * Electron Builder\r\n  * Basic UI\r\n  * React integration\r\n  * Open cbr/cbz files\r\n  * Basic shortcuts\r\n  * You can read a comic whithout problem!"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:20.742Z"
+    "releases_fetched_at": "2017-07-08T21:48:00.032Z"
   },
   "wallapatta": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T21:37:20.780Z"
+    "releases_fetched_at": "2017-07-08T21:48:00.115Z"
   },
   "wanna": {
     "releases": [
@@ -315122,7 +315122,7 @@
         "body": "This is the first release of wanna."
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:20.838Z"
+    "releases_fetched_at": "2017-07-08T21:48:00.159Z"
   },
   "wavebox": {
     "releases": [
@@ -315608,7 +315608,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 55284372,
-            "download_count": 1349,
+            "download_count": 1350,
             "created_at": "2017-06-23T12:26:07Z",
             "updated_at": "2017-06-23T12:27:04Z",
             "browser_download_url": "https://github.com/wavebox/waveboxapp/releases/download/v3.1.12/Wavebox_3_1_12_osx.dmg"
@@ -318795,7 +318795,7 @@
         "body": "Welcome to the first release of Wavebox! Wavebox launches with full support for a range of accounts. Some account types support additional services where applicable.\r\n\r\n* **Gmail**; Plus support for Drive, Calendar, Keep, Contacts, Photos & Hangouts\r\n* **Google Inbox**; Plus support for Drive, Calendar, Keep, Contacts, Photos & Hangouts\r\n* **Outlook**; Plus support for Calendar, People, OneDrive & tasks\r\n* **Office 365**; Plus support for Calendar, People, OneDrive & tasks\r\n* Slack\r\n* Trello\r\n* Generic websites\r\n\r\nGoogle Docs and Office Documents can also be edited within Wavebox. Just click the links as usual and Wavebox will open a new window. This saves you needing to login with your browser.\r\n\r\nWavebox also supports sleeping accounts, whereby an account will stop using resources to preserve memory and processor usage whilst still keeping you up to date with notifications"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:20.961Z"
+    "releases_fetched_at": "2017-07-08T21:48:00.302Z"
   },
   "weflow": {
     "releases": [
@@ -319578,7 +319578,7 @@
         "body": "**基本功能完成**：\n1. 可视化的项目管理(新建、打开、配置、删除)\n2. 可视化的全局项目配置\n3. 可视化的任务执行控制(开发、生产编译、FTP 部署、Zip打包)\n4. 可视化的 log 日志反馈\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:21.107Z"
+    "releases_fetched_at": "2017-07-08T21:48:00.418Z"
   },
   "whatever": {
     "releases": [
@@ -319813,11 +319813,11 @@
         "body": "First release of unofficial Evernote client for Linux desktop\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:21.165Z"
+    "releases_fetched_at": "2017-07-08T21:48:00.470Z"
   },
   "wonder-reader": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T21:37:21.214Z"
+    "releases_fetched_at": "2017-07-08T21:48:00.513Z"
   },
   "wow-stat": {
     "releases": [
@@ -320370,7 +320370,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:21.311Z"
+    "releases_fetched_at": "2017-07-08T21:48:00.605Z"
   },
   "wowcrypt": {
     "releases": [
@@ -320588,7 +320588,7 @@
         "body": "# First release of WoWCrypt\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:21.361Z"
+    "releases_fetched_at": "2017-07-08T21:48:00.664Z"
   },
   "xcel": {
     "releases": [
@@ -321289,7 +321289,7 @@
         "body": "### Fixed\n- 修复首次打开软件时 localStorage 和 JSON.parse() 报错问题\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:21.440Z"
+    "releases_fetched_at": "2017-07-08T21:48:00.727Z"
   },
   "zazu-app": {
     "releases": [
@@ -323539,7 +323539,7 @@
         "body": null
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:21.513Z"
+    "releases_fetched_at": "2017-07-08T21:48:00.831Z"
   },
   "zenfocus": {
     "releases": [
@@ -323801,7 +323801,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 37384036,
-            "download_count": 598,
+            "download_count": 599,
             "created_at": "2017-06-30T17:57:29Z",
             "updated_at": "2017-06-30T17:58:06Z",
             "browser_download_url": "https://github.com/builtwithluv/ZenFocus/releases/download/v1.0.1/zen-focus-setup-1.0.1.exe"
@@ -325306,6 +325306,6 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T21:37:21.581Z"
+    "releases_fetched_at": "2017-07-08T21:48:00.929Z"
   }
 }
