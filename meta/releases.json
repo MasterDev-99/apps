@@ -1,11 +1,11 @@
 {
   "aiting": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T22:46:57.118Z"
+    "releases_fetched_at": "2017-07-08T23:06:50.467Z"
   },
   "akiee": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T22:46:57.171Z"
+    "releases_fetched_at": "2017-07-08T23:06:50.514Z"
   },
   "alchemy": {
     "releases": [
@@ -252,7 +252,7 @@
         "body": "Initial release. This product will be in beta until version 1.0.0 is released.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:46:57.229Z"
+    "releases_fetched_at": "2017-07-08T23:06:50.569Z"
   },
   "alduin": {
     "releases": [
@@ -712,7 +712,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 50659328,
-            "download_count": 353,
+            "download_count": 354,
             "created_at": "2016-12-17T11:13:09Z",
             "updated_at": "2016-12-17T11:15:23Z",
             "browser_download_url": "https://github.com/Xstoudi/alduin/releases/download/1.2.2/Alduin-1.2.2.AppImage"
@@ -1291,11 +1291,11 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:46:57.291Z"
+    "releases_fetched_at": "2017-07-08T23:06:50.636Z"
   },
   "anote": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T22:46:57.339Z"
+    "releases_fetched_at": "2017-07-08T23:06:50.685Z"
   },
   "ansel": {
     "releases": [
@@ -1752,7 +1752,7 @@
         "body": "This is the initial release of Ansel. So far only linux x64 is supported.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:46:57.398Z"
+    "releases_fetched_at": "2017-07-08T23:06:50.744Z"
   },
   "appear-in": {
     "releases": [
@@ -1827,7 +1827,7 @@
         "body": "Initial release.\n\nThank you to the appear.in team for [letting me use the name and icon](https://github.com/vitorgalvao/appear.in/pull/1).\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:46:57.443Z"
+    "releases_fetched_at": "2017-07-08T23:06:50.799Z"
   },
   "atom": {
     "releases": [
@@ -1955,7 +1955,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 92265678,
-            "download_count": 108,
+            "download_count": 110,
             "created_at": "2017-07-07T18:32:10Z",
             "updated_at": "2017-07-07T18:32:29Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.19.0-beta3/atom-amd64.deb"
@@ -4187,7 +4187,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 89848768,
-            "download_count": 10583,
+            "download_count": 10585,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:41:59Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-amd64.deb"
@@ -4251,7 +4251,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 188355156,
-            "download_count": 333,
+            "download_count": 334,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:12Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-x64-1.18.0-full.nupkg"
@@ -4347,7 +4347,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 167362445,
-            "download_count": 6173,
+            "download_count": 6174,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:08Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-windows.zip"
@@ -4443,7 +4443,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 152989997,
-            "download_count": 2928,
+            "download_count": 2930,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:08Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-amd64.tar.gz"
@@ -4475,7 +4475,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 168600096,
-            "download_count": 5176,
+            "download_count": 5177,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:10Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/AtomSetup.exe"
@@ -4507,7 +4507,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 149912943,
-            "download_count": 13928,
+            "download_count": 13931,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:09Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-mac.zip"
@@ -4571,7 +4571,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 179931750,
-            "download_count": 7943,
+            "download_count": 7945,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:07Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom-x64-windows.zip"
@@ -4635,7 +4635,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 128551353,
-            "download_count": 3506,
+            "download_count": 3507,
             "created_at": "2017-06-14T23:41:23Z",
             "updated_at": "2017-06-14T23:42:11Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.18.0/atom.x86_64.rpm"
@@ -16787,7 +16787,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 106267168,
-            "download_count": 8652,
+            "download_count": 8653,
             "created_at": "2017-02-17T17:40:29Z",
             "updated_at": "2017-02-17T17:41:02Z",
             "browser_download_url": "https://github.com/atom/atom/releases/download/v1.14.3/AtomSetup.exe"
@@ -50432,7 +50432,7 @@
         "body": "### Notable Changes\n- Internal rendering redesign: Display Layers\n- Electron upgraded to v0.37.8\n- Drag and Drop layout management\n- Cygwin and Msys compatibility on Windows\n- Better file recovery mechanism\n\n### [Atom Core](https://github.com/atom/atom)\n- [atom/atom#11616 - Remove TextEditor's dependency on assert](https://github.com/atom/atom/pull/11616)\n- [atom/atom#11641 - Remove TextEditor's global project dependency](https://github.com/atom/atom/pull/11641)\n- [atom/atom#11634 - :bug: Wait for connection end to get completed data;](https://github.com/atom/atom/pull/11634)\n- [atom/atom#11618 - File Open dialog defaults to directory of active editor or project root if no active editor](https://github.com/atom/atom/pull/11618)\n- [atom/atom#11646 - Persist the entire state on reload](https://github.com/atom/atom/pull/11646)\n- [atom/atom#11348 - Update Electron to 0.36.12](https://github.com/atom/atom/pull/11348)\n- [atom/atom#11506 - Always favor more recently added inline listeners](https://github.com/atom/atom/pull/11506)\n- [atom/atom#11669 - Update package.json](https://github.com/atom/atom/pull/11669)\n- [atom/atom#11478 - Prompt user to save as if save fails](https://github.com/atom/atom/pull/11478)\n- [atom/atom#11671 - Remove TextEditor's dependency on the textEditors global](https://github.com/atom/atom/pull/11671)\n- [atom/atom#11642 - Fix some Buffered-Process specs, honor options.shell in Atom](https://github.com/atom/atom/pull/11642)\n- [atom/atom#11323 - Update Grammar In Spec Files](https://github.com/atom/atom/pull/11323)\n- [atom/atom#11414 - Use display layers facility of text-buffer; delete all the code they replace](https://github.com/atom/atom/pull/11414)\n- [atom/atom#11639 - :checkered_flag: refactor registry and PoSH out of squirrel-update](https://github.com/atom/atom/pull/11639)\n- [atom/atom#11701 - Update to v1.4 of Contributor Covenent Code of Conduct](https://github.com/atom/atom/pull/11701)\n- [atom/atom#9748 - Upgrade pathwatcher](https://github.com/atom/atom/pull/9748)\n- [atom/atom#11734 - Attach msi to release on github.com](https://github.com/atom/atom/pull/11734)\n- [atom/atom#11751 - Update link to solarized-dark-syntax](https://github.com/atom/atom/pull/11751)\n- [atom/atom#11750 - Add Devtron to the Developer Tools window](https://github.com/atom/atom/pull/11750)\n- [atom/atom#11767 - Show folded marker in the first screen row of a soft-wrapped buffer row](https://github.com/atom/atom/pull/11767)\n- [atom/atom#11765 - Don't render line-numbers corresponding to lines that need measuring](https://github.com/atom/atom/pull/11765)\n- [atom/atom#11758 - Paste text at cursor instead of beginning of line](https://github.com/atom/atom/pull/11758)\n- [atom/atom#11762 - Ensure atom command works on Cygwin + MSYS bash shells](https://github.com/atom/atom/pull/11762)\n- [atom/atom#11761 - Windows build - handle admin elevation when required for install](https://github.com/atom/atom/pull/11761)\n- [atom/atom#10782 - Shrink modals when window gets narrow](https://github.com/atom/atom/pull/10782)\n- [atom/atom#11274 - Relative position atom-workspace-axis](https://github.com/atom/atom/pull/11274)\n- [atom/atom#11552 - Content Security Policy fixes](https://github.com/atom/atom/pull/11552)\n- [atom/atom#11793 - Don't install devtron when toggling DevTools](https://github.com/atom/atom/pull/11793)\n- [atom/atom#11474 - Update Electron to 0.37](https://github.com/atom/atom/pull/11474)\n- [atom/atom#11820 - Update ohnogit@0.0.12](https://github.com/atom/atom/pull/11820)\n- [atom/atom#11791 - Sign Windows builds with Squirrel for MSI compatibility](https://github.com/atom/atom/pull/11791)\n- [atom/atom#11812 - match apms node version](https://github.com/atom/atom/pull/11812)\n- [atom/atom#11814 - Update CONTRIBUTING.md](https://github.com/atom/atom/pull/11814)\n- [atom/atom#11824 - Updated README.md: flight manual links, no ebook versions](https://github.com/atom/atom/pull/11824)\n- [atom/atom#11792 - replace _.extend in favor of Object.assign](https://github.com/atom/atom/pull/11792)\n- [atom/atom#11804 - Add a note how to hide the wrap-guide](https://github.com/atom/atom/pull/11804)\n- [atom/atom#11829 - Enforce block decorations to be 'before' by default](https://github.com/atom/atom/pull/11829)\n- [atom/atom#11826 - Add --main-process flag to run specs in the main process](https://github.com/atom/atom/pull/11826)\n- [atom/atom#11825 - Fix uncaught exception when open file dialog is cancelled](https://github.com/atom/atom/pull/11825)\n- [atom/atom#11828 - File Recovery Service](https://github.com/atom/atom/pull/11828)\n- [atom/atom#11847 - Address \"node-gyp not found\" in Windows build troubleshooting](https://github.com/atom/atom/pull/11847)\n- [atom/atom#11833 - Ensure Cygwin + Msys compatibility on Windows](https://github.com/atom/atom/pull/11833)\n- [atom/atom#11866 - Fix flexbox issues after upgrading to Electron v0.37.8](https://github.com/atom/atom/pull/11866)\n- [atom/atom#10999 - Upgrade language-javascript to 0.111.0](https://github.com/atom/atom/pull/10999)\n\n### [one-dark-ui](https://github.com/atom/one-dark-ui)\n\nv1.3.1...v1.3.2\n- [atom/one-dark-ui#135 - Clarify what Font Size: Auto does](https://github.com/atom/one-dark-ui/pull/135)\n- [atom/one-dark-ui#136 - Remove some Styleguide overrides](https://github.com/atom/one-dark-ui/pull/136)\n\n### [about](https://github.com/atom/about)\n\nv1.5.0...v1.5.2\n- [atom/about#27 - Fix specs on stable](https://github.com/atom/about/pull/27)\n- [atom/about#26 - Remove try/catches now that Electron 0.36.8 is on stable](https://github.com/atom/about/pull/26)\n- [atom/about#29 - Improve tooltip description](https://github.com/atom/about/pull/29)\n\n### [autocomplete-plus](https://github.com/atom/autocomplete-plus)\n\nv2.29.2...v2.31.0\n- [atom/autocomplete-plus#676 - Observe the TextEditorRegistry, constrained by a CSS selector.](https://github.com/atom/autocomplete-plus/pull/676)\n- [atom/autocomplete-plus#706 - Add 3.0 service endpoint which exposes `textEditorSelector`](https://github.com/atom/autocomplete-plus/pull/706)\n- [atom/autocomplete-plus#710 - Remove remaining references to pane items](https://github.com/atom/autocomplete-plus/pull/710)\n- [atom/autocomplete-plus#671 - Alternate completion keybinding behaviour](https://github.com/atom/autocomplete-plus/pull/671)\n- [atom/autocomplete-plus#711 - Override core movement listeners](https://github.com/atom/autocomplete-plus/pull/711)\n\n### [autocomplete-snippets](https://github.com/atom/autocomplete-snippets)\n\nv1.10.0...v1.11.0\n- [atom/autocomplete-snippets#71 - New optional formatting properties for snippets](https://github.com/atom/autocomplete-snippets/pull/71)\n\n### [bookmarks](https://github.com/atom/bookmarks)\n\nv0.39.0...v0.41.0\n- [atom/bookmarks#55 - Fix persistence](https://github.com/atom/bookmarks/pull/55)\n\n### [bracket-matcher](https://github.com/atom/bracket-matcher)\n\nv0.82.0...v0.82.1\n- [atom/bracket-matcher#229 - Include namespace prefixes in unclosed tags](https://github.com/atom/bracket-matcher/pull/229)\n\n### [encoding-selector](https://github.com/atom/encoding-selector)\n\nv0.21.0...v0.22.0\n- [atom/encoding-selector#32 - Add CP932 encoding (Japanese)](https://github.com/atom/encoding-selector/pull/32)\n\n### [exception-reporting](https://github.com/atom/exception-reporting)\n\nv0.38.0...v0.38.1\n- [atom/exception-reporting#18 - Update specs for Electron 0.37 compatibility](https://github.com/atom/exception-reporting/pull/18)\n\n### [fuzzy-finder](https://github.com/atom/fuzzy-finder)\n\nv1.0.5...v1.2.0\n- [atom/fuzzy-finder#207 - Don't ignore the whole project.](https://github.com/atom/fuzzy-finder/pull/207)\n- [atom/fuzzy-finder#204 - Catch ENOENT when reloading paths](https://github.com/atom/fuzzy-finder/pull/204)\n- [atom/fuzzy-finder#211 - Add logic to consume file-icons service](https://github.com/atom/fuzzy-finder/pull/211)\n\n### [go-to-line](https://github.com/atom/go-to-line)\n\nv0.30.0...v0.31.0\n- [atom/go-to-line#21 - Add coffeelint support](https://github.com/atom/go-to-line/pull/21)\n- [atom/go-to-line#31 - Fix scroll position bug](https://github.com/atom/go-to-line/pull/31)\n\n### [image-view](https://github.com/atom/image-view)\n\nv0.57.0...v0.58.0\n- [atom/image-view#54 - Actually use url's by using file:// and support Windows paths](https://github.com/atom/image-view/pull/54)\n- [atom/image-view#56 - Add .bmp support](https://github.com/atom/image-view/pull/56)\n\n### [line-ending-selector](https://github.com/atom/line-ending-selector)\n\nv0.4.1...v0.5.0\n- [atom/line-ending-selector#27 - Allow old-style EOL terminators to be modified](https://github.com/atom/line-ending-selector/pull/27)\n\n### [notifications](https://github.com/atom/notifications)\n\nv0.63.1...v0.64.1\n- [atom/notifications#117 - use package manager to get debug info instead of apm process](https://github.com/atom/notifications/pull/117)\n- [atom/notifications#121 - Replace user profile in issue titles](https://github.com/atom/notifications/pull/121)\n- [atom/notifications#124 - Shorter close animation](https://github.com/atom/notifications/pull/124)\n\n### [open-on-github](https://github.com/atom/open-on-github)\n\nv1.0.1...v1.1.0\n- [atom/open-on-github#67 - Use public release for CI](https://github.com/atom/open-on-github/pull/67)\n- [atom/open-on-github#68 - Implement support of GitHub wiki urls](https://github.com/atom/open-on-github/pull/68)\n\n### [settings-view](https://github.com/atom/settings-view)\n\nv0.235.1...v0.238.0\n- [atom/settings-view#773 - Allow to search keybindings using multi-keyword query](https://github.com/atom/settings-view/pull/773)\n- [atom/settings-view#784 - Use existential operator for existence](https://github.com/atom/settings-view/pull/784)\n- [atom/settings-view#788 - Support descriptions for enum values in config](https://github.com/atom/settings-view/pull/788)\n- [atom/settings-view#794 - Minor fix for before pseudo element](https://github.com/atom/settings-view/pull/794)\n- [atom/settings-view#796 - Disable all checkboxes within package readme. Fixes #628](https://github.com/atom/settings-view/pull/796)\n\n### [status-bar](https://github.com/atom/status-bar)\n\nv1.2.3...v1.3.1\n- [atom/status-bar#148 - Windows compatibility](https://github.com/atom/status-bar/pull/148)\n- [atom/status-bar#149 - Fix ahead/behind count not being shown](https://github.com/atom/status-bar/pull/149)\n\n### [styleguide](https://github.com/atom/styleguide)\n\nv0.45.2...v0.46.0\n- [atom/styleguide#36 - Restyling](https://github.com/atom/styleguide/pull/36)\n- [atom/styleguide#37 - Organize index](https://github.com/atom/styleguide/pull/37)\n- [atom/styleguide#38 - Add “Expand All” button](https://github.com/atom/styleguide/pull/38)\n- [atom/styleguide#39 - Sticky header](https://github.com/atom/styleguide/pull/39)\n- [atom/styleguide#40 - Some more improvements](https://github.com/atom/styleguide/pull/40)\n- [atom/styleguide#43 - Some more improvements II](https://github.com/atom/styleguide/pull/43)\n\n### [symbols-view](https://github.com/atom/symbols-view)\n\nv0.112.0...v0.113.0\n- [atom/symbols-view#107 - Make quickJumpToSymbol optional](https://github.com/atom/symbols-view/pull/107)\n- [atom/symbols-view#169 - Fix go-to-declaration for Ruby identifiers in some cases](https://github.com/atom/symbols-view/pull/169)\n- [atom/symbols-view#170 - Fix return-from-declaration when navigating to an unsaved file](https://github.com/atom/symbols-view/pull/170)\n\n### [tabs](https://github.com/atom/tabs)\n\nv0.96.0...v0.98.0\n- [atom/tabs#327 - remove needless prefixes](https://github.com/atom/tabs/pull/327)\n- [atom/tabs#252 - Drag and drop layout management](https://github.com/atom/tabs/pull/252)\n- [atom/tabs#330 - Ignore addNewTabsAtEnd config when dragging to a different pane](https://github.com/atom/tabs/pull/330)\n\n### [tree-view](https://github.com/atom/tree-view)\n\nv0.205.0...v0.208.0\n- [atom/tree-view#805 - Select first sub entry on expand directory if already expanded](https://github.com/atom/tree-view/pull/805)\n- [atom/tree-view#815 - Enclose path in quotes for explorer.exe](https://github.com/atom/tree-view/pull/815)\n- [atom/tree-view#756 - Fix #732: Tree-view API is not being called on startup](https://github.com/atom/tree-view/pull/756)\n- [atom/tree-view#821 - Update file icons when service is reset](https://github.com/atom/tree-view/pull/821)\n- [atom/tree-view#826 - rename file from tab](https://github.com/atom/tree-view/pull/826)\n- [atom/tree-view#649 - Fix copy/pasting files under certain scenarios](https://github.com/atom/tree-view/pull/649)\n- [atom/tree-view#582 - Add option to always open existing view](https://github.com/atom/tree-view/pull/582)\n\n### [language-c](https://github.com/atom/language-c)\n\nv0.51.3...v0.52.1\n- [atom/language-c#132 - Move C++11 keywords to c++.cson](https://github.com/atom/language-c/pull/132)\n- [atom/language-c#138 - Improve handling of Emacs modeline detection](https://github.com/atom/language-c/pull/138)\n- [atom/language-c#139 - Fix pattern-matching of Emacs modelines](https://github.com/atom/language-c/pull/139)\n- [atom/language-c#141 - Tokenize binary literal as 'constant.numeric.c'](https://github.com/atom/language-c/pull/141)\n- [atom/language-c#142 - Tokenize pointer access to member](https://github.com/atom/language-c/pull/142)\n- [atom/language-c#145 - Add .ino extension to c++ list](https://github.com/atom/language-c/pull/145)\n- [atom/language-c#147 - Update c.son - Added '$' as a valid macro name.](https://github.com/atom/language-c/pull/147)\n\n### [language-clojure](https://github.com/atom/language-clojure)\n\nv0.20.0...v0.21.0\n- [atom/language-clojure#40 - Add some basic specs for the grammar](https://github.com/atom/language-clojure/pull/40)\n- [atom/language-clojure#37 - new rule for Parinfer](https://github.com/atom/language-clojure/pull/37)\n\n### [language-coffee-script](https://github.com/atom/language-coffee-script)\n\nv0.46.1...v0.47.0\n- [atom/language-coffee-script#78 - Correct some incorrect scopes](https://github.com/atom/language-coffee-script/pull/78)\n- [atom/language-coffee-script#81 - Tokenize #{ as a comment](https://github.com/atom/language-coffee-script/pull/81)\n- [atom/language-coffee-script#83 - Recognize code blocks after lists](https://github.com/atom/language-coffee-script/pull/83)\n\n### [language-css](https://github.com/atom/language-css)\n\nv0.36.1...v0.36.2\n- [atom/language-css#59 - Add text-overflow property name](https://github.com/atom/language-css/pull/59)\n\n### [language-gfm](https://github.com/atom/language-gfm)\n\nv0.85.0...v0.86.0\n- [atom/language-gfm#148 - refactor: extend shell code support](https://github.com/atom/language-gfm/pull/148)\n\n### [language-git](https://github.com/atom/language-git)\n\nv0.12.1...v0.13.0\n- [atom/language-git#18 - Recognize gitconfig, gitmodules without leading dot](https://github.com/atom/language-git/pull/18)\n\n### [language-java](https://github.com/atom/language-java)\n\nv0.17.0...v0.22.0\n- [atom/language-java#22 - Tokenize punctuation (and generics)](https://github.com/atom/language-java/pull/22)\n- [atom/language-java#34 - Added snippet for serialVersionUID](https://github.com/atom/language-java/pull/34)\n- [atom/language-java#38 - Member declaration cannot end after name](https://github.com/atom/language-java/pull/38)\n- [atom/language-java#39 - Correctly differentiate between variables and methods](https://github.com/atom/language-java/pull/39)\n- [atom/language-java#41 - Just because a variable is capitalized doesn't mean it's constant](https://github.com/atom/language-java/pull/41)\n- [atom/language-java#40 - Do not set scope \"return-type\" to space after return type](https://github.com/atom/language-java/pull/40)\n- [atom/language-java#42 - Tokenize instance variables correctly](https://github.com/atom/language-java/pull/42)\n- [atom/language-java#43 - Differentiate between function and method calls](https://github.com/atom/language-java/pull/43)\n- [atom/language-java#44 - Capitalized variables are not (always) constants.](https://github.com/atom/language-java/pull/44)\n- [atom/language-java#45 - Tokenize objects and properties](https://github.com/atom/language-java/pull/45)\n\n### [language-javascript](https://github.com/atom/language-javascript)\n\nv0.110.0...v0.119.0\n- [atom/language-javascript#312 - Improve functions](https://github.com/atom/language-javascript/pull/312)\n- [atom/language-javascript#331 - Fix regex in arrow function](https://github.com/atom/language-javascript/pull/331)\n- [atom/language-javascript#332 - Add grammar to parse JSDoc variable type, variable name and description](https://github.com/atom/language-javascript/pull/332)\n- [atom/language-javascript#346 - Declare Required Modules As Const Instead Of Var](https://github.com/atom/language-javascript/pull/346)\n- [atom/language-javascript#351 - Update Math highlighting.](https://github.com/atom/language-javascript/pull/351)\n- [atom/language-javascript#352 - Added support for Unity3d WebGL native plugin types](https://github.com/atom/language-javascript/pull/352)\n- [atom/language-javascript#357 - Fixes #356](https://github.com/atom/language-javascript/pull/357)\n- [atom/language-javascript#362 - Highlight GraphQL inside Relay.QL template strings](https://github.com/atom/language-javascript/pull/362)\n- [atom/language-javascript#347 - Add performance highlighting.](https://github.com/atom/language-javascript/pull/347)\n- [atom/language-javascript#348 - Fix class name highlighting.](https://github.com/atom/language-javascript/pull/348)\n- [atom/language-javascript#339 - Improve multiline const destructuring](https://github.com/atom/language-javascript/pull/339)\n- [atom/language-javascript#341 - Fixes #338: source.css parsing conflicts with CSS template parsing](https://github.com/atom/language-javascript/pull/341)\n- [atom/language-javascript#327 - Improve objects, properties](https://github.com/atom/language-javascript/pull/327)\n- [atom/language-javascript#367 - Don't treat function calls as constant](https://github.com/atom/language-javascript/pull/367)\n- [atom/language-javascript#360 - Fix constructor body not being highlighted](https://github.com/atom/language-javascript/pull/360)\n- [atom/language-javascript#358 - Fix console, Math matching](https://github.com/atom/language-javascript/pull/358)\n- [atom/language-javascript#373 - Style `arguments` like `this`, style superclass name distinctly](https://github.com/atom/language-javascript/pull/373)\n\n### [language-make](https://github.com/atom/language-make)\n\nv0.21.1...v0.22.2\n- [atom/language-make#33 - Continue tokenizing prerequisites after an escaped linebreak](https://github.com/atom/language-make/pull/33)\n- [atom/language-make#36 - Tokenize global functions](https://github.com/atom/language-make/pull/36)\n- [atom/language-make#38 - Add BSDmakefile and KBuild as recognised Makefile names](https://github.com/atom/language-make/pull/38)\n- [atom/language-make#42 - Add support for .imk files](https://github.com/atom/language-make/pull/42)\n- [atom/language-make#43 - Add highlighting for automatic variable $|](https://github.com/atom/language-make/pull/43)\n\n### [language-perl](https://github.com/atom/language-perl)\n\nv0.34.0...v0.35.0\n- [atom/language-perl#66 - Add an \"impossible\" rule to Perl's **END** pattern](https://github.com/atom/language-perl/pull/66)\n- [atom/language-perl#70 - add `say`, `given`, `when`, and `default` to perl grammer](https://github.com/atom/language-perl/pull/70)\n\n### [language-python](https://github.com/atom/language-python)\n\nv0.43.1...v0.45.0\n- [atom/language-python#145 - Fixing the class snippet by adding period to the doc string](https://github.com/atom/language-python/pull/145)\n- [atom/language-python#146 - Add RecursionError](https://github.com/atom/language-python/pull/146)\n- [atom/language-python#147 - Add StopSyncIteration exception](https://github.com/atom/language-python/pull/147)\n- [atom/language-python#149 - Add import snippets](https://github.com/atom/language-python/pull/149)\n\n### [language-sass](https://github.com/atom/language-sass)\n\nv0.46.0...v0.52.0\n- [atom/language-sass#84 - Fix comments](https://github.com/atom/language-sass/pull/84)\n- [atom/language-sass#116 - add outline-offset property](https://github.com/atom/language-sass/pull/116)\n- [atom/language-sass#109 - Add align-items and justify-content](https://github.com/atom/language-sass/pull/109)\n- [atom/language-sass#117 - Add background properties](https://github.com/atom/language-sass/pull/117)\n- [atom/language-sass#118 - Add units](https://github.com/atom/language-sass/pull/118)\n- [atom/language-sass#105 - Tokenize closing attribute-selector bracket](https://github.com/atom/language-sass/pull/105)\n- [atom/language-sass#110 - Fix interpolation boundaries](https://github.com/atom/language-sass/pull/110)\n- [atom/language-sass#111 - Tokenize indented variables in Sass](https://github.com/atom/language-sass/pull/111)\n- [atom/language-sass#113 - Tokenize comments in variables](https://github.com/atom/language-sass/pull/113)\n- [atom/language-sass#119 - Add text propaties](https://github.com/atom/language-sass/pull/119)\n- [atom/language-sass#123 - Revert tokenization change for attribute classes](https://github.com/atom/language-sass/pull/123)\n- [atom/language-sass#122 - Add transition keyword values](https://github.com/atom/language-sass/pull/122)\n- [atom/language-sass#124 - Add display property](https://github.com/atom/language-sass/pull/124)\n\n### [language-shellscript](https://github.com/atom/language-shellscript)\n\nv0.21.1...v0.22.3\n- [atom/language-shellscript#40 - Update Atom contributing guide link](https://github.com/atom/language-shellscript/pull/40)\n- [atom/language-shellscript#42 - add function and alias snippets to language-shellscript](https://github.com/atom/language-shellscript/pull/42)\n- [atom/language-shellscript#43 - Improve firstLineMatch pattern](https://github.com/atom/language-shellscript/pull/43)\n- [atom/language-shellscript#44 - Adding install file ext](https://github.com/atom/language-shellscript/pull/44)\n- [atom/language-shellscript#45 - Adding zsh-theme ext](https://github.com/atom/language-shellscript/pull/45)\n- [atom/language-shellscript#49 - added file type](https://github.com/atom/language-shellscript/pull/49)\n\n### [language-sql](https://github.com/atom/language-sql)\n\nv0.20.0...v0.21.1\n- [atom/language-sql#31 - Add .psql to list of recognized SQL extensions](https://github.com/atom/language-sql/pull/31)\n- [atom/language-sql#33 - Extend DROP keyword; add ADD keyword](https://github.com/atom/language-sql/pull/33)\n- [atom/language-sql#34 - Tokenize words ending with integers](https://github.com/atom/language-sql/pull/34)\n\n### [language-todo](https://github.com/atom/language-todo)\n\nv0.27.0...v0.28.0\n- [atom/language-todo#45 - Added new keyword : BUG and also added python support](https://github.com/atom/language-todo/pull/45)\n\n### [language-xml](https://github.com/atom/language-xml)\n\nv0.34.4...v0.34.8\n- [atom/language-xml#46 - Add icls file type](https://github.com/atom/language-xml/pull/46)\n- [atom/language-xml#47 - Add GPX (GPS Exchange Format) as XML file-type](https://github.com/atom/language-xml/pull/47)\n- [atom/language-xml#49 - Add .dae (COLLADA) to recognised XML types](https://github.com/atom/language-xml/pull/49)\n- [atom/language-xml#50 - Add .ppj to recognized file types](https://github.com/atom/language-xml/pull/50)\n\n### [language-yaml](https://github.com/atom/language-yaml)\n\nv0.25.2...v0.26.0\n- [atom/language-yaml#45 - Tokenize true, false, and null as constants](https://github.com/atom/language-yaml/pull/45)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:46:59.384Z"
+    "releases_fetched_at": "2017-07-08T23:06:51.629Z"
   },
   "autoedit": {
     "releases": [
@@ -50997,7 +50997,7 @@
         "body": "Working version. Only bug is that if you upload more then one vide/audio at a time it only transcribes the last one. However if you do one at a time (it takes 5min to transcribe regardless of the length of the video) then it works fine.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:46:59.452Z"
+    "releases_fetched_at": "2017-07-08T23:06:51.697Z"
   },
   "bdash": {
     "releases": [
@@ -51981,7 +51981,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:46:59.514Z"
+    "releases_fetched_at": "2017-07-08T23:06:51.775Z"
   },
   "beaker-browser": {
     "releases": [
@@ -53589,7 +53589,7 @@
         "body": "Basic browsing behaviors, Dat and IPFS protocols, and plugins.\n\nhttp://pfrazee.github.io/2016/08/10/beaker-browser-0.1.html\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:46:59.623Z"
+    "releases_fetched_at": "2017-07-08T23:06:51.874Z"
   },
   "bitbloq": {
     "releases": [
@@ -54392,7 +54392,7 @@
         "body": "Binaries release\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:46:59.697Z"
+    "releases_fetched_at": "2017-07-08T23:06:51.942Z"
   },
   "bitcrypt": {
     "releases": [
@@ -54831,7 +54831,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:46:59.741Z"
+    "releases_fetched_at": "2017-07-08T23:06:52.004Z"
   },
   "blankup": {
     "releases": [
@@ -55296,7 +55296,7 @@
         "body": "First release of the clean and multi-platform Markdown editor with clarity :+1:\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:46:59.794Z"
+    "releases_fetched_at": "2017-07-08T23:06:52.075Z"
   },
   "boostnote": {
     "releases": [
@@ -55560,7 +55560,7 @@
         "body": "v0.8.5\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:46:59.839Z"
+    "releases_fetched_at": "2017-07-08T23:06:52.125Z"
   },
   "browser-dispatcher": {
     "releases": [
@@ -55705,7 +55705,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:46:59.891Z"
+    "releases_fetched_at": "2017-07-08T23:06:52.177Z"
   },
   "buka": {
     "releases": [
@@ -55972,7 +55972,7 @@
         "body": "[![Download Buka](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/buka/files/v1.0.0/)"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:46:59.939Z"
+    "releases_fetched_at": "2017-07-08T23:06:52.229Z"
   },
   "caprine": {
     "releases": [
@@ -56132,7 +56132,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 33721784,
-            "download_count": 2564,
+            "download_count": 2565,
             "created_at": "2017-06-15T14:35:53Z",
             "updated_at": "2017-06-15T14:35:56Z",
             "browser_download_url": "https://github.com/sindresorhus/caprine/releases/download/v2.4.0/caprine-setup-2.4.0.exe"
@@ -56196,7 +56196,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 169,
-            "download_count": 22303,
+            "download_count": 22312,
             "created_at": "2017-06-15T14:51:36Z",
             "updated_at": "2017-06-15T14:51:37Z",
             "browser_download_url": "https://github.com/sindresorhus/caprine/releases/download/v2.4.0/latest-mac.json"
@@ -56228,7 +56228,7 @@
             "content_type": "text/yaml",
             "state": "uploaded",
             "size": 116,
-            "download_count": 4241,
+            "download_count": 4244,
             "created_at": "2017-06-15T14:35:53Z",
             "updated_at": "2017-06-15T14:35:54Z",
             "browser_download_url": "https://github.com/sindresorhus/caprine/releases/download/v2.4.0/latest.yml"
@@ -60631,7 +60631,7 @@
         "body": "# [Download](https://github.com/sindresorhus/caprine/releases/download/0.1.0/Caprine-0.1.0.zip)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:00.093Z"
+    "releases_fetched_at": "2017-07-08T23:06:52.387Z"
   },
   "caption": {
     "releases": [
@@ -60727,7 +60727,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 52882511,
-            "download_count": 2614,
+            "download_count": 2615,
             "created_at": "2017-06-12T12:31:00Z",
             "updated_at": "2017-06-12T12:50:21Z",
             "browser_download_url": "https://github.com/gielcobben/Caption/releases/download/v1.3.0/Caption-v1.3.0-darwin_x64.zip"
@@ -61146,7 +61146,7 @@
         "body": "Find the right subtitles. Easy. 🍾 🎉\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:00.144Z"
+    "releases_fetched_at": "2017-07-08T23:06:52.454Z"
   },
   "cerebro": {
     "releases": [
@@ -61306,7 +61306,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 65910637,
-            "download_count": 5435,
+            "download_count": 5436,
             "created_at": "2017-06-09T20:30:32Z",
             "updated_at": "2017-06-09T20:43:31Z",
             "browser_download_url": "https://github.com/KELiON/cerebro/releases/download/v0.3.0/cerebro-setup-0.3.0.exe"
@@ -61370,7 +61370,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 162,
-            "download_count": 2884,
+            "download_count": 2886,
             "created_at": "2017-06-09T20:30:06Z",
             "updated_at": "2017-06-09T20:30:07Z",
             "browser_download_url": "https://github.com/KELiON/cerebro/releases/download/v0.3.0/latest-mac.json"
@@ -61402,7 +61402,7 @@
             "content_type": "text/yaml",
             "state": "uploaded",
             "size": 116,
-            "download_count": 3444,
+            "download_count": 3445,
             "created_at": "2017-06-09T20:30:36Z",
             "updated_at": "2017-06-09T20:30:36Z",
             "browser_download_url": "https://github.com/KELiON/cerebro/releases/download/v0.3.0/latest.yml"
@@ -64351,11 +64351,11 @@
         "body": "#### First beta release!\n\n## Features:\n- Google search with suggestions;\n- Keyboard navigation in results and preview;\n- Search and launch applications;\n- Files navigation with previews for main file formats (pdf, images, text, code) by `/` or `~`;\n- Calculator;\n- Smart converter for currency, distance, mass and temperature;\n- Translate with yandex translate API;\n- OSx contacts search with keyboard navigation in fields and ability to copy field to clipboard;\n- Define in built-in dictionary;\n- Search for gifs on giphy.com, i.e. `gif funny`, `how i met your mother gif`;\n- System commands: `Logout`, `Sleep`, `Lock`, `Restart`, `Shut Down`, `Screen Saver`;\n- Open system directory: `Airdrop`, `Icloud drive`, `Trash`;\n- Search on google maps (i.e. `Barcelona map`);\n- Open URL + show summary of webpage based on meta-tags;\n\nMore geeky:\n- Kill process by name so you can always kill Cerebro from Cerebro;\n- Show your internal and external IP;\n\n### Demo\n\n![](https://cloud.githubusercontent.com/assets/594298/20180624/858a483a-a75b-11e6-94a1-ef1edc4d95c3.gif)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:00.239Z"
+    "releases_fetched_at": "2017-07-08T23:06:52.553Z"
   },
   "cliptext": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T22:47:00.280Z"
+    "releases_fetched_at": "2017-07-08T23:06:52.601Z"
   },
   "cloudcmd": {
     "releases": [
@@ -73023,11 +73023,11 @@
         "body": "## feature\n- (package) edward v2.6.0\n- (package) dword v2.6.0\n- (package) gulp-jshint v2.0.0\n- (package) nupdate v2.1.0\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:00.471Z"
+    "releases_fetched_at": "2017-07-08T23:06:52.837Z"
   },
   "cocos-creator": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T22:47:00.516Z"
+    "releases_fetched_at": "2017-07-08T23:06:52.884Z"
   },
   "correo": {
     "releases": [
@@ -73166,7 +73166,7 @@
         "body": "## Features\n- Run Gmail right from the Taskbar(in Windows) or from the Menubar(in macOS).\n- App will keep alive in tray for quick usage.\n- Uses Gmail's UI for mobile so it's best to use within menubar/taskbar.\n- Cross platform\n  - Windows, macOS and Linux ready.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:00.580Z"
+    "releases_fetched_at": "2017-07-08T23:06:52.932Z"
   },
   "cozy-desktop": {
     "releases": [
@@ -75344,7 +75344,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:00.665Z"
+    "releases_fetched_at": "2017-07-08T23:06:53.050Z"
   },
   "cumulus": {
     "releases": [
@@ -76469,11 +76469,11 @@
         "body": "Added pagintation to Cumulus, complete with media key support — of course.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:00.737Z"
+    "releases_fetched_at": "2017-07-08T23:06:53.117Z"
   },
   "cypress": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T22:47:00.788Z"
+    "releases_fetched_at": "2017-07-08T23:06:53.158Z"
   },
   "data-pixels-playground": {
     "releases": [
@@ -76548,7 +76548,7 @@
         "body": "**Create Pixel Art Programmatically**\r\nWindows 64-bit"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:00.849Z"
+    "releases_fetched_at": "2017-07-08T23:06:53.214Z"
   },
   "dbglass": {
     "releases": [
@@ -77939,7 +77939,7 @@
         "body": "**First Initial pre-release**\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:01.011Z"
+    "releases_fetched_at": "2017-07-08T23:06:53.284Z"
   },
   "deco-ide": {
     "releases": [
@@ -78148,7 +78148,7 @@
         "body": "### Release Notes 0.7.0\n\nThe Deco team and contributors are proud to bring you the all new Deco 0.7.0! Thanks to your feedback, we prioritized improving Android support and working with existing React Native projects.\n\n**Highlights**\n- Deco now supports building and running React Native apps for Android! Choose between running with AVD manager or Genymotion.\n- Deco works better with existing projects - paths used to specify build targets and dependencies can now be tweaked in settings. Deco uses the `watchman` in the current path if it exists, instead of terminating it.\n- An all new, highly-configurable `deco.config.js` for integrating Deco into a custom workflow.\n- Many bugfixes and smaller improvements, outlined below.\n\n**Details**\n- fix ruby gem dependency issue - https://github.com/decosoftware/deco-ide/pull/9\n- fixed help menu crash - https://github.com/decosoftware/deco-ide/pull/21\n- improve default fonts on linux - https://github.com/decosoftware/deco-ide/pull/37\n- file tree -> show in finder - https://github.com/decosoftware/deco-ide/pull/49\n- add setting to choose npm registry - https://github.com/decosoftware/deco-ide/pull/50\n- use user's watchman if it exists - https://github.com/decosoftware/deco-ide/pull/64\n- add uninstall script - https://github.com/decosoftware/deco-ide/pull/68\n- update default project to RN 0.27.2 - https://github.com/decosoftware/deco-ide/pull/73\n- fix issue where file tree is empty - https://github.com/decosoftware/deco-ide/pull/77\n- remove unused imports - https://github.com/decosoftware/deco-ide/pull/80\n- cmd+w closes tab, not window - https://github.com/decosoftware/deco-ide/pull/83\n- many improvements to build/run - https://github.com/decosoftware/deco-ide/pull/90\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:01.102Z"
+    "releases_fetched_at": "2017-07-08T23:06:53.333Z"
   },
   "destroyer": {
     "releases": [
@@ -78400,7 +78400,7 @@
         "body": "### Minor Changes\n- Add metadata editor with metadata and artwork analysis 🍭: 04e5f96ec821033024031e226ca21420535bd004\n- Track and album sorting: ccb718244fcb562e526a4e2d1b5344da9f509482\n- Add close button to search: a987154a0d389c91d9f947d17255dbede8e0fb8c\n- Functional components 🤖: a1c60fbbc47b1ba487b4c4ad933ce8311a7739e6\n- Add new default cover image: 70cf7d248c3b12fec513d8b2cf3d890d0d3b9c03\n- New app icon: 35d9b53fc7fbce1914dc57c26b4811d60b849f4f\n- Add ffmpeg binaries 🐺: f4e3fc089be6b7c487f928e3006e6366f9b6125a\n- Svg close button: f9ed8c7ffa26c7ded7e36153b236057217b445c6\n\n### Patches\n- Code cleanup: 622bd447d0c3855f71035ee6a29ead1d210507ec\n- Search and keyboard optimisation: 627172a0b0465aa574cbb1d5b6710767c5f200c7\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:01.188Z"
+    "releases_fetched_at": "2017-07-08T23:06:53.384Z"
   },
   "devdocs-app": {
     "releases": [
@@ -82347,7 +82347,7 @@
         "body": "- Load devdocs.io in mainWindow\n- Add a temp menu\n- Add a temp icon\n  ![2016-08-11 10 55 18](https://cloud.githubusercontent.com/assets/8784712/17592907/b7715f96-6016-11e6-97a4-8f04976460ed.png)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:01.348Z"
+    "releases_fetched_at": "2017-07-08T23:06:53.530Z"
   },
   "devrant-io-unofficial": {
     "releases": [
@@ -82850,7 +82850,7 @@
         "body": "<h1 align=\"center\">\n  <a href=\"https://devrant.io\"><img alt='devRant' width='256' height='256'  src=\"https://raw.githubusercontent.com/Meadowcottage/devRant/master/build/icon-512.png\"></a>\n    <br>\n    devRant Desktop | v1.0.1\n</h1>\n\n> This is the first initial release for the unofficial devRant.io desktop app. Built using the Electron framework, it uses the current devRant.io live site and ports it to a desktop client. Along with some minor additions and alterations to make the user experience much smoother.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:01.509Z"
+    "releases_fetched_at": "2017-07-08T23:06:53.621Z"
   },
   "domterm": {
     "releases": [
@@ -82929,7 +82929,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:01.558Z"
+    "releases_fetched_at": "2017-07-08T23:06:53.667Z"
   },
   "donut": {
     "releases": [
@@ -86744,7 +86744,7 @@
         "body": "## Initial release\n\n[![One Dance](http://img.youtube.com/vi/eyGm-dpJWn0/0.jpg)](http://www.youtube.com/watch?v=eyGm-dpJWn0)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:01.776Z"
+    "releases_fetched_at": "2017-07-08T23:06:53.822Z"
   },
   "easytongue": {
     "releases": [
@@ -87157,7 +87157,7 @@
         "body": "- three new languages (Portuguese 🇧🇷, Japanese 🇯🇵 and Italian 🇮🇹)"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:01.847Z"
+    "releases_fetched_at": "2017-07-08T23:06:53.877Z"
   },
   "electorrent": {
     "releases": [
@@ -87349,7 +87349,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 57089024,
-            "download_count": 79,
+            "download_count": 80,
             "created_at": "2017-07-04T15:37:18Z",
             "updated_at": "2017-07-04T15:37:20Z",
             "browser_download_url": "https://github.com/Tympanix/Electorrent/releases/download/v2.1.6/electorrent-Setup-2.1.6.exe"
@@ -93750,7 +93750,7 @@
         "body": "- First release for windows & macOS\n- Magnet links for windows/mac\n- WebUI API integration\n- Electron 1.2.6 framework\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:02.314Z"
+    "releases_fetched_at": "2017-07-08T23:06:54.049Z"
   },
   "elements": {
     "releases": [
@@ -94061,7 +94061,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:02.451Z"
+    "releases_fetched_at": "2017-07-08T23:06:54.101Z"
   },
   "elite-journal": {
     "releases": [
@@ -104726,7 +104726,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:02.713Z"
+    "releases_fetched_at": "2017-07-08T23:06:54.378Z"
   },
   "englishextra-app": {
     "releases": [
@@ -105377,11 +105377,11 @@
         "body": "English Grammar for Russian-Speakers—an App for Windows / Android / Linux\r\n\r\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:02.774Z"
+    "releases_fetched_at": "2017-07-08T23:06:54.440Z"
   },
   "epictask": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T22:47:02.822Z"
+    "releases_fetched_at": "2017-07-08T23:06:54.491Z"
   },
   "etcher": {
     "releases": [
@@ -106348,11 +106348,11 @@
         "body": "- [Etcher-1.0.0-beta.17-darwin-x64.dmg](https://resin-production-downloads.s3.amazonaws.com/etcher/1.0.0-beta.17/Etcher-1.0.0-beta.17-darwin-x64.dmg)\n- [Etcher-1.0.0-beta.17-darwin-x64.zip](https://resin-production-downloads.s3.amazonaws.com/etcher/1.0.0-beta.17/Etcher-1.0.0-beta.17-darwin-x64.zip)\n- [Etcher-1.0.0-beta.17-linux-x64.zip](https://resin-production-downloads.s3.amazonaws.com/etcher/1.0.0-beta.17/Etcher-1.0.0-beta.17-linux-x64.zip)\n- [Etcher-1.0.0-beta.17-linux-x86.zip](https://resin-production-downloads.s3.amazonaws.com/etcher/1.0.0-beta.17/Etcher-1.0.0-beta.17-linux-x86.zip)\n- [Etcher-1.0.0-beta.17-win32-x64.exe](https://resin-production-downloads.s3.amazonaws.com/etcher/1.0.0-beta.17/Etcher-1.0.0-beta.17-win32-x64.exe)\n- [Etcher-1.0.0-beta.17-win32-x86.exe](https://resin-production-downloads.s3.amazonaws.com/etcher/1.0.0-beta.17/Etcher-1.0.0-beta.17-win32-x86.exe)\n- [Etcher-1.0.0-beta.17-win32-x64.zip](https://resin-production-downloads.s3.amazonaws.com/etcher/1.0.0-beta.17/Etcher-1.0.0-beta.17-win32-x64.zip)\n- [Etcher-1.0.0-beta.17-win32-x86.zip](https://resin-production-downloads.s3.amazonaws.com/etcher/1.0.0-beta.17/Etcher-1.0.0-beta.17-win32-x86.zip)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:02.894Z"
+    "releases_fetched_at": "2017-07-08T23:06:54.562Z"
   },
   "ffftp": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T22:47:02.950Z"
+    "releases_fetched_at": "2017-07-08T23:06:54.605Z"
   },
   "firebase-admin": {
     "releases": [
@@ -106394,7 +106394,7 @@
         "body": "Notable Changes\n- Windows, Mac Installer\n- Update checker\n- Configuration validator\n- Connection test button\n\nhttps://firebaseadmin.com/releases#release101\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:03.004Z"
+    "releases_fetched_at": "2017-07-08T23:06:54.653Z"
   },
   "foco": {
     "releases": [
@@ -106973,7 +106973,7 @@
         "body": "- Electron version updated to 1.3.3\n- Keyboard shortcuts added \n  - Quit - <kbd>command/ctrl + Q </kbd>\n  - Reload - <kbd> command/ctrl + R </kbd>\n- Small bug fixes \n- Added close button to quit app\n- Window position on linux fixed\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:03.085Z"
+    "releases_fetched_at": "2017-07-08T23:06:54.715Z"
   },
   "fog": {
     "releases": [
@@ -107538,7 +107538,7 @@
         "body": "Initial release.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:03.150Z"
+    "releases_fetched_at": "2017-07-08T23:06:54.779Z"
   },
   "fromscratch": {
     "releases": [
@@ -108533,7 +108533,7 @@
         "body": "Initial release of FromScratch, a simple but smart note taking application. \n- small and simple, the only UI is the text you type\n- automatically saves everything you type, no need to manually save\n- handy shotcuts to move lines around to quickly order your content\n- automatic indenting\n- replaces common syntax into better looking symbols, such as arrows\n\nVisit http://fromscratch.rocks for more information\n\nFor Arch users, [FromScratch is available on AUR](https://aur.archlinux.org/packages/fromscratch-bin/)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:03.212Z"
+    "releases_fetched_at": "2017-07-08T23:06:54.870Z"
   },
   "gaucho": {
     "releases": [
@@ -109476,7 +109476,7 @@
         "body": "> The node graphical task runner. Powered by Yerbamate.\n\nWith Gaucho, you can easily run/stop tasks (any script or program) so you can start servers, execute builds or whatever you need with a single click\n\n![1-0](https://cloud.githubusercontent.com/assets/5960567/21082536/5f0b04d2-bfd5-11e6-9553-0f5856bcaace.png)\n_Gaucho 0.1.0 screenshot_\n\n## Changelog\n- Electron packager\n- Yerbamate integration\n- Basic UI\n- Materializecss integration\n- Vue.js framework integration\n- User configuration handler\n- Edit tasks controls\n- Run/Stop tasks controls\n- Multiple suits support\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:03.299Z"
+    "releases_fetched_at": "2017-07-08T23:06:54.932Z"
   },
   "gifbar": {
     "releases": [
@@ -109901,11 +109901,11 @@
         "body": "- Create basic [BrowserWindow](http://electron.atom.io/docs/api/browser-window/) that is shown/hidden when the user toggles the added [Tray](http://electron.atom.io/docs/api/tray/) item\n- Uses the [GIPHY API](https://api.giphy.com/) for viewing/searching GIFs\n- Added [MIT License](https://github.com/dcrousso/GIFBar/blob/master/license)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:03.347Z"
+    "releases_fetched_at": "2017-07-08T23:06:55.001Z"
   },
   "github-desktop": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T22:47:03.395Z"
+    "releases_fetched_at": "2017-07-08T23:06:55.049Z"
   },
   "glyphr-studio": {
     "releases": [
@@ -109969,7 +109969,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 68950060,
-            "download_count": 250,
+            "download_count": 251,
             "created_at": "2017-05-17T07:55:47Z",
             "updated_at": "2017-05-17T07:57:24Z",
             "browser_download_url": "https://github.com/glyphr-studio/Glyphr-Studio-Desktop/releases/download/v0.2.3/Glyphr.Studio-darwin-x64.zip"
@@ -111692,7 +111692,7 @@
         "body": "First testing release\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:03.484Z"
+    "releases_fetched_at": "2017-07-08T23:06:55.136Z"
   },
   "groupme": {
     "releases": [
@@ -112315,7 +112315,7 @@
         "body": "- Create basic [BrowserWindow](http://electron.atom.io/docs/api/browser-window/) that loads the [GroupMe login page](https://web.groupme.com/signin) (automatically redirects logged in users)\n- Allows only one window to be created at a time\n- Added [MIT License](https://github.com/dcrousso/GroupMe/blob/master/license)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:03.535Z"
+    "releases_fetched_at": "2017-07-08T23:06:55.185Z"
   },
   "hardinfo": {
     "releases": [
@@ -112390,7 +112390,7 @@
         "body": "only support mac os/osx\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:03.594Z"
+    "releases_fetched_at": "2017-07-08T23:06:55.237Z"
   },
   "harmony": {
     "releases": [
@@ -112678,7 +112678,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 36633036,
-            "download_count": 1244,
+            "download_count": 1245,
             "created_at": "2017-05-07T18:08:34Z",
             "updated_at": "2017-05-07T18:12:43Z",
             "browser_download_url": "https://github.com/vincelwt/harmony/releases/download/v0.6.0/harmony-0.6.0-x64.deb"
@@ -112742,7 +112742,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 35883220,
-            "download_count": 381,
+            "download_count": 382,
             "created_at": "2017-05-07T18:26:43Z",
             "updated_at": "2017-05-07T18:31:25Z",
             "browser_download_url": "https://github.com/vincelwt/harmony/releases/download/v0.6.0/harmony-0.6.0-x64.tar.xz"
@@ -119057,7 +119057,7 @@
         "body": "First beta version\n\nMostly stable\nCoverflow disabled by default (checkbox in the settings) due to some bugs\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:03.740Z"
+    "releases_fetched_at": "2017-07-08T23:06:55.451Z"
   },
   "hawkeye": {
     "releases": [
@@ -119650,7 +119650,7 @@
         "body": "Never fear, Hawk Eye is here!\n\nThis is the initial release of Hawk Eye. You can find more information on the [Hark website](https://harksys.com/labs/introducing-hawk-eye-a-useful-app-for-github-notifications).\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:03.800Z"
+    "releases_fetched_at": "2017-07-08T23:06:55.520Z"
   },
   "healthi": {
     "releases": [
@@ -120425,7 +120425,7 @@
         "body": "_Enjoy the first version of the app!_\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:03.874Z"
+    "releases_fetched_at": "2017-07-08T23:06:55.580Z"
   },
   "hostsdock": {
     "releases": [
@@ -120794,7 +120794,7 @@
         "body": "Please download zip according to your platform. 请根据你的操作系统下载对应压缩包。\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:03.930Z"
+    "releases_fetched_at": "2017-07-08T23:06:55.645Z"
   },
   "hyper": {
     "releases": [
@@ -120922,7 +120922,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 42907998,
-            "download_count": 20488,
+            "download_count": 20489,
             "created_at": "2017-05-12T21:58:31Z",
             "updated_at": "2017-05-12T21:58:34Z",
             "browser_download_url": "https://github.com/zeit/hyper/releases/download/1.3.3/hyper-1.3.3-mac.zip"
@@ -120986,7 +120986,7 @@
             "content_type": "application/x-apple-diskimage",
             "state": "uploaded",
             "size": 39323780,
-            "download_count": 14011,
+            "download_count": 14014,
             "created_at": "2017-05-12T21:59:08Z",
             "updated_at": "2017-05-12T21:59:12Z",
             "browser_download_url": "https://github.com/zeit/hyper/releases/download/1.3.3/hyper-1.3.3.dmg"
@@ -121018,7 +121018,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 66954240,
-            "download_count": 38414,
+            "download_count": 38487,
             "created_at": "2017-05-12T21:54:26Z",
             "updated_at": "2017-05-12T21:54:30Z",
             "browser_download_url": "https://github.com/zeit/hyper/releases/download/1.3.3/hyper-Setup-1.3.3.exe"
@@ -121050,7 +121050,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 32209522,
-            "download_count": 5861,
+            "download_count": 5863,
             "created_at": "2017-05-12T21:58:54Z",
             "updated_at": "2017-05-12T22:01:40Z",
             "browser_download_url": "https://github.com/zeit/hyper/releases/download/1.3.3/hyper_1.3.3.deb"
@@ -121114,7 +121114,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 75,
-            "download_count": 2566252,
+            "download_count": 2566777,
             "created_at": "2017-05-12T21:54:26Z",
             "updated_at": "2017-05-12T21:54:26Z",
             "browser_download_url": "https://github.com/zeit/hyper/releases/download/1.3.3/RELEASES"
@@ -124066,7 +124066,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 43478883,
-            "download_count": 31512,
+            "download_count": 31514,
             "created_at": "2016-10-06T10:17:54Z",
             "updated_at": "2016-10-06T10:17:56Z",
             "browser_download_url": "https://github.com/zeit/hyper/releases/download/0.8.0/hyperterm-0.8.0-mac.zip"
@@ -124141,7 +124141,7 @@
         "body": "Lots of bugfixes!\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:04.090Z"
+    "releases_fetched_at": "2017-07-08T23:06:55.758Z"
   },
   "i5sing": {
     "releases": [
@@ -124216,7 +124216,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:04.136Z"
+    "releases_fetched_at": "2017-07-08T23:06:55.809Z"
   },
   "inpad": {
     "releases": [
@@ -124291,7 +124291,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:04.222Z"
+    "releases_fetched_at": "2017-07-08T23:06:55.899Z"
   },
   "ionic-creator": {
     "releases": [
@@ -124462,7 +124462,7 @@
         "body": "<h1 align=\"center\">\n  <a href=\"https://creator.ionic.io\"><img alt='Ionic Creator' width='256' height='256'  src=\"https://raw.githubusercontent.com/Meadowcottage/Ionic-Creator/master/build/icon.png\"></a>\n    <br>\n    Ionic Creator | v1.0.1\n</h1>\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:04.268Z"
+    "releases_fetched_at": "2017-07-08T23:06:55.949Z"
   },
   "ironnode": {
     "releases": [
@@ -125947,7 +125947,7 @@
         "body": "Fixed a problem on Linux as described in #7 \n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:04.360Z"
+    "releases_fetched_at": "2017-07-08T23:06:56.019Z"
   },
   "itch": {
     "releases": [
@@ -126107,7 +126107,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 48037096,
-            "download_count": 4374,
+            "download_count": 4375,
             "created_at": "2017-05-06T22:36:37Z",
             "updated_at": "2017-05-06T22:36:40Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.4.1/itch-23.4.1-amd64.tar.xz"
@@ -126139,7 +126139,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 2055998,
-            "download_count": 57847,
+            "download_count": 57857,
             "created_at": "2017-05-06T22:36:41Z",
             "updated_at": "2017-05-06T22:36:41Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.4.1/itch-23.4.1-delta.nupkg"
@@ -126171,7 +126171,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 68488494,
-            "download_count": 2460,
+            "download_count": 2461,
             "created_at": "2017-05-06T22:36:43Z",
             "updated_at": "2017-05-06T22:36:46Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.4.1/itch-23.4.1-full.nupkg"
@@ -126203,7 +126203,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 67153050,
-            "download_count": 7386,
+            "download_count": 7389,
             "created_at": "2017-05-06T22:36:47Z",
             "updated_at": "2017-05-06T22:36:49Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.4.1/itch-mac.dmg"
@@ -126235,7 +126235,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 65537807,
-            "download_count": 12994,
+            "download_count": 12997,
             "created_at": "2017-05-06T22:36:50Z",
             "updated_at": "2017-05-06T22:36:52Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.4.1/itch-mac.zip"
@@ -126267,7 +126267,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 69102696,
-            "download_count": 44302,
+            "download_count": 44316,
             "created_at": "2017-05-06T22:36:53Z",
             "updated_at": "2017-05-06T22:36:56Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.4.1/itchSetup.exe"
@@ -126363,7 +126363,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 5801,
-            "download_count": 287058,
+            "download_count": 287083,
             "created_at": "2017-05-06T22:36:26Z",
             "updated_at": "2017-05-06T22:36:26Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.4.1/RELEASES"
@@ -126561,7 +126561,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 2053326,
-            "download_count": 67759,
+            "download_count": 67767,
             "created_at": "2017-03-26T15:14:31Z",
             "updated_at": "2017-03-26T15:14:31Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.4.0/itch-23.4.0-delta.nupkg"
@@ -126983,7 +126983,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 49067,
-            "download_count": 69960,
+            "download_count": 69963,
             "created_at": "2017-03-14T19:05:16Z",
             "updated_at": "2017-03-14T19:05:16Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.3.1/itch-23.3.1-delta.nupkg"
@@ -127405,7 +127405,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 26446486,
-            "download_count": 72103,
+            "download_count": 72107,
             "created_at": "2017-03-14T18:03:39Z",
             "updated_at": "2017-03-14T18:03:41Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v23.3.0/itch-23.3.0-delta.nupkg"
@@ -129515,7 +129515,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 57140,
-            "download_count": 35703,
+            "download_count": 35704,
             "created_at": "2016-12-17T15:46:11Z",
             "updated_at": "2016-12-17T15:46:11Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v22.2.0/itch-22.2.0-delta.nupkg"
@@ -130359,7 +130359,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 1220603,
-            "download_count": 35514,
+            "download_count": 35515,
             "created_at": "2016-12-15T12:28:44Z",
             "updated_at": "2016-12-15T12:28:44Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v22.0.0/itch-22.0.0-delta.nupkg"
@@ -130781,7 +130781,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 48380,
-            "download_count": 29453,
+            "download_count": 29454,
             "created_at": "2016-11-30T12:28:24Z",
             "updated_at": "2016-11-30T12:28:24Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v21.0.4/itch-21.0.4-delta.nupkg"
@@ -131203,7 +131203,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 53245,
-            "download_count": 29446,
+            "download_count": 29447,
             "created_at": "2016-11-30T10:02:48Z",
             "updated_at": "2016-11-30T10:02:48Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v21.0.3/itch-21.0.3-delta.nupkg"
@@ -131625,7 +131625,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 47645,
-            "download_count": 28946,
+            "download_count": 28947,
             "created_at": "2016-11-29T16:59:59Z",
             "updated_at": "2016-11-29T16:59:59Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v21.0.2/itch-21.0.2-delta.nupkg"
@@ -132047,7 +132047,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 50175,
-            "download_count": 28868,
+            "download_count": 28869,
             "created_at": "2016-11-28T12:14:20Z",
             "updated_at": "2016-11-28T12:14:20Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v21.0.1/itch-21.0.1-delta.nupkg"
@@ -132469,7 +132469,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 2767325,
-            "download_count": 29181,
+            "download_count": 29182,
             "created_at": "2016-11-27T23:37:31Z",
             "updated_at": "2016-11-27T23:37:31Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v21.0.0/itch-21.0.0-delta.nupkg"
@@ -132891,7 +132891,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 43532,
-            "download_count": 26548,
+            "download_count": 26549,
             "created_at": "2016-11-20T23:23:10Z",
             "updated_at": "2016-11-20T23:23:10Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v20.0.2/itch-20.0.2-delta.nupkg"
@@ -133313,7 +133313,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 44059,
-            "download_count": 26592,
+            "download_count": 26593,
             "created_at": "2016-11-20T22:47:39Z",
             "updated_at": "2016-11-20T22:47:39Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v20.0.1/itch-20.0.1-delta.nupkg"
@@ -133735,7 +133735,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 4722956,
-            "download_count": 26908,
+            "download_count": 26909,
             "created_at": "2016-11-20T21:07:00Z",
             "updated_at": "2016-11-20T21:07:00Z",
             "browser_download_url": "https://github.com/itchio/itch/releases/download/v20.0.0/itch-20.0.0-delta.nupkg"
@@ -157938,7 +157938,7 @@
         "body": "- :arrow_up: v0.7.2\n- fix shortcut creation on windows\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:05.300Z"
+    "releases_fetched_at": "2017-07-08T23:06:56.679Z"
   },
   "jasper": {
     "releases": [
@@ -160291,7 +160291,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:05.410Z"
+    "releases_fetched_at": "2017-07-08T23:06:56.781Z"
   },
   "jukeboks": {
     "releases": [
@@ -160506,7 +160506,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:05.450Z"
+    "releases_fetched_at": "2017-07-08T23:06:56.833Z"
   },
   "kaku": {
     "releases": [
@@ -160544,230 +160544,6 @@
         "published_at": "2017-05-27T10:32:45Z",
         "assets": [
           {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/3967512",
-            "id": 3967512,
-            "name": "Kaku-1.9.0.dmg",
-            "label": "",
-            "uploader": {
-              "login": "EragonJ",
-              "id": 68322,
-              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/EragonJ",
-              "html_url": "https://github.com/EragonJ",
-              "followers_url": "https://api.github.com/users/EragonJ/followers",
-              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
-              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
-              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
-              "repos_url": "https://api.github.com/users/EragonJ/repos",
-              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
-              "type": "User",
-              "site_admin": false
-            },
-            "content_type": "application/x-apple-diskimage",
-            "state": "uploaded",
-            "size": 56166102,
-            "download_count": 188,
-            "created_at": "2017-05-26T10:30:44Z",
-            "updated_at": "2017-05-26T10:31:16Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/Kaku-1.9.0.dmg"
-          },
-          {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/3967520",
-            "id": 3967520,
-            "name": "latest-mac.json",
-            "label": "",
-            "uploader": {
-              "login": "EragonJ",
-              "id": 68322,
-              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/EragonJ",
-              "html_url": "https://github.com/EragonJ",
-              "followers_url": "https://api.github.com/users/EragonJ/followers",
-              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
-              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
-              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
-              "repos_url": "https://api.github.com/users/EragonJ/repos",
-              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
-              "type": "User",
-              "site_admin": false
-            },
-            "content_type": "application/json",
-            "state": "uploaded",
-            "size": 157,
-            "download_count": 360,
-            "created_at": "2017-05-26T10:31:46Z",
-            "updated_at": "2017-05-26T10:31:46Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/latest-mac.json"
-          },
-          {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/3967521",
-            "id": 3967521,
-            "name": "Kaku-1.9.0-mac.zip",
-            "label": "",
-            "uploader": {
-              "login": "EragonJ",
-              "id": 68322,
-              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/EragonJ",
-              "html_url": "https://github.com/EragonJ",
-              "followers_url": "https://api.github.com/users/EragonJ/followers",
-              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
-              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
-              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
-              "repos_url": "https://api.github.com/users/EragonJ/repos",
-              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
-              "type": "User",
-              "site_admin": false
-            },
-            "content_type": "application/zip",
-            "state": "uploaded",
-            "size": 53766672,
-            "download_count": 25,
-            "created_at": "2017-05-26T10:31:46Z",
-            "updated_at": "2017-05-26T10:33:39Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/Kaku-1.9.0-mac.zip"
-          },
-          {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/3967530",
-            "id": 3967530,
-            "name": "Kaku-1.9.0.tar.gz",
-            "label": "",
-            "uploader": {
-              "login": "EragonJ",
-              "id": 68322,
-              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/EragonJ",
-              "html_url": "https://github.com/EragonJ",
-              "followers_url": "https://api.github.com/users/EragonJ/followers",
-              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
-              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
-              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
-              "repos_url": "https://api.github.com/users/EragonJ/repos",
-              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
-              "type": "User",
-              "site_admin": false
-            },
-            "content_type": "application/octet-stream",
-            "state": "uploaded",
-            "size": 58681315,
-            "download_count": 277,
-            "created_at": "2017-05-26T10:34:11Z",
-            "updated_at": "2017-05-26T10:35:25Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/Kaku-1.9.0.tar.gz"
-          },
-          {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/3967535",
-            "id": 3967535,
-            "name": "Kaku-1.9.0-ia32.tar.gz",
-            "label": "",
-            "uploader": {
-              "login": "EragonJ",
-              "id": 68322,
-              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/EragonJ",
-              "html_url": "https://github.com/EragonJ",
-              "followers_url": "https://api.github.com/users/EragonJ/followers",
-              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
-              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
-              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
-              "repos_url": "https://api.github.com/users/EragonJ/repos",
-              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
-              "type": "User",
-              "site_admin": false
-            },
-            "content_type": "application/octet-stream",
-            "state": "uploaded",
-            "size": 60040200,
-            "download_count": 272,
-            "created_at": "2017-05-26T10:34:21Z",
-            "updated_at": "2017-05-26T10:35:25Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/Kaku-1.9.0-ia32.tar.gz"
-          },
-          {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/3967572",
-            "id": 3967572,
-            "name": "Kaku-Setup-1.9.0.exe",
-            "label": "",
-            "uploader": {
-              "login": "EragonJ",
-              "id": 68322,
-              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/EragonJ",
-              "html_url": "https://github.com/EragonJ",
-              "followers_url": "https://api.github.com/users/EragonJ/followers",
-              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
-              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
-              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
-              "repos_url": "https://api.github.com/users/EragonJ/repos",
-              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
-              "type": "User",
-              "site_admin": false
-            },
-            "content_type": "application/x-msdownload",
-            "state": "uploaded",
-            "size": 70510117,
-            "download_count": 832,
-            "created_at": "2017-05-26T10:37:56Z",
-            "updated_at": "2017-05-26T10:39:06Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/Kaku-Setup-1.9.0.exe"
-          },
-          {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/3967573",
-            "id": 3967573,
-            "name": "latest.yml",
-            "label": "",
-            "uploader": {
-              "login": "EragonJ",
-              "id": 68322,
-              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/EragonJ",
-              "html_url": "https://github.com/EragonJ",
-              "followers_url": "https://api.github.com/users/EragonJ/followers",
-              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
-              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
-              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
-              "repos_url": "https://api.github.com/users/EragonJ/repos",
-              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
-              "type": "User",
-              "site_admin": false
-            },
-            "content_type": "text/yaml",
-            "state": "uploaded",
-            "size": 194,
-            "download_count": 1020,
-            "created_at": "2017-05-26T10:37:56Z",
-            "updated_at": "2017-05-26T10:37:57Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/latest.yml"
-          },
-          {
             "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/3971405",
             "id": 3971405,
             "name": "Kaku-1.9.0-amd64.deb",
@@ -160794,7 +160570,7 @@
             "content_type": "application/vnd.debian.binary-package",
             "state": "uploaded",
             "size": 40214536,
-            "download_count": 536,
+            "download_count": 537,
             "created_at": "2017-05-26T20:47:02Z",
             "updated_at": "2017-05-27T03:49:56Z",
             "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/Kaku-1.9.0-amd64.deb"
@@ -160830,6 +160606,230 @@
             "created_at": "2017-05-26T20:53:06Z",
             "updated_at": "2017-05-27T03:49:56Z",
             "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/Kaku-1.9.0-i386.deb"
+          },
+          {
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/3967535",
+            "id": 3967535,
+            "name": "Kaku-1.9.0-ia32.tar.gz",
+            "label": "",
+            "uploader": {
+              "login": "EragonJ",
+              "id": 68322,
+              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/EragonJ",
+              "html_url": "https://github.com/EragonJ",
+              "followers_url": "https://api.github.com/users/EragonJ/followers",
+              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
+              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
+              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
+              "repos_url": "https://api.github.com/users/EragonJ/repos",
+              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
+              "type": "User",
+              "site_admin": false
+            },
+            "content_type": "application/octet-stream",
+            "state": "uploaded",
+            "size": 60040200,
+            "download_count": 272,
+            "created_at": "2017-05-26T10:34:21Z",
+            "updated_at": "2017-05-26T10:35:25Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/Kaku-1.9.0-ia32.tar.gz"
+          },
+          {
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/3967521",
+            "id": 3967521,
+            "name": "Kaku-1.9.0-mac.zip",
+            "label": "",
+            "uploader": {
+              "login": "EragonJ",
+              "id": 68322,
+              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/EragonJ",
+              "html_url": "https://github.com/EragonJ",
+              "followers_url": "https://api.github.com/users/EragonJ/followers",
+              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
+              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
+              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
+              "repos_url": "https://api.github.com/users/EragonJ/repos",
+              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
+              "type": "User",
+              "site_admin": false
+            },
+            "content_type": "application/zip",
+            "state": "uploaded",
+            "size": 53766672,
+            "download_count": 25,
+            "created_at": "2017-05-26T10:31:46Z",
+            "updated_at": "2017-05-26T10:33:39Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/Kaku-1.9.0-mac.zip"
+          },
+          {
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/3967512",
+            "id": 3967512,
+            "name": "Kaku-1.9.0.dmg",
+            "label": "",
+            "uploader": {
+              "login": "EragonJ",
+              "id": 68322,
+              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/EragonJ",
+              "html_url": "https://github.com/EragonJ",
+              "followers_url": "https://api.github.com/users/EragonJ/followers",
+              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
+              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
+              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
+              "repos_url": "https://api.github.com/users/EragonJ/repos",
+              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
+              "type": "User",
+              "site_admin": false
+            },
+            "content_type": "application/x-apple-diskimage",
+            "state": "uploaded",
+            "size": 56166102,
+            "download_count": 188,
+            "created_at": "2017-05-26T10:30:44Z",
+            "updated_at": "2017-05-26T10:31:16Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/Kaku-1.9.0.dmg"
+          },
+          {
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/3967530",
+            "id": 3967530,
+            "name": "Kaku-1.9.0.tar.gz",
+            "label": "",
+            "uploader": {
+              "login": "EragonJ",
+              "id": 68322,
+              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/EragonJ",
+              "html_url": "https://github.com/EragonJ",
+              "followers_url": "https://api.github.com/users/EragonJ/followers",
+              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
+              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
+              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
+              "repos_url": "https://api.github.com/users/EragonJ/repos",
+              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
+              "type": "User",
+              "site_admin": false
+            },
+            "content_type": "application/octet-stream",
+            "state": "uploaded",
+            "size": 58681315,
+            "download_count": 277,
+            "created_at": "2017-05-26T10:34:11Z",
+            "updated_at": "2017-05-26T10:35:25Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/Kaku-1.9.0.tar.gz"
+          },
+          {
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/3967572",
+            "id": 3967572,
+            "name": "Kaku-Setup-1.9.0.exe",
+            "label": "",
+            "uploader": {
+              "login": "EragonJ",
+              "id": 68322,
+              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/EragonJ",
+              "html_url": "https://github.com/EragonJ",
+              "followers_url": "https://api.github.com/users/EragonJ/followers",
+              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
+              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
+              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
+              "repos_url": "https://api.github.com/users/EragonJ/repos",
+              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
+              "type": "User",
+              "site_admin": false
+            },
+            "content_type": "application/x-msdownload",
+            "state": "uploaded",
+            "size": 70510117,
+            "download_count": 832,
+            "created_at": "2017-05-26T10:37:56Z",
+            "updated_at": "2017-05-26T10:39:06Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/Kaku-Setup-1.9.0.exe"
+          },
+          {
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/3967520",
+            "id": 3967520,
+            "name": "latest-mac.json",
+            "label": "",
+            "uploader": {
+              "login": "EragonJ",
+              "id": 68322,
+              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/EragonJ",
+              "html_url": "https://github.com/EragonJ",
+              "followers_url": "https://api.github.com/users/EragonJ/followers",
+              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
+              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
+              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
+              "repos_url": "https://api.github.com/users/EragonJ/repos",
+              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
+              "type": "User",
+              "site_admin": false
+            },
+            "content_type": "application/json",
+            "state": "uploaded",
+            "size": 157,
+            "download_count": 360,
+            "created_at": "2017-05-26T10:31:46Z",
+            "updated_at": "2017-05-26T10:31:46Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/latest-mac.json"
+          },
+          {
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/3967573",
+            "id": 3967573,
+            "name": "latest.yml",
+            "label": "",
+            "uploader": {
+              "login": "EragonJ",
+              "id": 68322,
+              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/EragonJ",
+              "html_url": "https://github.com/EragonJ",
+              "followers_url": "https://api.github.com/users/EragonJ/followers",
+              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
+              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
+              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
+              "repos_url": "https://api.github.com/users/EragonJ/repos",
+              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
+              "type": "User",
+              "site_admin": false
+            },
+            "content_type": "text/yaml",
+            "state": "uploaded",
+            "size": 194,
+            "download_count": 1020,
+            "created_at": "2017-05-26T10:37:56Z",
+            "updated_at": "2017-05-26T10:37:57Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.9.0/latest.yml"
           }
         ],
         "tarball_url": "https://api.github.com/repos/EragonJ/Kaku/tarball/1.9.0",
@@ -160870,9 +160870,9 @@
         "published_at": "2016-12-09T07:00:48Z",
         "assets": [
           {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/2768598",
-            "id": 2768598,
-            "name": "Kaku-1.8.5.dmg",
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/2768862",
+            "id": 2768862,
+            "name": "Kaku-1.8.5-full.nupkg",
             "label": null,
             "uploader": {
               "login": "EragonJ",
@@ -160895,11 +160895,11 @@
             },
             "content_type": "application/octet-stream",
             "state": "uploaded",
-            "size": 90649937,
-            "download_count": 1820,
-            "created_at": "2016-12-05T16:14:42Z",
-            "updated_at": "2016-12-05T16:18:01Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.5/Kaku-1.8.5.dmg"
+            "size": 113742799,
+            "download_count": 1234,
+            "created_at": "2016-12-05T16:58:20Z",
+            "updated_at": "2016-12-05T17:05:03Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.5/Kaku-1.8.5-full.nupkg"
           },
           {
             "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/2768685",
@@ -160966,9 +160966,9 @@
             "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.5/Kaku-1.8.5-x86_64.AppImage"
           },
           {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/2768862",
-            "id": 2768862,
-            "name": "Kaku-1.8.5-full.nupkg",
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/2768598",
+            "id": 2768598,
+            "name": "Kaku-1.8.5.dmg",
             "label": null,
             "uploader": {
               "login": "EragonJ",
@@ -160991,16 +160991,16 @@
             },
             "content_type": "application/octet-stream",
             "state": "uploaded",
-            "size": 113742799,
-            "download_count": 1234,
-            "created_at": "2016-12-05T16:58:20Z",
-            "updated_at": "2016-12-05T17:05:03Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.5/Kaku-1.8.5-full.nupkg"
+            "size": 90649937,
+            "download_count": 1820,
+            "created_at": "2016-12-05T16:14:42Z",
+            "updated_at": "2016-12-05T16:18:01Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.5/Kaku-1.8.5.dmg"
           },
           {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/2768940",
-            "id": 2768940,
-            "name": "RELEASES",
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/2769008",
+            "id": 2769008,
+            "name": "Kaku.Setup.1.8.5-ia32.exe",
             "label": null,
             "uploader": {
               "login": "EragonJ",
@@ -161021,13 +161021,13 @@
               "type": "User",
               "site_admin": false
             },
-            "content_type": "application/octet-stream",
+            "content_type": "application/x-msdownload",
             "state": "uploaded",
-            "size": 75,
-            "download_count": 198,
-            "created_at": "2016-12-05T17:10:19Z",
-            "updated_at": "2016-12-05T17:10:22Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.5/RELEASES"
+            "size": 104249856,
+            "download_count": 1185,
+            "created_at": "2016-12-05T17:26:20Z",
+            "updated_at": "2016-12-05T17:31:50Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.5/Kaku.Setup.1.8.5-ia32.exe"
           },
           {
             "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/2768942",
@@ -161062,9 +161062,9 @@
             "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.5/Kaku.Setup.1.8.5.exe"
           },
           {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/2769008",
-            "id": 2769008,
-            "name": "Kaku.Setup.1.8.5-ia32.exe",
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/2768940",
+            "id": 2768940,
+            "name": "RELEASES",
             "label": null,
             "uploader": {
               "login": "EragonJ",
@@ -161085,13 +161085,13 @@
               "type": "User",
               "site_admin": false
             },
-            "content_type": "application/x-msdownload",
+            "content_type": "application/octet-stream",
             "state": "uploaded",
-            "size": 104249856,
-            "download_count": 1185,
-            "created_at": "2016-12-05T17:26:20Z",
-            "updated_at": "2016-12-05T17:31:50Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.5/Kaku.Setup.1.8.5-ia32.exe"
+            "size": 75,
+            "download_count": 198,
+            "created_at": "2016-12-05T17:10:19Z",
+            "updated_at": "2016-12-05T17:10:22Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.5/RELEASES"
           }
         ],
         "tarball_url": "https://api.github.com/repos/EragonJ/Kaku/tarball/1.8.5",
@@ -161164,6 +161164,38 @@
             "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.0/Kaku-1.8.0-ia32.AppImage"
           },
           {
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/2714519",
+            "id": 2714519,
+            "name": "Kaku-1.8.0-mac.zip",
+            "label": null,
+            "uploader": {
+              "login": "EragonJ",
+              "id": 68322,
+              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/EragonJ",
+              "html_url": "https://github.com/EragonJ",
+              "followers_url": "https://api.github.com/users/EragonJ/followers",
+              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
+              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
+              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
+              "repos_url": "https://api.github.com/users/EragonJ/repos",
+              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
+              "type": "User",
+              "site_admin": false
+            },
+            "content_type": "application/zip",
+            "state": "uploaded",
+            "size": 97673565,
+            "download_count": 62,
+            "created_at": "2016-11-25T08:28:49Z",
+            "updated_at": "2016-11-25T08:29:39Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.0/Kaku-1.8.0-mac.zip"
+          },
+          {
             "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/2572855",
             "id": 2572855,
             "name": "Kaku-1.8.0-x86_64.AppImage",
@@ -161194,38 +161226,6 @@
             "created_at": "2016-11-02T08:15:51Z",
             "updated_at": "2016-11-02T08:17:20Z",
             "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.0/Kaku-1.8.0-x86_64.AppImage"
-          },
-          {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/2572865",
-            "id": 2572865,
-            "name": "Kaku.Setup.1.8.0.exe",
-            "label": null,
-            "uploader": {
-              "login": "EragonJ",
-              "id": 68322,
-              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/EragonJ",
-              "html_url": "https://github.com/EragonJ",
-              "followers_url": "https://api.github.com/users/EragonJ/followers",
-              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
-              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
-              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
-              "repos_url": "https://api.github.com/users/EragonJ/repos",
-              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
-              "type": "User",
-              "site_admin": false
-            },
-            "content_type": "application/x-msdownload",
-            "state": "uploaded",
-            "size": 116133888,
-            "download_count": 855,
-            "created_at": "2016-11-02T08:17:49Z",
-            "updated_at": "2016-11-02T08:19:45Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.0/Kaku.Setup.1.8.0.exe"
           },
           {
             "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/2572882",
@@ -161260,9 +161260,9 @@
             "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.0/Kaku-1.8.0.dmg"
           },
           {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/2714519",
-            "id": 2714519,
-            "name": "Kaku-1.8.0-mac.zip",
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/2572865",
+            "id": 2572865,
+            "name": "Kaku.Setup.1.8.0.exe",
             "label": null,
             "uploader": {
               "login": "EragonJ",
@@ -161283,13 +161283,13 @@
               "type": "User",
               "site_admin": false
             },
-            "content_type": "application/zip",
+            "content_type": "application/x-msdownload",
             "state": "uploaded",
-            "size": 97673565,
-            "download_count": 62,
-            "created_at": "2016-11-25T08:28:49Z",
-            "updated_at": "2016-11-25T08:29:39Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.0/Kaku-1.8.0-mac.zip"
+            "size": 116133888,
+            "download_count": 855,
+            "created_at": "2016-11-02T08:17:49Z",
+            "updated_at": "2016-11-02T08:19:45Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.8.0/Kaku.Setup.1.8.0.exe"
           }
         ],
         "tarball_url": "https://api.github.com/repos/EragonJ/Kaku/tarball/1.8.0",
@@ -161394,38 +161394,6 @@
             "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.7.0/Kaku-linux64.zip"
           },
           {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/1662572",
-            "id": 1662572,
-            "name": "Kaku-win.zip",
-            "label": null,
-            "uploader": {
-              "login": "EragonJ",
-              "id": 68322,
-              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/EragonJ",
-              "html_url": "https://github.com/EragonJ",
-              "followers_url": "https://api.github.com/users/EragonJ/followers",
-              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
-              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
-              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
-              "repos_url": "https://api.github.com/users/EragonJ/repos",
-              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
-              "type": "User",
-              "site_admin": false
-            },
-            "content_type": "application/zip",
-            "state": "uploaded",
-            "size": 68881417,
-            "download_count": 7148,
-            "created_at": "2016-05-10T03:50:19Z",
-            "updated_at": "2016-05-10T03:52:03Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.7.0/Kaku-win.zip"
-          },
-          {
             "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/1662573",
             "id": 1662573,
             "name": "Kaku-mac.zip",
@@ -161456,6 +161424,38 @@
             "created_at": "2016-05-10T03:50:19Z",
             "updated_at": "2016-05-10T03:52:33Z",
             "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.7.0/Kaku-mac.zip"
+          },
+          {
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/1662572",
+            "id": 1662572,
+            "name": "Kaku-win.zip",
+            "label": null,
+            "uploader": {
+              "login": "EragonJ",
+              "id": 68322,
+              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/EragonJ",
+              "html_url": "https://github.com/EragonJ",
+              "followers_url": "https://api.github.com/users/EragonJ/followers",
+              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
+              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
+              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
+              "repos_url": "https://api.github.com/users/EragonJ/repos",
+              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
+              "type": "User",
+              "site_admin": false
+            },
+            "content_type": "application/zip",
+            "state": "uploaded",
+            "size": 68881417,
+            "download_count": 7148,
+            "created_at": "2016-05-10T03:50:19Z",
+            "updated_at": "2016-05-10T03:52:03Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.7.0/Kaku-win.zip"
           }
         ],
         "tarball_url": "https://api.github.com/repos/EragonJ/Kaku/tarball/1.7.0",
@@ -161496,9 +161496,9 @@
         "published_at": "2015-12-25T17:38:18Z",
         "assets": [
           {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/1157979",
-            "id": 1157979,
-            "name": "Kaku-mac.zip",
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/1157982",
+            "id": 1157982,
+            "name": "Kaku-linux32.zip",
             "label": null,
             "uploader": {
               "login": "EragonJ",
@@ -161521,11 +161521,11 @@
             },
             "content_type": "application/zip",
             "state": "uploaded",
-            "size": 59274612,
-            "download_count": 1074,
-            "created_at": "2015-12-25T17:18:02Z",
-            "updated_at": "2015-12-25T17:18:37Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.6.1/Kaku-mac.zip"
+            "size": 59393952,
+            "download_count": 923,
+            "created_at": "2015-12-25T17:22:01Z",
+            "updated_at": "2015-12-25T17:22:48Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.6.1/Kaku-linux32.zip"
           },
           {
             "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/1157981",
@@ -161560,9 +161560,9 @@
             "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.6.1/Kaku-linux64.zip"
           },
           {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/1157982",
-            "id": 1157982,
-            "name": "Kaku-linux32.zip",
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/1157979",
+            "id": 1157979,
+            "name": "Kaku-mac.zip",
             "label": null,
             "uploader": {
               "login": "EragonJ",
@@ -161585,11 +161585,11 @@
             },
             "content_type": "application/zip",
             "state": "uploaded",
-            "size": 59393952,
-            "download_count": 923,
-            "created_at": "2015-12-25T17:22:01Z",
-            "updated_at": "2015-12-25T17:22:48Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.6.1/Kaku-linux32.zip"
+            "size": 59274612,
+            "download_count": 1074,
+            "created_at": "2015-12-25T17:18:02Z",
+            "updated_at": "2015-12-25T17:18:37Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.6.1/Kaku-mac.zip"
           },
           {
             "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/1157989",
@@ -161662,38 +161662,6 @@
         "published_at": "2015-11-30T11:04:41Z",
         "assets": [
           {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/1078052",
-            "id": 1078052,
-            "name": "Kaku-mac.zip",
-            "label": null,
-            "uploader": {
-              "login": "EragonJ",
-              "id": 68322,
-              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/EragonJ",
-              "html_url": "https://github.com/EragonJ",
-              "followers_url": "https://api.github.com/users/EragonJ/followers",
-              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
-              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
-              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
-              "repos_url": "https://api.github.com/users/EragonJ/repos",
-              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
-              "type": "User",
-              "site_admin": false
-            },
-            "content_type": "application/zip",
-            "state": "uploaded",
-            "size": 59857292,
-            "download_count": 134,
-            "created_at": "2015-11-27T16:23:05Z",
-            "updated_at": "2015-11-27T16:23:53Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.6.0/Kaku-mac.zip"
-          },
-          {
             "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/1078057",
             "id": 1078057,
             "name": "Kaku-linux32.zip",
@@ -161756,6 +161724,38 @@
             "created_at": "2015-11-27T16:25:23Z",
             "updated_at": "2015-11-27T16:25:58Z",
             "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.6.0/Kaku-linux64.zip"
+          },
+          {
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/1078052",
+            "id": 1078052,
+            "name": "Kaku-mac.zip",
+            "label": null,
+            "uploader": {
+              "login": "EragonJ",
+              "id": 68322,
+              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/EragonJ",
+              "html_url": "https://github.com/EragonJ",
+              "followers_url": "https://api.github.com/users/EragonJ/followers",
+              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
+              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
+              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
+              "repos_url": "https://api.github.com/users/EragonJ/repos",
+              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
+              "type": "User",
+              "site_admin": false
+            },
+            "content_type": "application/zip",
+            "state": "uploaded",
+            "size": 59857292,
+            "download_count": 134,
+            "created_at": "2015-11-27T16:23:05Z",
+            "updated_at": "2015-11-27T16:23:53Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.6.0/Kaku-mac.zip"
           },
           {
             "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/1078064",
@@ -161828,38 +161828,6 @@
         "published_at": "2015-09-26T11:02:27Z",
         "assets": [
           {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/895557",
-            "id": 895557,
-            "name": "Kaku-linux64.zip",
-            "label": null,
-            "uploader": {
-              "login": "EragonJ",
-              "id": 68322,
-              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/EragonJ",
-              "html_url": "https://github.com/EragonJ",
-              "followers_url": "https://api.github.com/users/EragonJ/followers",
-              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
-              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
-              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
-              "repos_url": "https://api.github.com/users/EragonJ/repos",
-              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
-              "type": "User",
-              "site_admin": false
-            },
-            "content_type": "application/zip",
-            "state": "uploaded",
-            "size": 72587267,
-            "download_count": 615,
-            "created_at": "2015-09-26T09:57:13Z",
-            "updated_at": "2015-09-26T10:08:09Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.5.0/Kaku-linux64.zip"
-          },
-          {
             "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/895558",
             "id": 895558,
             "name": "Kaku-linux32.zip",
@@ -161892,9 +161860,9 @@
             "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.5.0/Kaku-linux32.zip"
           },
           {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/895576",
-            "id": 895576,
-            "name": "Kaku-win.zip",
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/895557",
+            "id": 895557,
+            "name": "Kaku-linux64.zip",
             "label": null,
             "uploader": {
               "login": "EragonJ",
@@ -161917,11 +161885,11 @@
             },
             "content_type": "application/zip",
             "state": "uploaded",
-            "size": 71288006,
-            "download_count": 912,
-            "created_at": "2015-09-26T10:15:44Z",
-            "updated_at": "2015-09-26T10:21:59Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.5.0/Kaku-win.zip"
+            "size": 72587267,
+            "download_count": 615,
+            "created_at": "2015-09-26T09:57:13Z",
+            "updated_at": "2015-09-26T10:08:09Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.5.0/Kaku-linux64.zip"
           },
           {
             "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/895577",
@@ -161954,6 +161922,38 @@
             "created_at": "2015-09-26T10:15:44Z",
             "updated_at": "2015-09-26T10:18:46Z",
             "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.5.0/Kaku-mac.zip"
+          },
+          {
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/895576",
+            "id": 895576,
+            "name": "Kaku-win.zip",
+            "label": null,
+            "uploader": {
+              "login": "EragonJ",
+              "id": 68322,
+              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/EragonJ",
+              "html_url": "https://github.com/EragonJ",
+              "followers_url": "https://api.github.com/users/EragonJ/followers",
+              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
+              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
+              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
+              "repos_url": "https://api.github.com/users/EragonJ/repos",
+              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
+              "type": "User",
+              "site_admin": false
+            },
+            "content_type": "application/zip",
+            "state": "uploaded",
+            "size": 71288006,
+            "download_count": 912,
+            "created_at": "2015-09-26T10:15:44Z",
+            "updated_at": "2015-09-26T10:21:59Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.5.0/Kaku-win.zip"
           }
         ],
         "tarball_url": "https://api.github.com/repos/EragonJ/Kaku/tarball/1.5.0",
@@ -161994,9 +161994,9 @@
         "published_at": "2015-08-15T16:25:43Z",
         "assets": [
           {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/791718",
-            "id": 791718,
-            "name": "Kaku-mac.zip",
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/791838",
+            "id": 791838,
+            "name": "Kaku-linux32.zip",
             "label": null,
             "uploader": {
               "login": "EragonJ",
@@ -162019,11 +162019,11 @@
             },
             "content_type": "application/zip",
             "state": "uploaded",
-            "size": 80931849,
-            "download_count": 164,
-            "created_at": "2015-08-15T13:44:32Z",
-            "updated_at": "2015-08-15T13:56:34Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.1.0/Kaku-mac.zip"
+            "size": 80478334,
+            "download_count": 23,
+            "created_at": "2015-08-15T15:48:06Z",
+            "updated_at": "2015-08-15T16:06:57Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.1.0/Kaku-linux32.zip"
           },
           {
             "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/791817",
@@ -162058,9 +162058,9 @@
             "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.1.0/Kaku-linux64.zip"
           },
           {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/791838",
-            "id": 791838,
-            "name": "Kaku-linux32.zip",
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/791718",
+            "id": 791718,
+            "name": "Kaku-mac.zip",
             "label": null,
             "uploader": {
               "login": "EragonJ",
@@ -162083,11 +162083,11 @@
             },
             "content_type": "application/zip",
             "state": "uploaded",
-            "size": 80478334,
-            "download_count": 23,
-            "created_at": "2015-08-15T15:48:06Z",
-            "updated_at": "2015-08-15T16:06:57Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.1.0/Kaku-linux32.zip"
+            "size": 80931849,
+            "download_count": 164,
+            "created_at": "2015-08-15T13:44:32Z",
+            "updated_at": "2015-08-15T13:56:34Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.1.0/Kaku-mac.zip"
           },
           {
             "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/791864",
@@ -162160,70 +162160,6 @@
         "published_at": "2015-07-17T08:05:18Z",
         "assets": [
           {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/711189",
-            "id": 711189,
-            "name": "Kaku-win.zip",
-            "label": null,
-            "uploader": {
-              "login": "EragonJ",
-              "id": 68322,
-              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/EragonJ",
-              "html_url": "https://github.com/EragonJ",
-              "followers_url": "https://api.github.com/users/EragonJ/followers",
-              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
-              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
-              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
-              "repos_url": "https://api.github.com/users/EragonJ/repos",
-              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
-              "type": "User",
-              "site_admin": false
-            },
-            "content_type": "application/octet-stream",
-            "state": "uploaded",
-            "size": 70701613,
-            "download_count": 2548,
-            "created_at": "2015-07-16T13:44:50Z",
-            "updated_at": "2015-07-16T13:46:50Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.0.0/Kaku-win.zip"
-          },
-          {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/712927",
-            "id": 712927,
-            "name": "Kaku-mac.zip",
-            "label": null,
-            "uploader": {
-              "login": "EragonJ",
-              "id": 68322,
-              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/EragonJ",
-              "html_url": "https://github.com/EragonJ",
-              "followers_url": "https://api.github.com/users/EragonJ/followers",
-              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
-              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
-              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
-              "repos_url": "https://api.github.com/users/EragonJ/repos",
-              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
-              "type": "User",
-              "site_admin": false
-            },
-            "content_type": "application/zip",
-            "state": "uploaded",
-            "size": 67259540,
-            "download_count": 629,
-            "created_at": "2015-07-17T07:10:30Z",
-            "updated_at": "2015-07-17T07:13:08Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.0.0/Kaku-mac.zip"
-          },
-          {
             "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/712941",
             "id": 712941,
             "name": "Kaku-linux32.zip",
@@ -162286,6 +162222,70 @@
             "created_at": "2015-07-17T07:30:06Z",
             "updated_at": "2015-07-17T07:35:37Z",
             "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.0.0/Kaku-linux64.zip"
+          },
+          {
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/712927",
+            "id": 712927,
+            "name": "Kaku-mac.zip",
+            "label": null,
+            "uploader": {
+              "login": "EragonJ",
+              "id": 68322,
+              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/EragonJ",
+              "html_url": "https://github.com/EragonJ",
+              "followers_url": "https://api.github.com/users/EragonJ/followers",
+              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
+              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
+              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
+              "repos_url": "https://api.github.com/users/EragonJ/repos",
+              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
+              "type": "User",
+              "site_admin": false
+            },
+            "content_type": "application/zip",
+            "state": "uploaded",
+            "size": 67259540,
+            "download_count": 629,
+            "created_at": "2015-07-17T07:10:30Z",
+            "updated_at": "2015-07-17T07:13:08Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.0.0/Kaku-mac.zip"
+          },
+          {
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/711189",
+            "id": 711189,
+            "name": "Kaku-win.zip",
+            "label": null,
+            "uploader": {
+              "login": "EragonJ",
+              "id": 68322,
+              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/EragonJ",
+              "html_url": "https://github.com/EragonJ",
+              "followers_url": "https://api.github.com/users/EragonJ/followers",
+              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
+              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
+              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
+              "repos_url": "https://api.github.com/users/EragonJ/repos",
+              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
+              "type": "User",
+              "site_admin": false
+            },
+            "content_type": "application/octet-stream",
+            "state": "uploaded",
+            "size": 70701613,
+            "download_count": 2548,
+            "created_at": "2015-07-16T13:44:50Z",
+            "updated_at": "2015-07-16T13:46:50Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/1.0.0/Kaku-win.zip"
           }
         ],
         "tarball_url": "https://api.github.com/repos/EragonJ/Kaku/tarball/1.0.0",
@@ -162325,70 +162325,6 @@
         "created_at": "2015-07-07T03:52:41Z",
         "published_at": "2015-07-10T16:17:45Z",
         "assets": [
-          {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/689836",
-            "id": 689836,
-            "name": "Kaku-win.zip",
-            "label": null,
-            "uploader": {
-              "login": "EragonJ",
-              "id": 68322,
-              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/EragonJ",
-              "html_url": "https://github.com/EragonJ",
-              "followers_url": "https://api.github.com/users/EragonJ/followers",
-              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
-              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
-              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
-              "repos_url": "https://api.github.com/users/EragonJ/repos",
-              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
-              "type": "User",
-              "site_admin": false
-            },
-            "content_type": "application/octet-stream",
-            "state": "uploaded",
-            "size": 70217372,
-            "download_count": 114,
-            "created_at": "2015-07-07T07:30:40Z",
-            "updated_at": "2015-07-07T07:32:32Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/0.5.0/Kaku-win.zip"
-          },
-          {
-            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/690505",
-            "id": 690505,
-            "name": "Kaku-mac.zip",
-            "label": null,
-            "uploader": {
-              "login": "EragonJ",
-              "id": 68322,
-              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
-              "gravatar_id": "",
-              "url": "https://api.github.com/users/EragonJ",
-              "html_url": "https://github.com/EragonJ",
-              "followers_url": "https://api.github.com/users/EragonJ/followers",
-              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
-              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
-              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
-              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
-              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
-              "repos_url": "https://api.github.com/users/EragonJ/repos",
-              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
-              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
-              "type": "User",
-              "site_admin": false
-            },
-            "content_type": "application/zip",
-            "state": "uploaded",
-            "size": 66815336,
-            "download_count": 21,
-            "created_at": "2015-07-07T12:02:51Z",
-            "updated_at": "2015-07-07T12:03:30Z",
-            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/0.5.0/Kaku-mac.zip"
-          },
           {
             "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/698655",
             "id": 698655,
@@ -162452,6 +162388,70 @@
             "created_at": "2015-07-10T16:17:04Z",
             "updated_at": "2015-07-10T16:17:43Z",
             "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/0.5.0/Kaku-linux64.zip"
+          },
+          {
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/690505",
+            "id": 690505,
+            "name": "Kaku-mac.zip",
+            "label": null,
+            "uploader": {
+              "login": "EragonJ",
+              "id": 68322,
+              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/EragonJ",
+              "html_url": "https://github.com/EragonJ",
+              "followers_url": "https://api.github.com/users/EragonJ/followers",
+              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
+              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
+              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
+              "repos_url": "https://api.github.com/users/EragonJ/repos",
+              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
+              "type": "User",
+              "site_admin": false
+            },
+            "content_type": "application/zip",
+            "state": "uploaded",
+            "size": 66815336,
+            "download_count": 21,
+            "created_at": "2015-07-07T12:02:51Z",
+            "updated_at": "2015-07-07T12:03:30Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/0.5.0/Kaku-mac.zip"
+          },
+          {
+            "url": "https://api.github.com/repos/EragonJ/Kaku/releases/assets/689836",
+            "id": 689836,
+            "name": "Kaku-win.zip",
+            "label": null,
+            "uploader": {
+              "login": "EragonJ",
+              "id": 68322,
+              "avatar_url": "https://avatars0.githubusercontent.com/u/68322?v=3",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/EragonJ",
+              "html_url": "https://github.com/EragonJ",
+              "followers_url": "https://api.github.com/users/EragonJ/followers",
+              "following_url": "https://api.github.com/users/EragonJ/following{/other_user}",
+              "gists_url": "https://api.github.com/users/EragonJ/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/EragonJ/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/EragonJ/subscriptions",
+              "organizations_url": "https://api.github.com/users/EragonJ/orgs",
+              "repos_url": "https://api.github.com/users/EragonJ/repos",
+              "events_url": "https://api.github.com/users/EragonJ/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/EragonJ/received_events",
+              "type": "User",
+              "site_admin": false
+            },
+            "content_type": "application/octet-stream",
+            "state": "uploaded",
+            "size": 70217372,
+            "download_count": 114,
+            "created_at": "2015-07-07T07:30:40Z",
+            "updated_at": "2015-07-07T07:32:32Z",
+            "browser_download_url": "https://github.com/EragonJ/Kaku/releases/download/0.5.0/Kaku-win.zip"
           }
         ],
         "tarball_url": "https://api.github.com/repos/EragonJ/Kaku/tarball/0.5.0",
@@ -162459,7 +162459,7 @@
         "body": "This is the beta release for all users. If there is anything critical, we will release 1.0.0 soon :)\nIf there is any bug, please help to report to our issue tracker on GitHub, thanks !!\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:05.554Z"
+    "releases_fetched_at": "2017-07-08T23:06:56.921Z"
   },
   "kap": {
     "releases": [
@@ -162523,7 +162523,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 60948691,
-            "download_count": 6338,
+            "download_count": 6339,
             "created_at": "2017-02-28T22:42:57Z",
             "updated_at": "2017-02-28T22:46:46Z",
             "browser_download_url": "https://github.com/wulkano/kap/releases/download/v1.0.1/Kap-1.0.1-mac.zip"
@@ -162555,7 +162555,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 57408172,
-            "download_count": 28974,
+            "download_count": 28975,
             "created_at": "2017-02-28T22:42:57Z",
             "updated_at": "2017-02-28T22:45:03Z",
             "browser_download_url": "https://github.com/wulkano/kap/releases/download/v1.0.1/Kap-1.0.1.1.dmg"
@@ -162974,7 +162974,7 @@
         "body": "🔥 🚀 \n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:05.624Z"
+    "releases_fetched_at": "2017-07-08T23:06:56.989Z"
   },
   "katana": {
     "releases": [
@@ -163189,7 +163189,7 @@
         "body": "Initial stable release, now using GitHub releases for updates & application distribution."
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:05.670Z"
+    "releases_fetched_at": "2017-07-08T23:06:57.050Z"
   },
   "kongdash": {
     "releases": [
@@ -163686,7 +163686,7 @@
         "body": "### Initial release\n\nKong Admin API reference: [v0.8.x](https://getkong.org/docs/0.8.x/admin-api/)\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:05.737Z"
+    "releases_fetched_at": "2017-07-08T23:06:57.102Z"
   },
   "lepton": {
     "releases": [
@@ -166195,7 +166195,7 @@
         "body": "Note: This is a beta release. Please file new issues for any bugs you find in it.\n\n# Feature\n- Create/Edit gists from desktop\n- Group gists by languages\n- Formatted gist description section\n- Instant search for local gists\n- GitHub OAuth integration\n- Cross-platform support (macOS, Windows, Linux)\n- GitHub Page: http://hackjutsu.com/Lepton/\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:05.855Z"
+    "releases_fetched_at": "2017-07-08T23:06:57.214Z"
   },
   "lightgallery": {
     "releases": [
@@ -166468,11 +166468,11 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:05.905Z"
+    "releases_fetched_at": "2017-07-08T23:06:57.265Z"
   },
   "ling": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T22:47:05.957Z"
+    "releases_fetched_at": "2017-07-08T23:06:57.311Z"
   },
   "lionshare": {
     "releases": [
@@ -166687,7 +166687,7 @@
         "body": "## 🦁 Beta 2 is here for your testing\n\n![dassit](https://cloud.githubusercontent.com/assets/31465/22194029/8bb00ac4-e0f4-11e6-9f64-cccdee23a307.gif)\n- Track your favorite crypto currencies from the list of ~20\n- Build your dream portfolio from the coins you own, or wish you would own\n- Track gains and losses by day, week or month\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:06.016Z"
+    "releases_fetched_at": "2017-07-08T23:06:57.379Z"
   },
   "markdownify": {
     "releases": [
@@ -167420,7 +167420,7 @@
         "body": "- Preview Markdown syntax\n- Generate HTML counterpart of Markdown\n- Spelling checker on context menu\n\nAnd some bug fixes.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:06.076Z"
+    "releases_fetched_at": "2017-07-08T23:06:57.436Z"
   },
   "marksearch": {
     "releases": [
@@ -167763,7 +167763,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:06.124Z"
+    "releases_fetched_at": "2017-07-08T23:06:57.503Z"
   },
   "marp": {
     "releases": [
@@ -168188,7 +168188,7 @@
         "body": "![](https://raw.githubusercontent.com/yhatt/marp/master/images/marp.png)\r\n\r\n**Marp** has been renamed from [_mdSlide_](https://github.com/yhatt/mdslide)!\r\n\r\n### Updates\r\n- Apply brand new icon & loading throbber.\r\n- Supports image's relative path from `.md` file path (yhatt/mdslide#3)\r\n- Store window size & maximized states. (yhatt/mdslide#13)\r\n- Improve link opening behavior from slides.\r\n- Improve emoji rendering.\r\n\r\n###### For developers\r\n- Update to Electron 1.1.3.\r\n- Improve Slide CSS ( CSS variables / Splited MD preview style / Prepare page number )\r\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:06.184Z"
+    "releases_fetched_at": "2017-07-08T23:06:57.559Z"
   },
   "media-mate": {
     "releases": [
@@ -169617,7 +169617,7 @@
         "body": "Should probably work."
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:06.279Z"
+    "releases_fetched_at": "2017-07-08T23:06:57.642Z"
   },
   "min": {
     "releases": [
@@ -169745,7 +169745,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 63349774,
-            "download_count": 619,
+            "download_count": 620,
             "created_at": "2017-07-01T01:01:31Z",
             "updated_at": "2017-07-01T01:03:57Z",
             "browser_download_url": "https://github.com/minbrowser/min/releases/download/v1.6.0/Min-v1.6.0-win32-x64.zip"
@@ -169777,7 +169777,7 @@
             "content_type": "application/x-deb",
             "state": "uploaded",
             "size": 42659358,
-            "download_count": 976,
+            "download_count": 977,
             "created_at": "2017-07-01T01:01:44Z",
             "updated_at": "2017-07-01T01:06:13Z",
             "browser_download_url": "https://github.com/minbrowser/min/releases/download/v1.6.0/min_1.6.0_amd64.deb"
@@ -172571,7 +172571,7 @@
         "body": "New in this release:\n- Fullscreen support\n- Drag and drop tabs in expanded mode\n- Focus mode: Go to view > focus mode to hide all other tabs, and prevent opening new ones.\n- Display a warning for sites that don't use HTTPS\n- Tab improvements:\n  - Tabs open to the right of the current tab\n  - Closing tabs moves to the left\n  - Keyboard shortcuts (cmd 1-9) are relative to the current tab. Command+1 moves one tab to the right; Shift+command+1 moves one tab to the left\n- Reader mode improvements:\n  - Articles opened in reader mode are saved offline for the next 30 days\n  - Find in Page now works correctly in reader view\n  - Added a reading list to see all articles opened in reader view\n- Performance improvements\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:06.408Z"
+    "releases_fetched_at": "2017-07-08T23:06:57.757Z"
   },
   "minetime": {
     "releases": [
@@ -175950,7 +175950,7 @@
         "body": "_Feb 2017_\n\nHere we go! First internal release. \n- Complete offline sync with Microsoft Exchange and Google Calendar.\n- Account creation.\n- Credentials stores in local keychain.\n- Support for recurring events.\n- NLP interface for event scheduling (with summary and attendees matching, basic time suggestions).\n- Simple notification (reminder) system.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:06.508Z"
+    "releases_fetched_at": "2017-07-08T23:06:57.867Z"
   },
   "minta": {
     "releases": [
@@ -176095,7 +176095,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:06.567Z"
+    "releases_fetched_at": "2017-07-08T23:06:57.922Z"
   },
   "mjml-app": {
     "releases": [
@@ -179769,7 +179769,7 @@
         "body": "#### 1.0.0\n- Templates manager on the Home Page 🖼\n- Mobile/Desktop preview 📲\n- Live reloading 🏃\n- Auto save 😄\n- Theme manager 🖼\n- Test email 💬\n- Export as Gist 🍊\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:06.685Z"
+    "releases_fetched_at": "2017-07-08T23:06:58.052Z"
   },
   "moeditor": {
     "releases": [
@@ -180534,7 +180534,7 @@
         "body": "Let's go!\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:06.755Z"
+    "releases_fetched_at": "2017-07-08T23:06:58.120Z"
   },
   "mojibar": {
     "releases": [
@@ -181620,7 +181620,7 @@
         "body": "💕💕💕\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:06.833Z"
+    "releases_fetched_at": "2017-07-08T23:06:58.203Z"
   },
   "mongoclient": {
     "releases": [
@@ -183285,7 +183285,7 @@
         "body": "Enhanced, featured mongoDB management tool. For more info please see [wiki](https://github.com/rsercano/mongoclient/wiki) pages. \n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:06.950Z"
+    "releases_fetched_at": "2017-07-08T23:06:58.325Z"
   },
   "mstream": {
     "releases": [
@@ -184202,7 +184202,7 @@
         "body": "v3 makes a lot of DB improvements.  Beets DB support was dropped in order make all these changes.  It will be re-added at later date"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:07.007Z"
+    "releases_fetched_at": "2017-07-08T23:06:58.391Z"
   },
   "museeks": {
     "releases": [
@@ -187375,7 +187375,7 @@
         "body": "- Initial release\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:07.111Z"
+    "releases_fetched_at": "2017-07-08T23:06:58.512Z"
   },
   "ndm": {
     "releases": [
@@ -189453,7 +189453,7 @@
         "body": "CHANGELOG:\n- Bug fixing\n- Desktop notifications on update, uninstall, install and more.\n- Add projects by Drag&Drop them\n- Project Editor and Linter: right click on a project to edit the package.json\n- Alert when npm is not installed on the machine\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:07.192Z"
+    "releases_fetched_at": "2017-07-08T23:06:58.602Z"
   },
   "now": {
     "releases": [
@@ -189581,7 +189581,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 62077537,
-            "download_count": 13,
+            "download_count": 155,
             "created_at": "2017-07-08T22:42:37Z",
             "updated_at": "2017-07-08T22:42:40Z",
             "browser_download_url": "https://github.com/zeit/now-desktop/releases/download/2.1.0/now-desktop-2.1.0-full.nupkg"
@@ -189613,7 +189613,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 56646180,
-            "download_count": 38,
+            "download_count": 418,
             "created_at": "2017-07-08T22:36:28Z",
             "updated_at": "2017-07-08T22:36:32Z",
             "browser_download_url": "https://github.com/zeit/now-desktop/releases/download/2.1.0/now-desktop-2.1.0-mac.zip"
@@ -189645,7 +189645,7 @@
             "content_type": "application/x-apple-diskimage",
             "state": "uploaded",
             "size": 57269556,
-            "download_count": 0,
+            "download_count": 4,
             "created_at": "2017-07-08T22:36:40Z",
             "updated_at": "2017-07-08T22:37:35Z",
             "browser_download_url": "https://github.com/zeit/now-desktop/releases/download/2.1.0/now-desktop-2.1.0.dmg"
@@ -189709,7 +189709,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 81,
-            "download_count": 15,
+            "download_count": 368,
             "created_at": "2017-07-08T22:42:37Z",
             "updated_at": "2017-07-08T22:42:37Z",
             "browser_download_url": "https://github.com/zeit/now-desktop/releases/download/2.1.0/RELEASES"
@@ -196248,7 +196248,7 @@
         "body": "Hello, world! 🎉 \n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:07.403Z"
+    "releases_fetched_at": "2017-07-08T23:06:58.795Z"
   },
   "nteract": {
     "releases": [
@@ -198039,7 +198039,7 @@
         "body": "Practicing releases. Nothing to see here just yet.\n\n:wink:\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:07.500Z"
+    "releases_fetched_at": "2017-07-08T23:06:58.886Z"
   },
   "nuclear": {
     "releases": [
@@ -198944,15 +198944,15 @@
         "body": "bob chiefly\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:07.582Z"
+    "releases_fetched_at": "2017-07-08T23:06:58.954Z"
   },
   "odrive": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T22:47:07.629Z"
+    "releases_fetched_at": "2017-07-08T23:06:58.987Z"
   },
   "opale-messenger": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T22:47:07.668Z"
+    "releases_fetched_at": "2017-07-08T23:06:59.026Z"
   },
   "openbazaar": {
     "releases": [
@@ -200267,7 +200267,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:07.752Z"
+    "releases_fetched_at": "2017-07-08T23:06:59.089Z"
   },
   "p3x-onenote": {
     "releases": [
@@ -200412,7 +200412,7 @@
         "body": "P3X OneNote Electron Linux Application"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:07.811Z"
+    "releases_fetched_at": "2017-07-08T23:06:59.146Z"
   },
   "papyrus": {
     "releases": [
@@ -200685,7 +200685,7 @@
         "body": "The initial release of Papyrus.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:07.859Z"
+    "releases_fetched_at": "2017-07-08T23:06:59.202Z"
   },
   "pencil": {
     "releases": [
@@ -202051,7 +202051,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:07.935Z"
+    "releases_fetched_at": "2017-07-08T23:06:59.285Z"
   },
   "perlotto": {
     "releases": [
@@ -202507,7 +202507,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:07.985Z"
+    "releases_fetched_at": "2017-07-08T23:06:59.339Z"
   },
   "phonegap": {
     "releases": [
@@ -202603,7 +202603,7 @@
             "content_type": "application/x-zip-compressed",
             "state": "uploaded",
             "size": 56043562,
-            "download_count": 7301,
+            "download_count": 7302,
             "created_at": "2017-05-01T19:01:16Z",
             "updated_at": "2017-05-01T19:02:09Z",
             "browser_download_url": "https://github.com/phonegap/phonegap-app-desktop/releases/download/0.4.4/PhoneGap-Desktop-Beta-0.4.4-win.zip"
@@ -202635,7 +202635,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 89385636,
-            "download_count": 18505,
+            "download_count": 18507,
             "created_at": "2017-04-27T23:16:28Z",
             "updated_at": "2017-04-27T23:18:30Z",
             "browser_download_url": "https://github.com/phonegap/phonegap-app-desktop/releases/download/0.4.4/PhoneGapDesktop.dmg"
@@ -202667,7 +202667,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 38501874,
-            "download_count": 75942,
+            "download_count": 75949,
             "created_at": "2017-05-01T19:01:54Z",
             "updated_at": "2017-05-01T19:02:07Z",
             "browser_download_url": "https://github.com/phonegap/phonegap-app-desktop/releases/download/0.4.4/PhoneGapSetup-win32.exe"
@@ -207009,7 +207009,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 26686992,
-            "download_count": 265192,
+            "download_count": 265193,
             "created_at": "2015-02-23T23:47:17Z",
             "updated_at": "2015-02-23T23:47:34Z",
             "browser_download_url": "https://github.com/phonegap/phonegap-app-desktop/releases/download/0.1.2/PhoneGapSetup.exe"
@@ -208040,7 +208040,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:08.208Z"
+    "releases_fetched_at": "2017-07-08T23:06:59.517Z"
   },
   "pilemd": {
     "releases": [
@@ -208119,7 +208119,7 @@
         "body": "- Initial for Free Software version\n- Fixed bug on Copy Link\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:08.259Z"
+    "releases_fetched_at": "2017-07-08T23:06:59.570Z"
   },
   "poi": {
     "releases": [
@@ -208311,7 +208311,7 @@
             "content_type": "application/x-7z-compressed",
             "state": "uploaded",
             "size": 49982083,
-            "download_count": 1603,
+            "download_count": 1605,
             "created_at": "2017-06-13T05:12:32Z",
             "updated_at": "2017-06-13T05:12:36Z",
             "browser_download_url": "https://github.com/poooi/poi/releases/download/v7.9.0-beta.1/poi-7.9.0-beta.1-win.7z"
@@ -208343,7 +208343,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 97189888,
-            "download_count": 217,
+            "download_count": 218,
             "created_at": "2017-06-13T05:08:54Z",
             "updated_at": "2017-06-13T05:08:58Z",
             "browser_download_url": "https://github.com/poooi/poi/releases/download/v7.9.0-beta.1/poi-7.9.0-beta.1-x86_64.AppImage"
@@ -209027,7 +209027,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 154,
-            "download_count": 68,
+            "download_count": 69,
             "created_at": "2017-06-03T09:40:04Z",
             "updated_at": "2017-06-03T09:40:05Z",
             "browser_download_url": "https://github.com/poooi/poi/releases/download/v7.8.0/latest-mac.json"
@@ -209155,7 +209155,7 @@
             "content_type": "application/x-7z-compressed",
             "state": "uploaded",
             "size": 50587586,
-            "download_count": 5364,
+            "download_count": 5365,
             "created_at": "2017-06-03T09:47:30Z",
             "updated_at": "2017-06-03T09:47:35Z",
             "browser_download_url": "https://github.com/poooi/poi/releases/download/v7.8.0/poi-7.8.0-win.7z"
@@ -232754,7 +232754,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:08.882Z"
+    "releases_fetched_at": "2017-07-08T23:07:00.117Z"
   },
   "pomolectron": {
     "releases": [
@@ -233123,7 +233123,7 @@
         "body": "- Pomodoro, Short break and Long break timers\r\n- Notifies via system notification when time gets up\r\n- Lives in a tray/menubar\r\n- Cross platform\r\n  - Windows, Mac and Linux ready."
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:08.936Z"
+    "releases_fetched_at": "2017-07-08T23:07:00.170Z"
   },
   "qmui-web": {
     "releases": [
@@ -233638,7 +233638,7 @@
         "body": "## 重大更新\n- 全新界面与交互方式，包括欢迎页，主界面与设置界面的重新设计，更加简洁明快的风格，更简便的交互\n- 新的日志高亮，更清晰，更精确\n- 增加了一些优化项（界面宽高保护，删除多余文件）\n\n## 近期更新\n- 增加调试功能（菜单-帮助-开启/关闭调试工具，菜单-帮助-重置储存数据）\n- 界面支持大量项目显示\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:08.992Z"
+    "releases_fetched_at": "2017-07-08T23:07:00.240Z"
   },
   "quickcalc": {
     "releases": [
@@ -233815,7 +233815,7 @@
         "body": "First Release!!!\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:09.045Z"
+    "releases_fetched_at": "2017-07-08T23:07:00.287Z"
   },
   "rambox": {
     "releases": [
@@ -234167,7 +234167,7 @@
             "content_type": "application/x-redhat-package-manager",
             "state": "uploaded",
             "size": 58833655,
-            "download_count": 280,
+            "download_count": 281,
             "created_at": "2017-07-04T23:26:29Z",
             "updated_at": "2017-07-05T00:23:26Z",
             "browser_download_url": "https://github.com/saenzramiro/rambox/releases/download/0.5.10/Rambox-0.5.10-x64.rpm"
@@ -234199,7 +234199,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 59080530,
-            "download_count": 818,
+            "download_count": 819,
             "created_at": "2017-07-04T23:22:46Z",
             "updated_at": "2017-07-05T00:23:26Z",
             "browser_download_url": "https://github.com/saenzramiro/rambox/releases/download/0.5.10/Rambox-0.5.10-x64.tar.gz"
@@ -234295,7 +234295,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 53929472,
-            "download_count": 250,
+            "download_count": 251,
             "created_at": "2017-07-05T00:19:14Z",
             "updated_at": "2017-07-05T00:19:18Z",
             "browser_download_url": "https://github.com/saenzramiro/rambox/releases/download/0.5.10/Rambox.Setup.0.5.10-ia32.exe"
@@ -234391,7 +234391,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 42375190,
-            "download_count": 1872,
+            "download_count": 1873,
             "created_at": "2017-07-04T23:26:08Z",
             "updated_at": "2017-07-05T00:23:26Z",
             "browser_download_url": "https://github.com/saenzramiro/rambox/releases/download/0.5.10/Rambox_0.5.10-x64.deb"
@@ -240924,7 +240924,7 @@
         "body": "First release for this awesome app.\n\n> Electron v0.37.8\n> Windows\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:09.253Z"
+    "releases_fetched_at": "2017-07-08T23:07:00.485Z"
   },
   "ramme": {
     "releases": [
@@ -240988,7 +240988,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 160,
-            "download_count": 148,
+            "download_count": 149,
             "created_at": "2017-05-27T18:48:25Z",
             "updated_at": "2017-05-27T18:48:25Z",
             "browser_download_url": "https://github.com/terkelg/ramme/releases/download/v3.2.2/latest-mac.json"
@@ -241052,7 +241052,7 @@
             "content_type": "application/zip",
             "state": "uploaded",
             "size": 48614263,
-            "download_count": 859,
+            "download_count": 860,
             "created_at": "2017-05-27T18:48:25Z",
             "updated_at": "2017-05-27T18:48:28Z",
             "browser_download_url": "https://github.com/terkelg/ramme/releases/download/v3.2.2/Ramme-3.2.2-mac.zip"
@@ -241244,7 +241244,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 62834114,
-            "download_count": 3698,
+            "download_count": 3699,
             "created_at": "2017-05-27T18:57:37Z",
             "updated_at": "2017-05-27T18:57:40Z",
             "browser_download_url": "https://github.com/terkelg/ramme/releases/download/v3.2.2/Ramme-Setup-3.2.2.exe"
@@ -241276,7 +241276,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 37645726,
-            "download_count": 5157,
+            "download_count": 5158,
             "created_at": "2017-05-27T18:47:33Z",
             "updated_at": "2017-05-27T18:47:35Z",
             "browser_download_url": "https://github.com/terkelg/ramme/releases/download/v3.2.2/Ramme_3.2.2_amd64.deb"
@@ -244015,7 +244015,7 @@
         "body": "First version of Ramme - The unofficial Instagram desktop client, build with Electron.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:09.407Z"
+    "releases_fetched_at": "2017-07-08T23:07:00.601Z"
   },
   "rebaslight": {
     "releases": [
@@ -244902,7 +244902,7 @@
         "body": "- Custom laser colors\n- all effects are free to try\n- Source code available! https://github.com/rebaslight/rebaslight\n- Better installers for Windows, Mac, Linux\n- Bug fixes\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:09.456Z"
+    "releases_fetched_at": "2017-07-08T23:07:00.669Z"
   },
   "riot": {
     "releases": [
@@ -244966,7 +244966,7 @@
             "content_type": "application/x-gzip",
             "state": "uploaded",
             "size": 10380086,
-            "download_count": 570,
+            "download_count": 571,
             "created_at": "2017-06-22T11:07:46Z",
             "updated_at": "2017-06-22T11:07:50Z",
             "browser_download_url": "https://github.com/vector-im/riot-web/releases/download/v0.11.4/riot-v0.11.4.tar.gz"
@@ -249274,7 +249274,7 @@
         "body": "[Full Changelog](https://github.com/vector-im/vector-web/compare/v0.7.2...v0.7.3)\n- Update to react-sdk 0.6.3\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:09.568Z"
+    "releases_fetched_at": "2017-07-08T23:07:00.813Z"
   },
   "sandman": {
     "releases": [
@@ -252343,7 +252343,7 @@
         "body": "First release! \r\n\r\nDebian Linux 64 Bit: https://goo.gl/v8VV1V\r\n\r\nMac OS 64 Bit: https://goo.gl/F9IlXl\r\n\r\nWindows 32 & 64 Bit: https://goo.gl/za4zHJ"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:09.689Z"
+    "releases_fetched_at": "2017-07-08T23:07:00.943Z"
   },
   "sciencefair": {
     "releases": [
@@ -258277,11 +258277,11 @@
         "body": "A simple demo of Science Fair using the eLife corpus distributed entirely using the dat stack, made for the Decentralized Web Summit demo by @karissa.\n\nOSX only for now.\n\nThere are two files:\n- ScienceFair-dws1.0a.dmg which uses a dataset of 1000 eLife papers, around 12GB in total including all hi-res figures\n- ScienceFair-dws1.0b.dmg which uses a smaller dataset of just 43 papers\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:09.851Z"
+    "releases_fetched_at": "2017-07-08T23:07:01.131Z"
   },
   "sealtalk": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T22:47:09.893Z"
+    "releases_fetched_at": "2017-07-08T23:07:01.186Z"
   },
   "seapig": {
     "releases": [
@@ -259984,7 +259984,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:09.964Z"
+    "releases_fetched_at": "2017-07-08T23:07:01.276Z"
   },
   "shiba": {
     "releases": [
@@ -261177,7 +261177,7 @@
         "body": "First experimental alpha release of Shiba.\n- Linux   : Use `shiba` executable in the directory.\n- OS X    : Use `Shiba.app` in the directory (e.g. `$ open -a ./Shiba.app`).\n- Windows : Use `shiba.exe` in the directory.  No need to install.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:10.032Z"
+    "releases_fetched_at": "2017-07-08T23:07:01.386Z"
   },
   "shots": {
     "releases": [
@@ -263070,7 +263070,7 @@
         "body": "# What's new?\n\n## Cursor's capture\n\nNow you have the option of capturing the cursor in the screenshot, which can be enabled in the settings.\n\n![Cursor capturing](http://shots.binjo.ru/saved/202086313580281d9a234e9.87367656.png)\n\n## Personal account\n\nManage your screenshots from your personal account\nJust sign up [here](http://theshots.ru/registration/) and log into the app (\"More\" -> \"Sign In\") .\n[There](https://theshots.ru/admin/) you can view, copy the link and delete your screenshots.\n\n![Admin panel](http://shots.binjo.ru/saved/15837765095802832fbf05f5.76392268.png)\n\n## Emoji\n\nAdd emotions to the screenshots! Use hotkeys or open `Tools->Emoji` :tada: :\n\n## Version for MacOS\n\nNow version for MacOS is available.\n\n## Version for Windows\n\nNow the application can be install in the operating system. And icon was added.\n\n## Secure connection\n\nNow working with --shots has become safer, due to the transition to `https`.\n\n## Additionally\n\nInterface's improvements.\n\n_Download the app for your OS and start sharing screenshots!_\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:10.129Z"
+    "releases_fetched_at": "2017-07-08T23:07:01.479Z"
   },
   "simplenote": {
     "releases": [
@@ -263134,7 +263134,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 53902584,
-            "download_count": 124527,
+            "download_count": 124528,
             "created_at": "2017-01-31T18:59:26Z",
             "updated_at": "2017-01-31T19:00:03Z",
             "browser_download_url": "https://github.com/Automattic/simplenote-electron/releases/download/v1.0.8/Simplenote-1.0.8-Setup.exe"
@@ -263166,7 +263166,7 @@
             "content_type": "application/x-deb",
             "state": "uploaded",
             "size": 52290092,
-            "download_count": 48750,
+            "download_count": 48752,
             "created_at": "2017-01-31T18:59:26Z",
             "updated_at": "2017-01-31T19:00:16Z",
             "browser_download_url": "https://github.com/Automattic/simplenote-electron/releases/download/v1.0.8/simplenote-1.0.8.deb"
@@ -264238,7 +264238,7 @@
             "content_type": "application/x-msdownload",
             "state": "uploaded",
             "size": 41596824,
-            "download_count": 43600,
+            "download_count": 43601,
             "created_at": "2016-03-29T20:27:07Z",
             "updated_at": "2016-03-29T20:28:10Z",
             "browser_download_url": "https://github.com/Automattic/simplenote-electron/releases/download/v1.0.0/Simplenote-1.0.0-Setup.exe"
@@ -264715,7 +264715,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:10.203Z"
+    "releases_fetched_at": "2017-07-08T23:07:01.576Z"
   },
   "skrifa": {
     "releases": [
@@ -266196,7 +266196,7 @@
         "body": "This is the first release of the new 0.2 cycle for Skrifa.\n\n## MD5 Sums\n\n### macOS\n\nMac Zip: eef687dc17711cfb71558e95787c03f9\n\n### Linux\n\nDeb File: aa279111334206659d9425fdbfc11b49\nRPM File: 9a6a58d9e6b6ad4f0f8f72623e5473ed\nAppImage File: 629ccfc9d73f3d51bb36c5c01248a8ef\nSnap File: 59d34094dda4a8166a50c4d3b9fbcc55\n\n### Windows\n\nExe File: d0684cf1e3583acb58ecdd29687128fe\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:10.274Z"
+    "releases_fetched_at": "2017-07-08T23:07:01.671Z"
   },
   "socket-io-tester": {
     "releases": [
@@ -266928,7 +266928,7 @@
         "body": "Initial release of electron app.\nsocket.io tester in electron\nv1.0.0\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:10.324Z"
+    "releases_fetched_at": "2017-07-08T23:07:01.739Z"
   },
   "soube": {
     "releases": [
@@ -267853,7 +267853,7 @@
         "body": "- Added Windows and Mac support\n- Added some cool features and fixed ones\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:10.388Z"
+    "releases_fetched_at": "2017-07-08T23:07:01.839Z"
   },
   "soundkeys": {
     "releases": [
@@ -268146,7 +268146,7 @@
         "body": "Only shortcuts that work when the app is in focus.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:10.435Z"
+    "releases_fetched_at": "2017-07-08T23:07:01.892Z"
   },
   "soundnode": {
     "releases": [
@@ -268928,7 +268928,7 @@
         "body": "This is a developer release where the tag are going to be used to check for updates on the App\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:10.492Z"
+    "releases_fetched_at": "2017-07-08T23:07:02.018Z"
   },
   "spotspot": {
     "releases": [
@@ -269633,7 +269633,7 @@
         "body": "This is the first binary release. A lot yet to tackle. Features and issues welcome."
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:10.568Z"
+    "releases_fetched_at": "2017-07-08T23:07:02.083Z"
   },
   "sqlectron": {
     "releases": [
@@ -270113,7 +270113,7 @@
             "content_type": "application/x-debian-package",
             "state": "uploaded",
             "size": 48179280,
-            "download_count": 408,
+            "download_count": 409,
             "created_at": "2017-06-20T22:45:22Z",
             "updated_at": "2017-06-20T22:45:24Z",
             "browser_download_url": "https://github.com/sqlectron/sqlectron-gui/releases/download/v1.22.0/Sqlectron_1.22.0_amd64.deb"
@@ -283698,7 +283698,7 @@
         "body": "**Features**\n- List servers\n- Add server\n- Edit server\n- Remove server\n- Connect to server (with ssh support)\n- Change connected database\n- Execute SQL queries\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:10.882Z"
+    "releases_fetched_at": "2017-07-08T23:07:02.399Z"
   },
   "standard-notes": {
     "releases": [
@@ -283762,7 +283762,7 @@
             "content_type": "application/json",
             "state": "uploaded",
             "size": 177,
-            "download_count": 13767,
+            "download_count": 13770,
             "created_at": "2017-06-20T16:18:16Z",
             "updated_at": "2017-06-20T16:18:16Z",
             "browser_download_url": "https://github.com/standardnotes/desktop/releases/download/v1.1.1/latest-mac.json"
@@ -283794,7 +283794,7 @@
             "content_type": "text/yaml",
             "state": "uploaded",
             "size": 123,
-            "download_count": 4988,
+            "download_count": 4991,
             "created_at": "2017-06-20T16:19:07Z",
             "updated_at": "2017-06-20T16:19:07Z",
             "browser_download_url": "https://github.com/standardnotes/desktop/releases/download/v1.1.1/latest.yml"
@@ -289741,7 +289741,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:11.073Z"
+    "releases_fetched_at": "2017-07-08T23:07:02.588Z"
   },
   "subordination": {
     "releases": [
@@ -290532,7 +290532,7 @@
         "body": "Emergency fix bae99e197b7411df970569e78f5e2441a49c8fca\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:11.148Z"
+    "releases_fetched_at": "2017-07-08T23:07:02.663Z"
   },
   "switchhosts": {
     "releases": [
@@ -292791,7 +292791,7 @@
         "body": "这是一个测试版本，代码见 [develop 分支](https://github.com/oldj/SwitchHosts/tree/develop)。\n\n目前只在 Mac OS X 10.11.1 上测试过，**暂时只提供 Mac 版下载**，Windows 可自行打包。\n\n打包说明请参考 Electron [官方文档](https://github.com/atom/electron/blob/master/docs/tutorial/application-packaging.md) 。\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:11.262Z"
+    "releases_fetched_at": "2017-07-08T23:07:02.760Z"
   },
   "system-designer": {
     "releases": [
@@ -295534,7 +295534,7 @@
         "body": "First public release of System Designer.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:11.341Z"
+    "releases_fetched_at": "2017-07-08T23:07:02.888Z"
   },
   "temps": {
     "releases": [
@@ -297609,7 +297609,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:11.423Z"
+    "releases_fetched_at": "2017-07-08T23:07:02.977Z"
   },
   "teseve": {
     "releases": [
@@ -298774,7 +298774,7 @@
         "body": "First pre-release, only for Mac. \n\nMany changes to come, and Windows support.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:11.516Z"
+    "releases_fetched_at": "2017-07-08T23:07:03.079Z"
   },
   "themer": {
     "releases": [
@@ -299443,7 +299443,7 @@
         "body": "Basic functionality for:\r\n\r\n* Creating, editing, saving, and opening saved color sets\r\n* Exporting color sets using `themer`"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:11.573Z"
+    "releases_fetched_at": "2017-07-08T23:07:03.186Z"
   },
   "timestamp": {
     "releases": [
@@ -299588,7 +299588,7 @@
         "body": "Yaaaay, party! First release! 🎉\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:11.626Z"
+    "releases_fetched_at": "2017-07-08T23:07:03.242Z"
   },
   "timetable": {
     "releases": [
@@ -306721,7 +306721,7 @@
         "body": null
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:11.820Z"
+    "releases_fetched_at": "2017-07-08T23:07:03.446Z"
   },
   "todometer": {
     "releases": [
@@ -306796,7 +306796,7 @@
         "body": "In this latest release we've launched todometer for Windows!  There will be some OS-specific bugs, so issues are welcome. :)"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:11.866Z"
+    "releases_fetched_at": "2017-07-08T23:07:03.503Z"
   },
   "tournamenter-manager": {
     "releases": [
@@ -313427,7 +313427,7 @@
         "body": "This is a initial release of TournamenterApp Manager. It should install on Mac and Windows\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:12.055Z"
+    "releases_fetched_at": "2017-07-08T23:07:03.696Z"
   },
   "ubauth": {
     "releases": [
@@ -313502,7 +313502,7 @@
         "body": "## Notable Changes\n- Initial release\n\n## New Features\n- None\n\n## Fixes\n- None\n\n## Deprecated\n- None\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:12.117Z"
+    "releases_fetched_at": "2017-07-08T23:07:03.752Z"
   },
   "un-colored": {
     "releases": [
@@ -314989,7 +314989,7 @@
         "body": "### :package: Features\n- **Multiple document tabs** management\n- Standard word processor **inline tools** (bold, italic, underline, strikethrough, add link to selection, superscript, subscript, clear format)\n- 6 levels **title tools**\n- **Block tools** (paragraph, quote, unordered & ordered list, image insertion via URL, **YouTube / Vimeo / Dailymotion / Twitch video** insertion via URL)\n- Real-time **emojis** _(from http://www.emoji-cheat-sheet.com/ for now)_\n- Export to **HTML documents** with 2 **themes** : GitHub Style & White Room _(more to come)_\n- Export to **Markdown documents**\n- **Interface themes** system _(1 interface theme for now, but more to come)_\n- 41 **mouse & keyboard shortcuts**\n- Basic **search / replace** system _(need improvements)_\n- Document information display (number of paragraphs, words, etc.)\n- Minimalist interface that let you focus on what matters : **the content**\n- Update auto-check system (enable / disable in settings)\n- Built-in english **quick guide** _(more languages to come)_\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:12.216Z"
+    "releases_fetched_at": "2017-07-08T23:07:03.838Z"
   },
   "vagrant-manager": {
     "releases": [
@@ -315134,7 +315134,7 @@
         "body": "Version 1.0 of Vagrant Manager for Linux. \n\n> Vagrant Manager is an electron, status bar menu app that lets you manage all of your vagrant machines from one central location.\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:12.259Z"
+    "releases_fetched_at": "2017-07-08T23:07:03.889Z"
   },
   "visual-comic-reader": {
     "releases": [
@@ -315305,11 +315305,11 @@
         "body": "0.1.0 / 11-06-2017\r\n==================\r\n\r\n  * Electron Builder\r\n  * Basic UI\r\n  * React integration\r\n  * Open cbr/cbz files\r\n  * Basic shortcuts\r\n  * You can read a comic whithout problem!"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:12.318Z"
+    "releases_fetched_at": "2017-07-08T23:07:03.947Z"
   },
   "wallapatta": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T22:47:12.367Z"
+    "releases_fetched_at": "2017-07-08T23:07:03.982Z"
   },
   "wanna": {
     "releases": [
@@ -315384,7 +315384,7 @@
         "body": "This is the first release of wanna."
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:12.424Z"
+    "releases_fetched_at": "2017-07-08T23:07:04.031Z"
   },
   "wavebox": {
     "releases": [
@@ -315870,7 +315870,7 @@
             "content_type": "application/octet-stream",
             "state": "uploaded",
             "size": 55284372,
-            "download_count": 1354,
+            "download_count": 1355,
             "created_at": "2017-06-23T12:26:07Z",
             "updated_at": "2017-06-23T12:27:04Z",
             "browser_download_url": "https://github.com/wavebox/waveboxapp/releases/download/v3.1.12/Wavebox_3_1_12_osx.dmg"
@@ -315902,7 +315902,7 @@
             "content_type": "application/x-deb",
             "state": "uploaded",
             "size": 63147140,
-            "download_count": 1356,
+            "download_count": 1357,
             "created_at": "2017-06-23T12:26:07Z",
             "updated_at": "2017-06-23T12:27:13Z",
             "browser_download_url": "https://github.com/wavebox/waveboxapp/releases/download/v3.1.12/Wavebox_3_1_12_linux_x86_64.deb"
@@ -319057,7 +319057,7 @@
         "body": "Welcome to the first release of Wavebox! Wavebox launches with full support for a range of accounts. Some account types support additional services where applicable.\r\n\r\n* **Gmail**; Plus support for Drive, Calendar, Keep, Contacts, Photos & Hangouts\r\n* **Google Inbox**; Plus support for Drive, Calendar, Keep, Contacts, Photos & Hangouts\r\n* **Outlook**; Plus support for Calendar, People, OneDrive & tasks\r\n* **Office 365**; Plus support for Calendar, People, OneDrive & tasks\r\n* Slack\r\n* Trello\r\n* Generic websites\r\n\r\nGoogle Docs and Office Documents can also be edited within Wavebox. Just click the links as usual and Wavebox will open a new window. This saves you needing to login with your browser.\r\n\r\nWavebox also supports sleeping accounts, whereby an account will stop using resources to preserve memory and processor usage whilst still keeping you up to date with notifications"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:12.542Z"
+    "releases_fetched_at": "2017-07-08T23:07:04.154Z"
   },
   "weflow": {
     "releases": [
@@ -319840,7 +319840,7 @@
         "body": "**基本功能完成**：\n1. 可视化的项目管理(新建、打开、配置、删除)\n2. 可视化的全局项目配置\n3. 可视化的任务执行控制(开发、生产编译、FTP 部署、Zip打包)\n4. 可视化的 log 日志反馈\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:12.654Z"
+    "releases_fetched_at": "2017-07-08T23:07:04.277Z"
   },
   "whatever": {
     "releases": [
@@ -320075,11 +320075,11 @@
         "body": "First release of unofficial Evernote client for Linux desktop\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:12.701Z"
+    "releases_fetched_at": "2017-07-08T23:07:04.329Z"
   },
   "wonder-reader": {
     "releases": [],
-    "releases_fetched_at": "2017-07-08T22:47:12.757Z"
+    "releases_fetched_at": "2017-07-08T23:07:04.367Z"
   },
   "wow-stat": {
     "releases": [
@@ -320632,7 +320632,7 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:12.816Z"
+    "releases_fetched_at": "2017-07-08T23:07:04.438Z"
   },
   "wowcrypt": {
     "releases": [
@@ -320850,7 +320850,7 @@
         "body": "# First release of WoWCrypt\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:12.860Z"
+    "releases_fetched_at": "2017-07-08T23:07:04.498Z"
   },
   "xcel": {
     "releases": [
@@ -321551,7 +321551,7 @@
         "body": "### Fixed\n- 修复首次打开软件时 localStorage 和 JSON.parse() 报错问题\n"
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:12.906Z"
+    "releases_fetched_at": "2017-07-08T23:07:04.560Z"
   },
   "zazu-app": {
     "releases": [
@@ -323801,7 +323801,7 @@
         "body": null
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:13.002Z"
+    "releases_fetched_at": "2017-07-08T23:07:04.674Z"
   },
   "zenfocus": {
     "releases": [
@@ -325568,6 +325568,6 @@
         "body": ""
       }
     ],
-    "releases_fetched_at": "2017-07-08T22:47:13.068Z"
+    "releases_fetched_at": "2017-07-08T23:07:04.758Z"
   }
 }
